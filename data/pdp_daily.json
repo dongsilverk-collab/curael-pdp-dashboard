@@ -1029657,7 +1029657,14 @@
       "engaged": 26
      },
      "clarity": null,
-     "sales": null,
+     "sales": {
+      "name": "[베지셀] 내몸에 베지셀 메이킹 7.4 180ml",
+      "orders": 7,
+      "units": 7,
+      "gross": 899439,
+      "net": 603039,
+      "canceled_units": 1
+     },
      "sample": "ok",
      "by_source": {
       "_비광고": {
@@ -1029783,6 +1029790,11 @@
        },
        "exits": 5
       }
+     },
+     "derived": {
+      "cvr": 0.1892,
+      "revenue_per_session": 16298,
+      "aov": 86148
      }
     },
     "55": {
@@ -1030814,7 +1030826,14 @@
       "engaged": 4
      },
      "clarity": null,
-     "sales": null,
+     "sales": {
+      "name": "[자연하] 그린진 원스틱 1.5g x 30포",
+      "orders": 3,
+      "units": 5,
+      "gross": 126060,
+      "net": 126060,
+      "canceled_units": 0
+     },
      "sample": "low",
      "by_source": {
       "_비광고": {
@@ -1030862,6 +1030881,11 @@
        },
        "exits": 1
       }
+     },
+     "derived": {
+      "cvr": 0.75,
+      "revenue_per_session": 31515,
+      "aov": 42020
      }
     },
     "44": {
@@ -1032955,7 +1032979,14 @@
      },
      "entry": {},
      "clarity": null,
-     "sales": null,
+     "sales": {
+      "name": "기적의 항암 식단",
+      "orders": 1,
+      "units": 1,
+      "gross": 0,
+      "net": 0,
+      "canceled_units": 0
+     },
      "sample": "low",
      "by_source": {
       "_비광고": {
@@ -1032972,6 +1033003,11 @@
        },
        "exits": 1
       }
+     },
+     "derived": {
+      "cvr": 1.0,
+      "revenue_per_session": 0,
+      "aov": 0
      }
     },
     "49": {
@@ -1033076,7 +1033112,14 @@
       "engaged": 1
      },
      "clarity": null,
-     "sales": null,
+     "sales": {
+      "name": "열방약국 말기암 통합요법 상담소",
+      "orders": 1,
+      "units": 1,
+      "gross": 13540,
+      "net": 13540,
+      "canceled_units": 0
+     },
      "sample": "low",
      "by_source": {},
      "by_channel": {}
@@ -1033088,7 +1033131,7 @@
    }
   }
  },
- "built_at": "2026-11-29 12:06:33 KST",
+ "built_at": "2026-11-30 07:00:06 KST",
  "period": {
   "range": "2026-11-23 ~ 2026-11-29",
   "dates": [
@@ -1033103,7 +1033146,7 @@
   "days_count": 7,
   "products": {
    "26": {
-    "name": "내몸에 베지셀 메이킹 7.4 - 국내산 원료 100% 건강한 채소과일즙",
+    "name": "[베지셀] 내몸에 베지셀 메이킹 7.4 180ml",
     "slug": "베지셀-내몸에-베지셀-메이킹-74-180ml",
     "url": "https://curaelmall.com/product/detail.html?product_no=26",
     "section_total": 20,
@@ -1035142,17 +1035185,17 @@
      "truncated": false
     },
     "sales": {
-     "orders": 38,
-     "units": 38,
-     "gross": 4341554,
-     "net": 4341554,
-     "canceled_units": 0
+     "orders": 45,
+     "units": 45,
+     "gross": 5240993,
+     "net": 4944593,
+     "canceled_units": 1
     },
     "sample": "ok",
     "derived": {
-     "cvr": 0.0251,
-     "revenue_per_session": 2866,
-     "aov": 114251
+     "cvr": 0.0297,
+     "revenue_per_session": 3264,
+     "aov": 109880
     }
    },
    "28": {
@@ -1036802,17 +1036845,17 @@
      "truncated": false
     },
     "sales": {
-     "orders": 13,
-     "units": 13,
-     "gross": 484363,
-     "net": 484363,
+     "orders": 16,
+     "units": 18,
+     "gross": 610423,
+     "net": 610423,
      "canceled_units": 0
     },
     "sample": "ok",
     "derived": {
-     "cvr": 0.0336,
-     "revenue_per_session": 1252,
-     "aov": 37259
+     "cvr": 0.0413,
+     "revenue_per_session": 1577,
+     "aov": 38151
     }
    },
    "47": {
@@ -1037391,17 +1037434,17 @@
      "truncated": false
     },
     "sales": {
-     "orders": 1,
-     "units": 1,
+     "orders": 2,
+     "units": 2,
      "gross": 17467,
      "net": 17467,
      "canceled_units": 0
     },
     "sample": "ok",
     "derived": {
-     "cvr": 0.0111,
+     "cvr": 0.0222,
      "revenue_per_session": 194,
-     "aov": 17467
+     "aov": 8734
     }
    },
    "42": {
@@ -1045988,8 +1046031,19 @@
      "quickback_sessions": 0,
      "truncated": false
     },
-    "sales": null,
-    "sample": "low"
+    "sales": {
+     "orders": 1,
+     "units": 1,
+     "gross": 13540,
+     "net": 13540,
+     "canceled_units": 0
+    },
+    "sample": "low",
+    "derived": {
+     "cvr": 0.0667,
+     "revenue_per_session": 903,
+     "aov": 13540
+    }
    },
    "32": {
     "name": "[자연하] 베리베라진 20ml x 30포",
@@ -1051415,19 +1051469,19 @@
    "ga4": {
     "last": "2026-11-29",
     "stale_days": 0,
-    "raw_gap": 0,
+    "raw_gap": 1,
     "normal_lag": 1
    },
    "clarity": {
     "last": "2026-11-28",
-    "stale_days": 0,
-    "raw_gap": 1,
+    "stale_days": 1,
+    "raw_gap": 2,
     "normal_lag": 1
    },
    "cafe24": {
     "last": "2026-11-29",
     "stale_days": 0,
-    "raw_gap": 0,
+    "raw_gap": 1,
     "normal_lag": 1
    }
   },
