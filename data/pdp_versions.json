@@ -997,16 +997,45 @@
      ]
     },
     "to": "2026-11-26"
+   },
+   {
+    "version": 7,
+    "minor": 0,
+    "since": "2026-11-26",
+    "struct_hash": "7f43287d6f07",
+    "image_count": 12,
+    "images": [
+     "promotion/261125_cur_soldout/renewal_curcujin_banner_2.jpg",
+     "web/product/detail_page_curcujin_1000_01.jpg",
+     "web/product/detail_page_curcujin_1000_02.jpg",
+     "web/product/detail_page_curcujin_1000_03.jpg",
+     "web/product/detail_page_curcujin_1000_04.jpg",
+     "web/product/detail_page_curcujin_1000_05.jpg",
+     "web/product/detail_page_curcujin_1000_06.jpg",
+     "web/product/detail_page_curcujin_1000_07.jpg",
+     "web/product/detail_page_curcujin_1000_08.jpg",
+     "web/product/detail_page_curcujin_1000_09.jpg",
+     "web/product/detail_page_curcujin_1000_10.jpg",
+     "web/product/detail_page_curcujin_1000_11.jpg"
+    ],
+    "reason": "image_count 11→12",
+    "diff": {
+     "added": [
+      "promotion/261125_cur_soldout/renewal_curcujin_banner_2.jpg"
+     ],
+     "removed": []
+    },
+    "to": "2026-12-01"
    }
   ],
   "current": {
-   "version": 7,
+   "version": 8,
    "minor": 0,
-   "since": "2026-11-26",
-   "struct_hash": "7f43287d6f07",
+   "since": "2026-12-01",
+   "struct_hash": "3d7b52050d0d",
    "image_count": 12,
    "images": [
-    "promotion/261125_cur_soldout/renewal_curcujin_banner_2.jpg",
+    "promotion/261125_cur_soldout/renewal_curcumin_banner_2.png",
     "web/product/detail_page_curcujin_1000_01.jpg",
     "web/product/detail_page_curcujin_1000_02.jpg",
     "web/product/detail_page_curcujin_1000_03.jpg",
@@ -1019,12 +1048,14 @@
     "web/product/detail_page_curcujin_1000_10.jpg",
     "web/product/detail_page_curcujin_1000_11.jpg"
    ],
-   "reason": "image_count 11→12",
+   "reason": "앞 3장 중 교체 (구간 [1])",
    "diff": {
     "added": [
-     "promotion/261125_cur_soldout/renewal_curcujin_banner_2.jpg"
+     "promotion/261125_cur_soldout/renewal_curcumin_banner_2.png"
     ],
-    "removed": []
+    "removed": [
+     "promotion/261125_cur_soldout/renewal_curcujin_banner_2.jpg"
+    ]
    }
   },
   "display_urls": [
@@ -1111,26 +1142,7 @@
     1775
    ]
   ],
-  "title_name": "자연하 커큐진 1박스",
-  "pending": {
-   "struct_hash": "3d7b52050d0d",
-   "images": [
-    "promotion/261125_cur_soldout/renewal_curcumin_banner_2.png",
-    "web/product/detail_page_curcujin_1000_01.jpg",
-    "web/product/detail_page_curcujin_1000_02.jpg",
-    "web/product/detail_page_curcujin_1000_03.jpg",
-    "web/product/detail_page_curcujin_1000_04.jpg",
-    "web/product/detail_page_curcujin_1000_05.jpg",
-    "web/product/detail_page_curcujin_1000_06.jpg",
-    "web/product/detail_page_curcujin_1000_07.jpg",
-    "web/product/detail_page_curcujin_1000_08.jpg",
-    "web/product/detail_page_curcujin_1000_09.jpg",
-    "web/product/detail_page_curcujin_1000_10.jpg",
-    "web/product/detail_page_curcujin_1000_11.jpg"
-   ],
-   "first_seen": "2026-11-30",
-   "seen_count": 1
-  }
+  "title_name": "자연하 커큐진 1박스"
  },
  "32": {
   "history": [
@@ -2872,7 +2884,7 @@
   ],
   "title_name": "자연하 숨촉촉365 매일 가벼운 수분 습관"
  },
- "_crawled_at": "2026-11-30T12:31:19+09:00",
+ "_crawled_at": "2026-12-01T07:03:54+09:00",
  "_shared_banners": [
   "NNEditor/20260709/notice_banner_1080.jpg",
   "product/notice_banner_1080.jpg"
