@@ -215,29 +215,14 @@
      ]
     },
     "to": "2026-10-25"
-   }
-  ],
-  "current": {
-   "version": 6,
-   "minor": 0,
-   "since": "2026-10-25",
-   "struct_hash": "5cc8c867e555",
-   "image_count": 10,
-   "images": [
-    "web/product/detail_page_vegicel_1000.jpg",
-    "web/product/detail_page_vegicel_1000_01.jpg",
-    "web/product/detail_page_vegicel_1000_02.jpg",
-    "web/product/detail_page_vegicel_1000_03.jpg",
-    "web/product/detail_page_vegicel_1000_04.jpg",
-    "web/product/detail_page_vegicel_1000_05.jpg",
-    "web/product/detail_page_vegicel_1000_06.jpg",
-    "web/product/detail_page_vegicel_1000_07.jpg",
-    "web/product/detail_page_vegicel_1000_08.jpg",
-    "web/product/detail_page_vegicel_1000_09.jpg"
-   ],
-   "reason": "image_count 19→10",
-   "diff": {
-    "added": [
+   },
+   {
+    "version": 6,
+    "minor": 0,
+    "since": "2026-10-25",
+    "struct_hash": "5cc8c867e555",
+    "image_count": 10,
+    "images": [
      "web/product/detail_page_vegicel_1000.jpg",
      "web/product/detail_page_vegicel_1000_01.jpg",
      "web/product/detail_page_vegicel_1000_02.jpg",
@@ -249,27 +234,72 @@
      "web/product/detail_page_vegicel_1000_08.jpg",
      "web/product/detail_page_vegicel_1000_09.jpg"
     ],
-    "removed": [
-     "NNEditor/20250721/5BECB59CECA2855DED8190EB9DBCEC9798_EB82B4EBAAB8EC9790-EBB2A0ECA780EC8580-_03.gif",
-     "NNEditor/20250721/5BECB59CECA2855DED8190EB9DBCEC9798_EB82B4EBAAB8EC9790-EBB2A0ECA780EC8580-_09.gif",
-     "NNEditor/20250721/5BECB59CECA2855DED8190EB9DBCEC9798_EB82B4EBAAB8EC9790-EBB2A0ECA780EC8580-_11.gif",
-     "NNEditor/20250721/5BECB59CECA2855DED8190EB9DBCEC9798_EB82B4EBAAB8EC9790-EBB2A0ECA780EC8580-_14.gif",
-     "NNEditor/20251223/EB8BA4EC9AB4EBA19CEB939C2028229.jpeg",
-     "NNEditor/20260921/p26_about_board.jpg",
-     "NNEditor/20260921/p26_bag.jpg",
-     "NNEditor/20260921/p26_blend.jpg",
-     "NNEditor/20260921/p26_factory.jpg",
-     "NNEditor/20260921/p26_hero.jpg",
-     "NNEditor/20260921/p26_icon_delivery.jpg",
-     "NNEditor/20260921/p26_icon_notice.jpg",
-     "NNEditor/20260921/p26_icon_phone.jpg",
-     "NNEditor/20260921/p26_logo.jpg",
-     "NNEditor/20260921/p26_pharmacist.jpg",
-     "NNEditor/20260921/p26_point_photo.jpg",
-     "NNEditor/20260921/p26_seven_veg.jpg",
-     "NNEditor/20260921/p26_storage_photo.jpg",
-     "NNEditor/20260921/p26_summary_pouch.jpg"
-    ]
+    "reason": "image_count 19→10",
+    "diff": {
+     "added": [
+      "web/product/detail_page_vegicel_1000.jpg",
+      "web/product/detail_page_vegicel_1000_01.jpg",
+      "web/product/detail_page_vegicel_1000_02.jpg",
+      "web/product/detail_page_vegicel_1000_03.jpg",
+      "web/product/detail_page_vegicel_1000_04.jpg",
+      "web/product/detail_page_vegicel_1000_05.jpg",
+      "web/product/detail_page_vegicel_1000_06.jpg",
+      "web/product/detail_page_vegicel_1000_07.jpg",
+      "web/product/detail_page_vegicel_1000_08.jpg",
+      "web/product/detail_page_vegicel_1000_09.jpg"
+     ],
+     "removed": [
+      "NNEditor/20250721/5BECB59CECA2855DED8190EB9DBCEC9798_EB82B4EBAAB8EC9790-EBB2A0ECA780EC8580-_03.gif",
+      "NNEditor/20250721/5BECB59CECA2855DED8190EB9DBCEC9798_EB82B4EBAAB8EC9790-EBB2A0ECA780EC8580-_09.gif",
+      "NNEditor/20250721/5BECB59CECA2855DED8190EB9DBCEC9798_EB82B4EBAAB8EC9790-EBB2A0ECA780EC8580-_11.gif",
+      "NNEditor/20250721/5BECB59CECA2855DED8190EB9DBCEC9798_EB82B4EBAAB8EC9790-EBB2A0ECA780EC8580-_14.gif",
+      "NNEditor/20251223/EB8BA4EC9AB4EBA19CEB939C2028229.jpeg",
+      "NNEditor/20260921/p26_about_board.jpg",
+      "NNEditor/20260921/p26_bag.jpg",
+      "NNEditor/20260921/p26_blend.jpg",
+      "NNEditor/20260921/p26_factory.jpg",
+      "NNEditor/20260921/p26_hero.jpg",
+      "NNEditor/20260921/p26_icon_delivery.jpg",
+      "NNEditor/20260921/p26_icon_notice.jpg",
+      "NNEditor/20260921/p26_icon_phone.jpg",
+      "NNEditor/20260921/p26_logo.jpg",
+      "NNEditor/20260921/p26_pharmacist.jpg",
+      "NNEditor/20260921/p26_point_photo.jpg",
+      "NNEditor/20260921/p26_seven_veg.jpg",
+      "NNEditor/20260921/p26_storage_photo.jpg",
+      "NNEditor/20260921/p26_summary_pouch.jpg"
+     ]
+    },
+    "to": "2026-12-02"
+   }
+  ],
+  "current": {
+   "version": 7,
+   "minor": 0,
+   "since": "2026-12-02",
+   "struct_hash": "e3eb09111318",
+   "image_count": 12,
+   "images": [
+    "promotion/261201_review/00_2612review.jpg",
+    "product/notice_banner_1080.jpg",
+    "web/product/detail_page_vegicel_1000.jpg",
+    "web/product/detail_page_vegicel_1000_01.jpg",
+    "web/product/detail_page_vegicel_1000_02.jpg",
+    "web/product/detail_page_vegicel_1000_03.jpg",
+    "web/product/detail_page_vegicel_1000_04.jpg",
+    "web/product/detail_page_vegicel_1000_05.jpg",
+    "web/product/detail_page_vegicel_1000_06.jpg",
+    "web/product/detail_page_vegicel_1000_07.jpg",
+    "web/product/detail_page_vegicel_1000_08.jpg",
+    "web/product/detail_page_vegicel_1000_09.jpg"
+   ],
+   "reason": "image_count 10→12",
+   "diff": {
+    "added": [
+     "product/notice_banner_1080.jpg",
+     "promotion/261201_review/00_2612review.jpg"
+    ],
+    "removed": []
    }
   },
   "display_urls": [
@@ -350,26 +380,7 @@
     874
    ]
   ],
-  "title_name": "내몸에 베지셀 메이킹 7.4 - 국내산 원료 100% 건강한 채소과일즙",
-  "pending": {
-   "struct_hash": "e3eb09111318",
-   "images": [
-    "promotion/261201_review/00_2612review.jpg",
-    "product/notice_banner_1080.jpg",
-    "web/product/detail_page_vegicel_1000.jpg",
-    "web/product/detail_page_vegicel_1000_01.jpg",
-    "web/product/detail_page_vegicel_1000_02.jpg",
-    "web/product/detail_page_vegicel_1000_03.jpg",
-    "web/product/detail_page_vegicel_1000_04.jpg",
-    "web/product/detail_page_vegicel_1000_05.jpg",
-    "web/product/detail_page_vegicel_1000_06.jpg",
-    "web/product/detail_page_vegicel_1000_07.jpg",
-    "web/product/detail_page_vegicel_1000_08.jpg",
-    "web/product/detail_page_vegicel_1000_09.jpg"
-   ],
-   "first_seen": "2026-12-01",
-   "seen_count": 1
-  }
+  "title_name": "내몸에 베지셀 메이킹 7.4 - 국내산 원료 100% 건강한 채소과일즙"
  },
  "28": {
   "history": [
@@ -620,27 +631,14 @@
      ]
     },
     "to": "2026-10-25"
-   }
-  ],
-  "current": {
-   "version": 7,
-   "minor": 0,
-   "since": "2026-10-25",
-   "struct_hash": "9b4a8edb59f4",
-   "image_count": 8,
-   "images": [
-    "web/product/detail_page_greenjin_1000_01.jpg",
-    "web/product/detail_page_greenjin_1000_02.jpg",
-    "web/product/detail_page_greenjin_1000_03.jpg",
-    "web/product/detail_page_greenjin_1000_04.jpg",
-    "web/product/detail_page_greenjin_1000_05.jpg",
-    "web/product/detail_page_greenjin_1000_06.jpg",
-    "web/product/detail_page_greenjin_1000_07.jpg",
-    "web/product/detail_page_greenjin_1000_08.jpg"
-   ],
-   "reason": "image_count 29→8",
-   "diff": {
-    "added": [
+   },
+   {
+    "version": 7,
+    "minor": 0,
+    "since": "2026-10-25",
+    "struct_hash": "9b4a8edb59f4",
+    "image_count": 8,
+    "images": [
      "web/product/detail_page_greenjin_1000_01.jpg",
      "web/product/detail_page_greenjin_1000_02.jpg",
      "web/product/detail_page_greenjin_1000_03.jpg",
@@ -650,37 +648,78 @@
      "web/product/detail_page_greenjin_1000_07.jpg",
      "web/product/detail_page_greenjin_1000_08.jpg"
     ],
-    "removed": [
-     "NNEditor/20260708/cccf7968441625b139f246fa43fb8e0c.jpg",
-     "NNEditor/20260921/p28_box_dish.jpg",
-     "NNEditor/20260921/p28_box_veg.jpg",
-     "NNEditor/20260921/p28_easycut.jpg",
-     "NNEditor/20260921/p28_easycut_tail.jpg",
-     "NNEditor/20260921/p28_hero_product.jpg",
-     "NNEditor/20260921/p28_hero_top.jpg",
-     "NNEditor/20260921/p28_paper_bottom.jpg",
-     "NNEditor/20260921/p28_paper_end.jpg",
-     "NNEditor/20260921/p28_paper_top.jpg",
-     "NNEditor/20260921/p28_paper_veg_top.jpg",
-     "NNEditor/20260921/p28_pharmacist.jpg",
-     "NNEditor/20260921/p28_powder.jpg",
-     "NNEditor/20260921/p28_recipe_egg.jpg",
-     "NNEditor/20260921/p28_recipe_latte.jpg",
-     "NNEditor/20260921/p28_recipe_water.jpg",
-     "NNEditor/20260921/p28_recipe_yogurt.jpg",
-     "NNEditor/20260921/p28_seal.jpg",
-     "NNEditor/20260921/p28_sign.jpg",
-     "NNEditor/20260921/p28_step1.jpg",
-     "NNEditor/20260921/p28_step2.jpg",
-     "NNEditor/20260921/p28_step3.jpg",
-     "NNEditor/20260921/p28_stick_dish.jpg",
-     "NNEditor/20260921/p28_stick_flat.jpg",
-     "NNEditor/20260921/p28_team.jpg",
-     "NNEditor/20260921/p28_veg5.jpg",
-     "NNEditor/20260921/p28_who_child.jpg",
-     "NNEditor/20260921/p28_who_senior.jpg",
-     "NNEditor/20260921/p28_who_worker.jpg"
-    ]
+    "reason": "image_count 29→8",
+    "diff": {
+     "added": [
+      "web/product/detail_page_greenjin_1000_01.jpg",
+      "web/product/detail_page_greenjin_1000_02.jpg",
+      "web/product/detail_page_greenjin_1000_03.jpg",
+      "web/product/detail_page_greenjin_1000_04.jpg",
+      "web/product/detail_page_greenjin_1000_05.jpg",
+      "web/product/detail_page_greenjin_1000_06.jpg",
+      "web/product/detail_page_greenjin_1000_07.jpg",
+      "web/product/detail_page_greenjin_1000_08.jpg"
+     ],
+     "removed": [
+      "NNEditor/20260708/cccf7968441625b139f246fa43fb8e0c.jpg",
+      "NNEditor/20260921/p28_box_dish.jpg",
+      "NNEditor/20260921/p28_box_veg.jpg",
+      "NNEditor/20260921/p28_easycut.jpg",
+      "NNEditor/20260921/p28_easycut_tail.jpg",
+      "NNEditor/20260921/p28_hero_product.jpg",
+      "NNEditor/20260921/p28_hero_top.jpg",
+      "NNEditor/20260921/p28_paper_bottom.jpg",
+      "NNEditor/20260921/p28_paper_end.jpg",
+      "NNEditor/20260921/p28_paper_top.jpg",
+      "NNEditor/20260921/p28_paper_veg_top.jpg",
+      "NNEditor/20260921/p28_pharmacist.jpg",
+      "NNEditor/20260921/p28_powder.jpg",
+      "NNEditor/20260921/p28_recipe_egg.jpg",
+      "NNEditor/20260921/p28_recipe_latte.jpg",
+      "NNEditor/20260921/p28_recipe_water.jpg",
+      "NNEditor/20260921/p28_recipe_yogurt.jpg",
+      "NNEditor/20260921/p28_seal.jpg",
+      "NNEditor/20260921/p28_sign.jpg",
+      "NNEditor/20260921/p28_step1.jpg",
+      "NNEditor/20260921/p28_step2.jpg",
+      "NNEditor/20260921/p28_step3.jpg",
+      "NNEditor/20260921/p28_stick_dish.jpg",
+      "NNEditor/20260921/p28_stick_flat.jpg",
+      "NNEditor/20260921/p28_team.jpg",
+      "NNEditor/20260921/p28_veg5.jpg",
+      "NNEditor/20260921/p28_who_child.jpg",
+      "NNEditor/20260921/p28_who_senior.jpg",
+      "NNEditor/20260921/p28_who_worker.jpg"
+     ]
+    },
+    "to": "2026-12-02"
+   }
+  ],
+  "current": {
+   "version": 8,
+   "minor": 0,
+   "since": "2026-12-02",
+   "struct_hash": "88f43029d7f7",
+   "image_count": 10,
+   "images": [
+    "NNEditor/20261201/1796085106573.png",
+    "product/notice_banner_1080.jpg",
+    "web/product/detail_page_greenjin_1000_01.jpg",
+    "web/product/detail_page_greenjin_1000_02.jpg",
+    "web/product/detail_page_greenjin_1000_03.jpg",
+    "web/product/detail_page_greenjin_1000_04.jpg",
+    "web/product/detail_page_greenjin_1000_05.jpg",
+    "web/product/detail_page_greenjin_1000_06.jpg",
+    "web/product/detail_page_greenjin_1000_07.jpg",
+    "web/product/detail_page_greenjin_1000_08.jpg"
+   ],
+   "reason": "image_count 8→10",
+   "diff": {
+    "added": [
+     "NNEditor/20261201/1796085106573.png",
+     "product/notice_banner_1080.jpg"
+    ],
+    "removed": []
    }
   },
   "display_urls": [
@@ -749,24 +788,7 @@
     1883
    ]
   ],
-  "title_name": "자연하 그린진 원스틱 1박스 – 유기농 동결건조 야채 건강분말",
-  "pending": {
-   "struct_hash": "88f43029d7f7",
-   "images": [
-    "NNEditor/20261201/1796085106573.png",
-    "product/notice_banner_1080.jpg",
-    "web/product/detail_page_greenjin_1000_01.jpg",
-    "web/product/detail_page_greenjin_1000_02.jpg",
-    "web/product/detail_page_greenjin_1000_03.jpg",
-    "web/product/detail_page_greenjin_1000_04.jpg",
-    "web/product/detail_page_greenjin_1000_05.jpg",
-    "web/product/detail_page_greenjin_1000_06.jpg",
-    "web/product/detail_page_greenjin_1000_07.jpg",
-    "web/product/detail_page_greenjin_1000_08.jpg"
-   ],
-   "first_seen": "2026-12-01",
-   "seen_count": 1
-  }
+  "title_name": "자연하 그린진 원스틱 1박스 – 유기농 동결건조 야채 건강분말"
  },
  "31": {
   "history": [
@@ -1074,15 +1096,48 @@
      "removed": []
     },
     "to": "2026-12-01"
+   },
+   {
+    "version": 8,
+    "minor": 0,
+    "since": "2026-12-01",
+    "struct_hash": "3d7b52050d0d",
+    "image_count": 12,
+    "images": [
+     "promotion/261125_cur_soldout/renewal_curcumin_banner_2.png",
+     "web/product/detail_page_curcujin_1000_01.jpg",
+     "web/product/detail_page_curcujin_1000_02.jpg",
+     "web/product/detail_page_curcujin_1000_03.jpg",
+     "web/product/detail_page_curcujin_1000_04.jpg",
+     "web/product/detail_page_curcujin_1000_05.jpg",
+     "web/product/detail_page_curcujin_1000_06.jpg",
+     "web/product/detail_page_curcujin_1000_07.jpg",
+     "web/product/detail_page_curcujin_1000_08.jpg",
+     "web/product/detail_page_curcujin_1000_09.jpg",
+     "web/product/detail_page_curcujin_1000_10.jpg",
+     "web/product/detail_page_curcujin_1000_11.jpg"
+    ],
+    "reason": "앞 3장 중 교체 (구간 [1])",
+    "diff": {
+     "added": [
+      "promotion/261125_cur_soldout/renewal_curcumin_banner_2.png"
+     ],
+     "removed": [
+      "promotion/261125_cur_soldout/renewal_curcujin_banner_2.jpg"
+     ]
+    },
+    "to": "2026-12-02"
    }
   ],
   "current": {
-   "version": 8,
+   "version": 9,
    "minor": 0,
-   "since": "2026-12-01",
-   "struct_hash": "3d7b52050d0d",
-   "image_count": 12,
+   "since": "2026-12-02",
+   "struct_hash": "21372095fa85",
+   "image_count": 14,
    "images": [
+    "NNEditor/20261201/1796085132402.png",
+    "product/notice_banner_1080.jpg",
     "promotion/261125_cur_soldout/renewal_curcumin_banner_2.png",
     "web/product/detail_page_curcujin_1000_01.jpg",
     "web/product/detail_page_curcujin_1000_02.jpg",
@@ -1096,14 +1151,13 @@
     "web/product/detail_page_curcujin_1000_10.jpg",
     "web/product/detail_page_curcujin_1000_11.jpg"
    ],
-   "reason": "앞 3장 중 교체 (구간 [1])",
+   "reason": "image_count 12→14",
    "diff": {
     "added": [
-     "promotion/261125_cur_soldout/renewal_curcumin_banner_2.png"
+     "NNEditor/20261201/1796085132402.png",
+     "product/notice_banner_1080.jpg"
     ],
-    "removed": [
-     "promotion/261125_cur_soldout/renewal_curcujin_banner_2.jpg"
-    ]
+    "removed": []
    }
   },
   "display_urls": [
@@ -1196,28 +1250,7 @@
     1775
    ]
   ],
-  "title_name": "자연하 커큐진 1박스",
-  "pending": {
-   "struct_hash": "21372095fa85",
-   "images": [
-    "NNEditor/20261201/1796085132402.png",
-    "product/notice_banner_1080.jpg",
-    "promotion/261125_cur_soldout/renewal_curcumin_banner_2.png",
-    "web/product/detail_page_curcujin_1000_01.jpg",
-    "web/product/detail_page_curcujin_1000_02.jpg",
-    "web/product/detail_page_curcujin_1000_03.jpg",
-    "web/product/detail_page_curcujin_1000_04.jpg",
-    "web/product/detail_page_curcujin_1000_05.jpg",
-    "web/product/detail_page_curcujin_1000_06.jpg",
-    "web/product/detail_page_curcujin_1000_07.jpg",
-    "web/product/detail_page_curcujin_1000_08.jpg",
-    "web/product/detail_page_curcujin_1000_09.jpg",
-    "web/product/detail_page_curcujin_1000_10.jpg",
-    "web/product/detail_page_curcujin_1000_11.jpg"
-   ],
-   "first_seen": "2026-12-01",
-   "seen_count": 1
-  }
+  "title_name": "자연하 커큐진 1박스"
  },
  "32": {
   "history": [
@@ -1390,28 +1423,14 @@
      ]
     },
     "to": "2026-10-25"
-   }
-  ],
-  "current": {
-   "version": 7,
-   "minor": 0,
-   "since": "2026-10-25",
-   "struct_hash": "cee75ddca0c9",
-   "image_count": 9,
-   "images": [
-    "web/product/detail_page_berryveryjin_1000_01.jpg",
-    "web/product/detail_page_berryveryjin_1000_02.jpg",
-    "web/product/detail_page_berryveryjin_1000_03.jpg",
-    "web/product/detail_page_berryveryjin_1000_04.jpg",
-    "web/product/detail_page_berryveryjin_1000_05.jpg",
-    "web/product/detail_page_berryveryjin_1000_06.jpg",
-    "web/product/detail_page_berryveryjin_1000_07.jpg",
-    "web/product/detail_page_berryveryjin_1000_08.jpg",
-    "web/product/detail_page_berryveryjin_1000_09.jpg"
-   ],
-   "reason": "image_count 13→9",
-   "diff": {
-    "added": [
+   },
+   {
+    "version": 7,
+    "minor": 0,
+    "since": "2026-10-25",
+    "struct_hash": "cee75ddca0c9",
+    "image_count": 9,
+    "images": [
      "web/product/detail_page_berryveryjin_1000_01.jpg",
      "web/product/detail_page_berryveryjin_1000_02.jpg",
      "web/product/detail_page_berryveryjin_1000_03.jpg",
@@ -1422,21 +1441,64 @@
      "web/product/detail_page_berryveryjin_1000_08.jpg",
      "web/product/detail_page_berryveryjin_1000_09.jpg"
     ],
-    "removed": [
-     "NNEditor/20260925/p32_aronia_bowl.jpg",
-     "NNEditor/20260925/p32_aronia_tree.jpg",
-     "NNEditor/20260925/p32_card_aloe.jpg",
-     "NNEditor/20260925/p32_card_aronia.jpg",
-     "NNEditor/20260925/p32_card_goji.jpg",
-     "NNEditor/20260925/p32_card_hovenia.jpg",
-     "NNEditor/20260925/p32_goji.jpg",
-     "NNEditor/20260925/p32_haccp.jpg",
-     "NNEditor/20260925/p32_hero.jpg",
-     "NNEditor/20260925/p32_official_badge.jpg",
-     "NNEditor/20260925/p32_pharmacist.jpg",
-     "NNEditor/20260925/p32_product.jpg",
-     "NNEditor/20260925/p32_team.jpg"
-    ]
+    "reason": "image_count 13→9",
+    "diff": {
+     "added": [
+      "web/product/detail_page_berryveryjin_1000_01.jpg",
+      "web/product/detail_page_berryveryjin_1000_02.jpg",
+      "web/product/detail_page_berryveryjin_1000_03.jpg",
+      "web/product/detail_page_berryveryjin_1000_04.jpg",
+      "web/product/detail_page_berryveryjin_1000_05.jpg",
+      "web/product/detail_page_berryveryjin_1000_06.jpg",
+      "web/product/detail_page_berryveryjin_1000_07.jpg",
+      "web/product/detail_page_berryveryjin_1000_08.jpg",
+      "web/product/detail_page_berryveryjin_1000_09.jpg"
+     ],
+     "removed": [
+      "NNEditor/20260925/p32_aronia_bowl.jpg",
+      "NNEditor/20260925/p32_aronia_tree.jpg",
+      "NNEditor/20260925/p32_card_aloe.jpg",
+      "NNEditor/20260925/p32_card_aronia.jpg",
+      "NNEditor/20260925/p32_card_goji.jpg",
+      "NNEditor/20260925/p32_card_hovenia.jpg",
+      "NNEditor/20260925/p32_goji.jpg",
+      "NNEditor/20260925/p32_haccp.jpg",
+      "NNEditor/20260925/p32_hero.jpg",
+      "NNEditor/20260925/p32_official_badge.jpg",
+      "NNEditor/20260925/p32_pharmacist.jpg",
+      "NNEditor/20260925/p32_product.jpg",
+      "NNEditor/20260925/p32_team.jpg"
+     ]
+    },
+    "to": "2026-12-02"
+   }
+  ],
+  "current": {
+   "version": 8,
+   "minor": 0,
+   "since": "2026-12-02",
+   "struct_hash": "3dce8ffd78a3",
+   "image_count": 11,
+   "images": [
+    "NNEditor/20261201/1796085176977.png",
+    "product/notice_banner_1080.jpg",
+    "web/product/detail_page_berryveryjin_1000_01.jpg",
+    "web/product/detail_page_berryveryjin_1000_02.jpg",
+    "web/product/detail_page_berryveryjin_1000_03.jpg",
+    "web/product/detail_page_berryveryjin_1000_04.jpg",
+    "web/product/detail_page_berryveryjin_1000_05.jpg",
+    "web/product/detail_page_berryveryjin_1000_06.jpg",
+    "web/product/detail_page_berryveryjin_1000_07.jpg",
+    "web/product/detail_page_berryveryjin_1000_08.jpg",
+    "web/product/detail_page_berryveryjin_1000_09.jpg"
+   ],
+   "reason": "image_count 9→11",
+   "diff": {
+    "added": [
+     "NNEditor/20261201/1796085176977.png",
+     "product/notice_banner_1080.jpg"
+    ],
+    "removed": []
    }
   },
   "display_urls": [
@@ -1511,25 +1573,7 @@
     1156
    ]
   ],
-  "title_name": "자연하 베리베라진 – 아로니아 &amp; 알로에 건강젤리",
-  "pending": {
-   "struct_hash": "3dce8ffd78a3",
-   "images": [
-    "NNEditor/20261201/1796085176977.png",
-    "product/notice_banner_1080.jpg",
-    "web/product/detail_page_berryveryjin_1000_01.jpg",
-    "web/product/detail_page_berryveryjin_1000_02.jpg",
-    "web/product/detail_page_berryveryjin_1000_03.jpg",
-    "web/product/detail_page_berryveryjin_1000_04.jpg",
-    "web/product/detail_page_berryveryjin_1000_05.jpg",
-    "web/product/detail_page_berryveryjin_1000_06.jpg",
-    "web/product/detail_page_berryveryjin_1000_07.jpg",
-    "web/product/detail_page_berryveryjin_1000_08.jpg",
-    "web/product/detail_page_berryveryjin_1000_09.jpg"
-   ],
-   "first_seen": "2026-12-01",
-   "seen_count": 1
-  }
+  "title_name": "자연하 베리베라진 – 아로니아 &amp; 알로에 건강젤리"
  },
  "40": {
   "history": [
@@ -1670,51 +1714,75 @@
      ]
     },
     "to": "2026-10-25"
-   }
-  ],
-  "current": {
-   "version": 5,
-   "minor": 0,
-   "since": "2026-10-25",
-   "struct_hash": "672277b699c2",
-   "image_count": 4,
-   "images": [
-    "NNEditor/20261023/ED8190EB9DBCEC9798_EC8AA4ED8594EB9DBCECA7841.jpg",
-    "NNEditor/20261023/ED8190EB9DBCEC9798_EC8AA4ED8594EB9DBCECA7842_ECA080EC9AA9EB9F89.gif",
-    "NNEditor/20261023/ED8190EB9DBCEC9798_EC8AA4ED8594EB9DBCECA7843.jpg",
-    "NNEditor/20261023/ED8190EB9DBCEC9798_EC8AA4ED8594EB9DBCECA7844_ECA3BCEC868CEBB380EAB2BD.jpg"
-   ],
-   "reason": "image_count 21→4",
-   "diff": {
-    "added": [
+   },
+   {
+    "version": 5,
+    "minor": 0,
+    "since": "2026-10-25",
+    "struct_hash": "672277b699c2",
+    "image_count": 4,
+    "images": [
      "NNEditor/20261023/ED8190EB9DBCEC9798_EC8AA4ED8594EB9DBCECA7841.jpg",
      "NNEditor/20261023/ED8190EB9DBCEC9798_EC8AA4ED8594EB9DBCECA7842_ECA080EC9AA9EB9F89.gif",
      "NNEditor/20261023/ED8190EB9DBCEC9798_EC8AA4ED8594EB9DBCECA7843.jpg",
      "NNEditor/20261023/ED8190EB9DBCEC9798_EC8AA4ED8594EB9DBCECA7844_ECA3BCEC868CEBB380EAB2BD.jpg"
     ],
-    "removed": [
-     "NNEditor/20250827/ED8190EB9DBCEC9798_EC8AA4ED8594EB9DBCECA7842_ECA080EC9AA9EB9F89.gif",
-     "NNEditor/20260925/p40_bag.jpg",
-     "NNEditor/20260925/p40_family_box.jpg",
-     "NNEditor/20260925/p40_herbs.jpg",
-     "NNEditor/20260925/p40_hero_box.jpg",
-     "NNEditor/20260925/p40_icons.jpg",
-     "NNEditor/20260925/p40_ing1_milkthistle.jpg",
-     "NNEditor/20260925/p40_ing2_yeast.jpg",
-     "NNEditor/20260925/p40_ing3_spirulina.jpg",
-     "NNEditor/20260925/p40_ing4_chlorella.jpg",
-     "NNEditor/20260925/p40_ing5_mugwort.jpg",
-     "NNEditor/20260925/p40_ing6_ogapi.jpg",
-     "NNEditor/20260925/p40_ing7_sansuyu.jpg",
-     "NNEditor/20260925/p40_ing8_hwanggeum.jpg",
-     "NNEditor/20260925/p40_logo.jpg",
-     "NNEditor/20260925/p40_rec1_tired.jpg",
-     "NNEditor/20260925/p40_rec2_herb.jpg",
-     "NNEditor/20260925/p40_rec3_family.jpg",
-     "NNEditor/20260925/p40_rec4_drink.jpg",
-     "NNEditor/20260925/p40_sansuyu.jpg",
-     "NNEditor/20260925/p40_sticks.jpg"
-    ]
+    "reason": "image_count 21→4",
+    "diff": {
+     "added": [
+      "NNEditor/20261023/ED8190EB9DBCEC9798_EC8AA4ED8594EB9DBCECA7841.jpg",
+      "NNEditor/20261023/ED8190EB9DBCEC9798_EC8AA4ED8594EB9DBCECA7842_ECA080EC9AA9EB9F89.gif",
+      "NNEditor/20261023/ED8190EB9DBCEC9798_EC8AA4ED8594EB9DBCECA7843.jpg",
+      "NNEditor/20261023/ED8190EB9DBCEC9798_EC8AA4ED8594EB9DBCECA7844_ECA3BCEC868CEBB380EAB2BD.jpg"
+     ],
+     "removed": [
+      "NNEditor/20250827/ED8190EB9DBCEC9798_EC8AA4ED8594EB9DBCECA7842_ECA080EC9AA9EB9F89.gif",
+      "NNEditor/20260925/p40_bag.jpg",
+      "NNEditor/20260925/p40_family_box.jpg",
+      "NNEditor/20260925/p40_herbs.jpg",
+      "NNEditor/20260925/p40_hero_box.jpg",
+      "NNEditor/20260925/p40_icons.jpg",
+      "NNEditor/20260925/p40_ing1_milkthistle.jpg",
+      "NNEditor/20260925/p40_ing2_yeast.jpg",
+      "NNEditor/20260925/p40_ing3_spirulina.jpg",
+      "NNEditor/20260925/p40_ing4_chlorella.jpg",
+      "NNEditor/20260925/p40_ing5_mugwort.jpg",
+      "NNEditor/20260925/p40_ing6_ogapi.jpg",
+      "NNEditor/20260925/p40_ing7_sansuyu.jpg",
+      "NNEditor/20260925/p40_ing8_hwanggeum.jpg",
+      "NNEditor/20260925/p40_logo.jpg",
+      "NNEditor/20260925/p40_rec1_tired.jpg",
+      "NNEditor/20260925/p40_rec2_herb.jpg",
+      "NNEditor/20260925/p40_rec3_family.jpg",
+      "NNEditor/20260925/p40_rec4_drink.jpg",
+      "NNEditor/20260925/p40_sansuyu.jpg",
+      "NNEditor/20260925/p40_sticks.jpg"
+     ]
+    },
+    "to": "2026-12-02"
+   }
+  ],
+  "current": {
+   "version": 6,
+   "minor": 0,
+   "since": "2026-12-02",
+   "struct_hash": "d45481b1b2e5",
+   "image_count": 6,
+   "images": [
+    "NNEditor/20261201/1796085190058.png",
+    "product/notice_banner_1080.jpg",
+    "NNEditor/20261023/ED8190EB9DBCEC9798_EC8AA4ED8594EB9DBCECA7841.jpg",
+    "NNEditor/20261023/ED8190EB9DBCEC9798_EC8AA4ED8594EB9DBCECA7842_ECA080EC9AA9EB9F89.gif",
+    "NNEditor/20261023/ED8190EB9DBCEC9798_EC8AA4ED8594EB9DBCECA7843.jpg",
+    "NNEditor/20261023/ED8190EB9DBCEC9798_EC8AA4ED8594EB9DBCECA7844_ECA3BCEC868CEBB380EAB2BD.jpg"
+   ],
+   "reason": "image_count 4→6",
+   "diff": {
+    "added": [
+     "NNEditor/20261201/1796085190058.png",
+     "product/notice_banner_1080.jpg"
+    ],
+    "removed": []
    }
   },
   "display_urls": [
@@ -1759,20 +1827,7 @@
     11634
    ]
   ],
-  "title_name": "자연하 스텔라진",
-  "pending": {
-   "struct_hash": "d45481b1b2e5",
-   "images": [
-    "NNEditor/20261201/1796085190058.png",
-    "product/notice_banner_1080.jpg",
-    "NNEditor/20261023/ED8190EB9DBCEC9798_EC8AA4ED8594EB9DBCECA7841.jpg",
-    "NNEditor/20261023/ED8190EB9DBCEC9798_EC8AA4ED8594EB9DBCECA7842_ECA080EC9AA9EB9F89.gif",
-    "NNEditor/20261023/ED8190EB9DBCEC9798_EC8AA4ED8594EB9DBCECA7843.jpg",
-    "NNEditor/20261023/ED8190EB9DBCEC9798_EC8AA4ED8594EB9DBCECA7844_ECA3BCEC868CEBB380EAB2BD.jpg"
-   ],
-   "first_seen": "2026-12-01",
-   "seen_count": 1
-  }
+  "title_name": "자연하 스텔라진"
  },
  "44": {
   "history": [
@@ -1980,25 +2035,14 @@
      ]
     },
     "to": "2026-10-25"
-   }
-  ],
-  "current": {
-   "version": 6,
-   "minor": 0,
-   "since": "2026-10-25",
-   "struct_hash": "bd1b2868136f",
-   "image_count": 6,
-   "images": [
-    "%ED%81%AC%EB%A6%AC%EB%85%B8%EC%A7%84/01.png",
-    "%ED%81%AC%EB%A6%AC%EB%85%B8%EC%A7%84/02.gif",
-    "%ED%81%AC%EB%A6%AC%EB%85%B8%EC%A7%84/03.png",
-    "%ED%81%AC%EB%A6%AC%EB%85%B8%EC%A7%84/04.png",
-    "%ED%81%AC%EB%A6%AC%EB%85%B8%EC%A7%84/05.png",
-    "%ED%81%AC%EB%A6%AC%EB%85%B8%EC%A7%84/06.png"
-   ],
-   "reason": "image_count 26→6",
-   "diff": {
-    "added": [
+   },
+   {
+    "version": 6,
+    "minor": 0,
+    "since": "2026-10-25",
+    "struct_hash": "bd1b2868136f",
+    "image_count": 6,
+    "images": [
      "%ED%81%AC%EB%A6%AC%EB%85%B8%EC%A7%84/01.png",
      "%ED%81%AC%EB%A6%AC%EB%85%B8%EC%A7%84/02.gif",
      "%ED%81%AC%EB%A6%AC%EB%85%B8%EC%A7%84/03.png",
@@ -2006,34 +2050,71 @@
      "%ED%81%AC%EB%A6%AC%EB%85%B8%EC%A7%84/05.png",
      "%ED%81%AC%EB%A6%AC%EB%85%B8%EC%A7%84/06.png"
     ],
-    "removed": [
-     "NNEditor/20260925/p44_badge.jpg",
-     "NNEditor/20260925/p44_bag.jpg",
-     "NNEditor/20260925/p44_box_open.jpg",
-     "NNEditor/20260925/p44_brand_cricket.jpg",
-     "NNEditor/20260925/p44_brand_ginseng.jpg",
-     "NNEditor/20260925/p44_brand_rice.jpg",
-     "NNEditor/20260925/p44_hero_box.jpg",
-     "NNEditor/20260925/p44_icon_01.jpg",
-     "NNEditor/20260925/p44_icon_02.jpg",
-     "NNEditor/20260925/p44_icon_03.jpg",
-     "NNEditor/20260925/p44_ing_angelica.jpg",
-     "NNEditor/20260925/p44_ing_cricket.jpg",
-     "NNEditor/20260925/p44_ing_ginseng.jpg",
-     "NNEditor/20260925/p44_ing_liriope.jpg",
-     "NNEditor/20260925/p44_ing_maca.jpg",
-     "NNEditor/20260925/p44_ing_peony.jpg",
-     "NNEditor/20260925/p44_ing_rehmannia.jpg",
-     "NNEditor/20260925/p44_ing_rice.jpg",
-     "NNEditor/20260925/p44_ing_tryptophan.jpg",
-     "NNEditor/20260925/p44_ing_xylitol.jpg",
-     "NNEditor/20260925/p44_kim.jpg",
-     "NNEditor/20260925/p44_logo_jayeonha.jpg",
-     "NNEditor/20260925/p44_official_badge.jpg",
-     "NNEditor/20260925/p44_pour.jpg",
-     "NNEditor/20260925/p44_sticks5.jpg",
-     "NNEditor/20260925/p44_team.jpg"
-    ]
+    "reason": "image_count 26→6",
+    "diff": {
+     "added": [
+      "%ED%81%AC%EB%A6%AC%EB%85%B8%EC%A7%84/01.png",
+      "%ED%81%AC%EB%A6%AC%EB%85%B8%EC%A7%84/02.gif",
+      "%ED%81%AC%EB%A6%AC%EB%85%B8%EC%A7%84/03.png",
+      "%ED%81%AC%EB%A6%AC%EB%85%B8%EC%A7%84/04.png",
+      "%ED%81%AC%EB%A6%AC%EB%85%B8%EC%A7%84/05.png",
+      "%ED%81%AC%EB%A6%AC%EB%85%B8%EC%A7%84/06.png"
+     ],
+     "removed": [
+      "NNEditor/20260925/p44_badge.jpg",
+      "NNEditor/20260925/p44_bag.jpg",
+      "NNEditor/20260925/p44_box_open.jpg",
+      "NNEditor/20260925/p44_brand_cricket.jpg",
+      "NNEditor/20260925/p44_brand_ginseng.jpg",
+      "NNEditor/20260925/p44_brand_rice.jpg",
+      "NNEditor/20260925/p44_hero_box.jpg",
+      "NNEditor/20260925/p44_icon_01.jpg",
+      "NNEditor/20260925/p44_icon_02.jpg",
+      "NNEditor/20260925/p44_icon_03.jpg",
+      "NNEditor/20260925/p44_ing_angelica.jpg",
+      "NNEditor/20260925/p44_ing_cricket.jpg",
+      "NNEditor/20260925/p44_ing_ginseng.jpg",
+      "NNEditor/20260925/p44_ing_liriope.jpg",
+      "NNEditor/20260925/p44_ing_maca.jpg",
+      "NNEditor/20260925/p44_ing_peony.jpg",
+      "NNEditor/20260925/p44_ing_rehmannia.jpg",
+      "NNEditor/20260925/p44_ing_rice.jpg",
+      "NNEditor/20260925/p44_ing_tryptophan.jpg",
+      "NNEditor/20260925/p44_ing_xylitol.jpg",
+      "NNEditor/20260925/p44_kim.jpg",
+      "NNEditor/20260925/p44_logo_jayeonha.jpg",
+      "NNEditor/20260925/p44_official_badge.jpg",
+      "NNEditor/20260925/p44_pour.jpg",
+      "NNEditor/20260925/p44_sticks5.jpg",
+      "NNEditor/20260925/p44_team.jpg"
+     ]
+    },
+    "to": "2026-12-02"
+   }
+  ],
+  "current": {
+   "version": 7,
+   "minor": 0,
+   "since": "2026-12-02",
+   "struct_hash": "538328e00a55",
+   "image_count": 8,
+   "images": [
+    "NNEditor/20261201/1796085220354.png",
+    "product/notice_banner_1080.jpg",
+    "%ED%81%AC%EB%A6%AC%EB%85%B8%EC%A7%84/01.png",
+    "%ED%81%AC%EB%A6%AC%EB%85%B8%EC%A7%84/02.gif",
+    "%ED%81%AC%EB%A6%AC%EB%85%B8%EC%A7%84/03.png",
+    "%ED%81%AC%EB%A6%AC%EB%85%B8%EC%A7%84/04.png",
+    "%ED%81%AC%EB%A6%AC%EB%85%B8%EC%A7%84/05.png",
+    "%ED%81%AC%EB%A6%AC%EB%85%B8%EC%A7%84/06.png"
+   ],
+   "reason": "image_count 6→8",
+   "diff": {
+    "added": [
+     "NNEditor/20261201/1796085220354.png",
+     "product/notice_banner_1080.jpg"
+    ],
+    "removed": []
    }
   },
   "display_urls": [
@@ -2090,22 +2171,7 @@
     1595
    ]
   ],
-  "title_name": "자연하 크리노진 2.5 g x 30포",
-  "pending": {
-   "struct_hash": "538328e00a55",
-   "images": [
-    "NNEditor/20261201/1796085220354.png",
-    "product/notice_banner_1080.jpg",
-    "%ED%81%AC%EB%A6%AC%EB%85%B8%EC%A7%84/01.png",
-    "%ED%81%AC%EB%A6%AC%EB%85%B8%EC%A7%84/02.gif",
-    "%ED%81%AC%EB%A6%AC%EB%85%B8%EC%A7%84/03.png",
-    "%ED%81%AC%EB%A6%AC%EB%85%B8%EC%A7%84/04.png",
-    "%ED%81%AC%EB%A6%AC%EB%85%B8%EC%A7%84/05.png",
-    "%ED%81%AC%EB%A6%AC%EB%85%B8%EC%A7%84/06.png"
-   ],
-   "first_seen": "2026-12-01",
-   "seen_count": 1
-  }
+  "title_name": "자연하 크리노진 2.5 g x 30포"
  },
  "46": {
   "history": [
@@ -2891,15 +2957,50 @@
      ]
     },
     "to": "2026-11-06"
+   },
+   {
+    "version": 7,
+    "minor": 0,
+    "since": "2026-11-06",
+    "struct_hash": "ca731c474c29",
+    "image_count": 14,
+    "images": [
+     "product/soom/261002ver/detail_page_breathmoist365_1000_01.jpg",
+     "product/soom/261002ver/detail_page_breathmoist365_1000_02.jpg",
+     "product/soom/261002ver/detail_page_breathmoist365_1000_03.jpg",
+     "product/soom/261002ver/detail_page_breathmoist365_1000_04.jpg",
+     "product/soom/261002ver/detail_page_breathmoist365_1000_05.jpg",
+     "product/soom/261002ver/detail_page_breathmoist365_1000_06_1.jpg",
+     "product/soom/261002ver/detail_page_breathmoist365_1000_06_2.gif",
+     "product/soom/261002ver/detail_page_breathmoist365_1000_06_3.jpg",
+     "product/soom/261002ver/detail_page_breathmoist365_1000_07.jpg",
+     "product/soom/261002ver/detail_page_breathmoist365_1000_08.jpg",
+     "product/soom/261002ver/detail_page_breathmoist365_1000_09.jpg",
+     "product/soom/261002ver/detail_page_breathmoist365_1000_10.jpg",
+     "product/soom/261002ver/detail_page_breathmoist365_1000_11.jpg",
+     "product/soom/261002ver/detail_page_breathmoist365_1000_12.jpg"
+    ],
+    "reason": "image_count 17→14",
+    "diff": {
+     "added": [],
+     "removed": [
+      "promotion/261102_soom/promotion_main_1000_01.jpg",
+      "promotion/261102_soom/promotion_main_1000_02.png",
+      "promotion/261102_soom/promotion_main_1000_03.png"
+     ]
+    },
+    "to": "2026-12-02"
    }
   ],
   "current": {
-   "version": 7,
+   "version": 8,
    "minor": 0,
-   "since": "2026-11-06",
-   "struct_hash": "ca731c474c29",
-   "image_count": 14,
+   "since": "2026-12-02",
+   "struct_hash": "53a98b14c204",
+   "image_count": 16,
    "images": [
+    "NNEditor/20261201/1796085234453.png",
+    "product/notice_banner_1080.jpg",
     "product/soom/261002ver/detail_page_breathmoist365_1000_01.jpg",
     "product/soom/261002ver/detail_page_breathmoist365_1000_02.jpg",
     "product/soom/261002ver/detail_page_breathmoist365_1000_03.jpg",
@@ -2915,14 +3016,13 @@
     "product/soom/261002ver/detail_page_breathmoist365_1000_11.jpg",
     "product/soom/261002ver/detail_page_breathmoist365_1000_12.jpg"
    ],
-   "reason": "image_count 17→14",
+   "reason": "image_count 14→16",
    "diff": {
-    "added": [],
-    "removed": [
-     "promotion/261102_soom/promotion_main_1000_01.jpg",
-     "promotion/261102_soom/promotion_main_1000_02.png",
-     "promotion/261102_soom/promotion_main_1000_03.png"
-    ]
+    "added": [
+     "NNEditor/20261201/1796085234453.png",
+     "product/notice_banner_1080.jpg"
+    ],
+    "removed": []
    }
   },
   "display_urls": [
@@ -3027,32 +3127,9 @@
     942
    ]
   ],
-  "title_name": "자연하 숨촉촉365 매일 가벼운 수분 습관",
-  "pending": {
-   "struct_hash": "53a98b14c204",
-   "images": [
-    "NNEditor/20261201/1796085234453.png",
-    "product/notice_banner_1080.jpg",
-    "product/soom/261002ver/detail_page_breathmoist365_1000_01.jpg",
-    "product/soom/261002ver/detail_page_breathmoist365_1000_02.jpg",
-    "product/soom/261002ver/detail_page_breathmoist365_1000_03.jpg",
-    "product/soom/261002ver/detail_page_breathmoist365_1000_04.jpg",
-    "product/soom/261002ver/detail_page_breathmoist365_1000_05.jpg",
-    "product/soom/261002ver/detail_page_breathmoist365_1000_06_1.jpg",
-    "product/soom/261002ver/detail_page_breathmoist365_1000_06_2.gif",
-    "product/soom/261002ver/detail_page_breathmoist365_1000_06_3.jpg",
-    "product/soom/261002ver/detail_page_breathmoist365_1000_07.jpg",
-    "product/soom/261002ver/detail_page_breathmoist365_1000_08.jpg",
-    "product/soom/261002ver/detail_page_breathmoist365_1000_09.jpg",
-    "product/soom/261002ver/detail_page_breathmoist365_1000_10.jpg",
-    "product/soom/261002ver/detail_page_breathmoist365_1000_11.jpg",
-    "product/soom/261002ver/detail_page_breathmoist365_1000_12.jpg"
-   ],
-   "first_seen": "2026-12-01",
-   "seen_count": 1
-  }
+  "title_name": "자연하 숨촉촉365 매일 가벼운 수분 습관"
  },
- "_crawled_at": "2026-12-01T19:59:35+09:00",
+ "_crawled_at": "2026-12-02T07:03:11+09:00",
  "_shared_banners": [],
  "59": {
   "display_urls": [
@@ -3685,64 +3762,69 @@
      ]
     },
     "to": "2026-10-25"
-   }
-  ],
-  "current": {
-   "version": 3,
-   "minor": 0,
-   "since": "2026-10-25",
-   "struct_hash": "c943a45f9fbf",
-   "image_count": 16,
-   "images": [
-    "청귤라이트/큐라엘_베지셀 청귤 라이트_01.jpg",
-    "청귤라이트/큐라엘_베지셀 청귤 라이트_02.jpg",
-    "청귤라이트/큐라엘_베지셀 청귤 라이트_03.gif",
-    "청귤라이트/큐라엘_베지셀 청귤 라이트_03.webp",
-    "청귤라이트/큐라엘_베지셀 청귤 라이트_04.jpg",
-    "청귤라이트/큐라엘_베지셀 청귤 라이트_05.jpg",
-    "청귤라이트/큐라엘_베지셀 청귤 라이트_06.jpg",
-    "청귤라이트/큐라엘_베지셀 청귤 라이트_07.jpg",
-    "청귤라이트/큐라엘_베지셀 청귤 라이트_08.jpg",
-    "청귤라이트/큐라엘_베지셀 청귤 라이트_09.gif",
-    "청귤라이트/큐라엘_베지셀 청귤 라이트_09.webp",
-    "청귤라이트/큐라엘_베지셀 청귤 라이트_10.jpg",
-    "청귤라이트/큐라엘_베지셀 청귤 라이트_11.jpg",
-    "청귤라이트/큐라엘_베지셀 청귤 라이트_12.gif",
-    "청귤라이트/큐라엘_베지셀 청귤 라이트_12.webp",
-    "청귤라이트/큐라엘_베지셀 청귤 라이트_13.jpg"
-   ],
-   "reason": "image_count 12→16",
-   "diff": {
-    "added": [
+   },
+   {
+    "version": 3,
+    "minor": 0,
+    "since": "2026-10-25",
+    "struct_hash": "c943a45f9fbf",
+    "image_count": 16,
+    "images": [
      "청귤라이트/큐라엘_베지셀 청귤 라이트_01.jpg",
      "청귤라이트/큐라엘_베지셀 청귤 라이트_02.jpg",
+     "청귤라이트/큐라엘_베지셀 청귤 라이트_03.gif",
      "청귤라이트/큐라엘_베지셀 청귤 라이트_03.webp",
      "청귤라이트/큐라엘_베지셀 청귤 라이트_04.jpg",
      "청귤라이트/큐라엘_베지셀 청귤 라이트_05.jpg",
      "청귤라이트/큐라엘_베지셀 청귤 라이트_06.jpg",
      "청귤라이트/큐라엘_베지셀 청귤 라이트_07.jpg",
      "청귤라이트/큐라엘_베지셀 청귤 라이트_08.jpg",
+     "청귤라이트/큐라엘_베지셀 청귤 라이트_09.gif",
      "청귤라이트/큐라엘_베지셀 청귤 라이트_09.webp",
      "청귤라이트/큐라엘_베지셀 청귤 라이트_10.jpg",
      "청귤라이트/큐라엘_베지셀 청귤 라이트_11.jpg",
+     "청귤라이트/큐라엘_베지셀 청귤 라이트_12.gif",
      "청귤라이트/큐라엘_베지셀 청귤 라이트_12.webp",
      "청귤라이트/큐라엘_베지셀 청귤 라이트_13.jpg"
     ],
-    "removed": [
-     "NNEditor/20251223/EB8BA4EC9AB4EBA19CEB939C2028129.jpeg",
-     "NNEditor/20260921/p42_board.jpg",
-     "NNEditor/20260921/p42_cheonggyul_box.jpg",
-     "NNEditor/20260921/p42_cheonggyul_tree.jpg",
-     "NNEditor/20260921/p42_glass.jpg",
-     "NNEditor/20260921/p42_hero.jpg",
-     "NNEditor/20260921/p42_ingredients_stack.jpg",
-     "NNEditor/20260921/p42_lineup.jpg",
-     "NNEditor/20260921/p42_pouch_yellow.jpg"
-    ]
+    "reason": "image_count 12→16",
+    "diff": {
+     "added": [
+      "청귤라이트/큐라엘_베지셀 청귤 라이트_01.jpg",
+      "청귤라이트/큐라엘_베지셀 청귤 라이트_02.jpg",
+      "청귤라이트/큐라엘_베지셀 청귤 라이트_03.webp",
+      "청귤라이트/큐라엘_베지셀 청귤 라이트_04.jpg",
+      "청귤라이트/큐라엘_베지셀 청귤 라이트_05.jpg",
+      "청귤라이트/큐라엘_베지셀 청귤 라이트_06.jpg",
+      "청귤라이트/큐라엘_베지셀 청귤 라이트_07.jpg",
+      "청귤라이트/큐라엘_베지셀 청귤 라이트_08.jpg",
+      "청귤라이트/큐라엘_베지셀 청귤 라이트_09.webp",
+      "청귤라이트/큐라엘_베지셀 청귤 라이트_10.jpg",
+      "청귤라이트/큐라엘_베지셀 청귤 라이트_11.jpg",
+      "청귤라이트/큐라엘_베지셀 청귤 라이트_12.webp",
+      "청귤라이트/큐라엘_베지셀 청귤 라이트_13.jpg"
+     ],
+     "removed": [
+      "NNEditor/20251223/EB8BA4EC9AB4EBA19CEB939C2028129.jpeg",
+      "NNEditor/20260921/p42_board.jpg",
+      "NNEditor/20260921/p42_cheonggyul_box.jpg",
+      "NNEditor/20260921/p42_cheonggyul_tree.jpg",
+      "NNEditor/20260921/p42_glass.jpg",
+      "NNEditor/20260921/p42_hero.jpg",
+      "NNEditor/20260921/p42_ingredients_stack.jpg",
+      "NNEditor/20260921/p42_lineup.jpg",
+      "NNEditor/20260921/p42_pouch_yellow.jpg"
+     ]
+    },
+    "to": "2026-12-02"
    }
-  },
-  "pending": {
+  ],
+  "current": {
+   "version": 4,
+   "minor": 0,
+   "since": "2026-12-02",
    "struct_hash": "7ab957f51fc8",
+   "image_count": 18,
    "images": [
     "NNEditor/20261201/1796085208677.png",
     "product/notice_banner_1080.jpg",
@@ -3763,8 +3845,14 @@
     "청귤라이트/큐라엘_베지셀 청귤 라이트_12.webp",
     "청귤라이트/큐라엘_베지셀 청귤 라이트_13.jpg"
    ],
-   "first_seen": "2026-12-01",
-   "seen_count": 1
+   "reason": "image_count 16→18",
+   "diff": {
+    "added": [
+     "NNEditor/20261201/1796085208677.png",
+     "product/notice_banner_1080.jpg"
+    ],
+    "removed": []
+   }
   }
  },
  "53": {
@@ -5437,47 +5525,52 @@
      "removed": []
     },
     "to": "2026-11-11"
+   },
+   {
+    "version": 3,
+    "minor": 0,
+    "since": "2026-11-11",
+    "struct_hash": "74fb0884e2b6",
+    "image_count": 21,
+    "images": [
+     "NNEditor/20260925/p40_logo.jpg",
+     "NNEditor/20260925/p40_hero_box.jpg",
+     "NNEditor/20260925/p40_icons.jpg",
+     "NNEditor/20260925/p40_sansuyu.jpg",
+     "NNEditor/20260925/p40_herbs.jpg",
+     "NNEditor/20250827/ED8190EB9DBCEC9798_EC8AA4ED8594EB9DBCECA7842_ECA080EC9AA9EB9F89.gif",
+     "NNEditor/20260925/p40_ing1_milkthistle.jpg",
+     "NNEditor/20260925/p40_ing2_yeast.jpg",
+     "NNEditor/20260925/p40_ing3_spirulina.jpg",
+     "NNEditor/20260925/p40_ing4_chlorella.jpg",
+     "NNEditor/20260925/p40_ing5_mugwort.jpg",
+     "NNEditor/20260925/p40_ing6_ogapi.jpg",
+     "NNEditor/20260925/p40_ing7_sansuyu.jpg",
+     "NNEditor/20260925/p40_ing8_hwanggeum.jpg",
+     "NNEditor/20260925/p40_sticks.jpg",
+     "NNEditor/20260925/p40_bag.jpg",
+     "NNEditor/20260925/p40_family_box.jpg",
+     "NNEditor/20260925/p40_rec1_tired.jpg",
+     "NNEditor/20260925/p40_rec2_herb.jpg",
+     "NNEditor/20260925/p40_rec3_family.jpg",
+     "NNEditor/20260925/p40_rec4_drink.jpg"
+    ],
+    "reason": "image_count 22→21",
+    "diff": {
+     "added": [],
+     "removed": [
+      "NNEditor/20260709/notice_banner_1080.jpg"
+     ]
+    },
+    "to": "2026-12-02"
    }
   ],
   "current": {
-   "version": 3,
+   "version": 4,
    "minor": 0,
-   "since": "2026-11-11",
-   "struct_hash": "74fb0884e2b6",
-   "image_count": 21,
-   "images": [
-    "NNEditor/20260925/p40_logo.jpg",
-    "NNEditor/20260925/p40_hero_box.jpg",
-    "NNEditor/20260925/p40_icons.jpg",
-    "NNEditor/20260925/p40_sansuyu.jpg",
-    "NNEditor/20260925/p40_herbs.jpg",
-    "NNEditor/20250827/ED8190EB9DBCEC9798_EC8AA4ED8594EB9DBCECA7842_ECA080EC9AA9EB9F89.gif",
-    "NNEditor/20260925/p40_ing1_milkthistle.jpg",
-    "NNEditor/20260925/p40_ing2_yeast.jpg",
-    "NNEditor/20260925/p40_ing3_spirulina.jpg",
-    "NNEditor/20260925/p40_ing4_chlorella.jpg",
-    "NNEditor/20260925/p40_ing5_mugwort.jpg",
-    "NNEditor/20260925/p40_ing6_ogapi.jpg",
-    "NNEditor/20260925/p40_ing7_sansuyu.jpg",
-    "NNEditor/20260925/p40_ing8_hwanggeum.jpg",
-    "NNEditor/20260925/p40_sticks.jpg",
-    "NNEditor/20260925/p40_bag.jpg",
-    "NNEditor/20260925/p40_family_box.jpg",
-    "NNEditor/20260925/p40_rec1_tired.jpg",
-    "NNEditor/20260925/p40_rec2_herb.jpg",
-    "NNEditor/20260925/p40_rec3_family.jpg",
-    "NNEditor/20260925/p40_rec4_drink.jpg"
-   ],
-   "reason": "image_count 22→21",
-   "diff": {
-    "added": [],
-    "removed": [
-     "NNEditor/20260709/notice_banner_1080.jpg"
-    ]
-   }
-  },
-  "pending": {
+   "since": "2026-12-02",
    "struct_hash": "043304643940",
+   "image_count": 22,
    "images": [
     "NNEditor/20260709/notice_banner_1080.jpg",
     "NNEditor/20260925/p40_logo.jpg",
@@ -5502,8 +5595,13 @@
     "NNEditor/20260925/p40_rec3_family.jpg",
     "NNEditor/20260925/p40_rec4_drink.jpg"
    ],
-   "first_seen": "2026-12-01",
-   "seen_count": 1
+   "reason": "image_count 21→22",
+   "diff": {
+    "added": [
+     "NNEditor/20260709/notice_banner_1080.jpg"
+    ],
+    "removed": []
+   }
   }
  }
 }
