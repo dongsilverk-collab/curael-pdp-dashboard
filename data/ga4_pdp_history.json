@@ -352684,18 +352684,19 @@
         "8": 1
        },
        "exit_hist": {
+        "0": 1,
         "7": 1,
         "8": 1
        },
        "events": {
         "pdp_section": 15,
         "pdp_scroll": 10,
+        "pdp_exit": 3,
         "pdp_cta_view": 2,
-        "pdp_exit": 2,
         "pdp_review": 1
        },
-       "exit_events": 2,
-       "sum_seconds": 99,
+       "exit_events": 3,
+       "sum_seconds": 127,
        "sum_bounce_3s": 0,
        "sum_saw_cta": 2,
        "sum_saw_review": 0,
@@ -352727,14 +352728,21 @@
         "7": 1
        },
        "exits": 1
+      },
+      "YT3-owqtQ8wUlGY65a6DDJPncQEKT9TGPE1j9uSq7YrKHjv-LvB4jxHQtJPRRmqH-3-7zJ0lAIfhRb-fBm8JkUJN021ePeg5jQ": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
       }
      },
      "by_channel": {
       "Cross-network": {
        "exit_hist": {
+        "0": 1,
         "8": 1
        },
-       "exits": 1
+       "exits": 2
       },
       "Unassigned": {
        "exit_hist": {
@@ -352748,7 +352756,7 @@
       "engaged": 0
      },
      "channels": {
-      "Cross-network": 1,
+      "Cross-network": 2,
       "Unassigned": 1
      }
     },
@@ -352779,29 +352787,29 @@
         "20": 1
        },
        "exit_hist": {
-        "0": 6,
+        "0": 10,
         "20": 1
        },
        "events": {
         "pdp_section": 20,
-        "pdp_exit": 7,
+        "pdp_cta_click": 11,
+        "pdp_exit": 11,
         "pdp_scroll": 6,
-        "pdp_cta_click": 2,
-        "pdp_cta_view": 2,
+        "pdp_cta_view": 3,
         "pdp_review": 1
        },
-       "exit_events": 7,
-       "sum_seconds": 295,
+       "exit_events": 11,
+       "sum_seconds": 407,
        "sum_bounce_3s": 0,
-       "sum_saw_cta": 1,
+       "sum_saw_cta": 3,
        "sum_saw_review": 0,
        "sum_clicked_cart": 0,
        "sum_clicked_buy": 0,
        "zone_clicks": {
-        "옵션선택": 3,
-        "썸네일": 2,
-        "정기배송선택": 2,
-        "바로구매": 1
+        "바로구매": 4,
+        "옵션선택": 4,
+        "썸네일": 3,
+        "정기배송선택": 2
        },
        "scroll_reach": {
         "10": 1,
@@ -352815,6 +352823,12 @@
      },
      "section_total": 20,
      "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "0": 4
+       },
+       "exits": 4
+      },
       "img_부담이었는데_베지셀": {
        "exit_hist": {
         "0": 2,
@@ -352848,6 +352862,12 @@
       }
      },
      "by_channel": {
+      "Organic Search": {
+       "exit_hist": {
+        "0": 4
+       },
+       "exits": 4
+      },
       "Organic Social": {
        "exit_hist": {
         "0": 3,
@@ -352873,6 +352893,7 @@
       "engaged": 9
      },
      "channels": {
+      "Organic Search": 4,
       "Organic Social": 4,
       "Cross-network": 2,
       "Organic Shopping": 1
@@ -353005,14 +353026,14 @@
       "mobile": {
        "section_reach": {},
        "exit_hist": {
-        "0": 3
+        "0": 4
        },
        "events": {
-        "pdp_exit": 3,
+        "pdp_exit": 4,
         "pdp_cta_view": 1
        },
-       "exit_events": 3,
-       "sum_seconds": 40,
+       "exit_events": 4,
+       "sum_seconds": 41,
        "sum_bounce_3s": 0,
        "sum_saw_cta": 1,
        "sum_saw_review": 0,
@@ -353033,6 +353054,12 @@
        },
        "exits": 1
       },
+      "YT3-X9CJYO128wtM-tDa_S4kEXYJj8HB2_D18lH1_hafXRbbX5jrHRQr8LoZka_2BohDwPGSaigbtKo-_ZPRhL2BtK7WUcPf5A": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
       "YT3-tFvDL7rWvQ7AnsGscs-aaDB6PyI5eTgNoJrkyIlvJ5pT_u9MmCBDzem8JfZsH12mufhDpYhYNsmXi1hxFqKB43ZmeanvyjRg": {
        "exit_hist": {
         "0": 1
@@ -353043,9 +353070,9 @@
      "by_channel": {
       "Cross-network": {
        "exit_hist": {
-        "0": 2
+        "0": 3
        },
-       "exits": 2
+       "exits": 3
       },
       "Paid Search": {
        "exit_hist": {
@@ -353055,11 +353082,11 @@
       }
      },
      "entry": {
-      "sessions": 2,
-      "engaged": 2
+      "sessions": 3,
+      "engaged": 3
      },
      "channels": {
-      "Cross-network": 2,
+      "Cross-network": 3,
       "Paid Search": 1
      }
     },
@@ -353116,5 +353143,5 @@
    "missing_metrics": []
   }
  },
- "updated_at": "2026-12-04 06:34:34 KST"
+ "updated_at": "2026-12-04 07:01:05 KST"
 }
