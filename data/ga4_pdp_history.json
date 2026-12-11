@@ -369366,7 +369366,7 @@
      "by_channel": {
       "Organic Social": {
        "exit_hist": {
-        "0": 42,
+        "0": 44,
         "20": 16,
         "1": 1,
         "2": 1,
@@ -369374,70 +369374,64 @@
         "6": 1,
         "7": 1,
         "9": 1,
+        "10": 1,
         "14": 1
        },
-       "exits": 65
+       "exits": 68
       },
-      "Unassigned": {
-       "exit_hist": {
-        "0": 22,
-        "10": 1
-       },
-       "exits": 23
-      },
-      "Cross-network": {
+      "Organic Shopping": {
        "exit_hist": {
         "0": 20,
-        "20": 7,
+        "20": 6,
         "1": 1,
         "3": 1,
         "5": 1,
         "9": 1,
         "12": 1,
         "13": 1,
-        "14": 1
+        "14": 1,
+        "19": 1
        },
        "exits": 34
       },
+      "Unassigned": {
+       "exit_hist": {
+        "0": 19
+       },
+       "exits": 19
+      },
       "Referral": {
        "exit_hist": {
-        "0": 2,
+        "0": 3,
         "20": 2
        },
-       "exits": 4
-      },
-      "Direct": {
-       "exit_hist": {
-        "0": 1,
-        "3": 1
-       },
-       "exits": 2
-      },
-      "Organic Shopping": {
-       "exit_hist": {
-        "19": 1
-       },
-       "exits": 1
+       "exits": 5
       },
       "Organic Video": {
        "exit_hist": {
-        "0": 1
+        "0": 2,
+        "20": 1
+       },
+       "exits": 3
+      },
+      "Direct": {
+       "exit_hist": {
+        "3": 1
        },
        "exits": 1
       }
      },
      "entry": {
-      "sessions": 190,
-      "engaged": 158
+      "sessions": 189,
+      "engaged": 159
      },
      "channels": {
-      "Organic Social": 65,
-      "Cross-network": 34,
-      "Unassigned": 23,
-      "Referral": 4,
-      "Direct": 2,
-      "Organic Shopping": 1,
-      "Organic Video": 1
+      "Organic Social": 68,
+      "Organic Shopping": 34,
+      "Unassigned": 19,
+      "Referral": 5,
+      "Organic Video": 3,
+      "Direct": 1
      }
     },
     "31": {
@@ -369562,35 +369556,55 @@
       "Organic Social": {
        "exit_hist": {
         "0": 31,
-        "8": 10,
+        "8": 11,
         "3": 4,
         "2": 1
        },
-       "exits": 46
+       "exits": 47
       },
       "Unassigned": {
        "exit_hist": {
-        "0": 4,
-        "8": 4,
-        "3": 1
+        "0": 4
        },
-       "exits": 9
+       "exits": 4
       },
       "Direct": {
        "exit_hist": {
-        "0": 1
+        "0": 1,
+        "8": 1
+       },
+       "exits": 2
+      },
+      "Organic Search": {
+       "exit_hist": {
+        "8": 1
+       },
+       "exits": 1
+      },
+      "Organic Shopping": {
+       "exit_hist": {
+        "3": 1
+       },
+       "exits": 1
+      },
+      "Paid Search": {
+       "exit_hist": {
+        "8": 1
        },
        "exits": 1
       }
      },
      "entry": {
-      "sessions": 49,
+      "sessions": 48,
       "engaged": 46
      },
      "channels": {
-      "Organic Social": 46,
-      "Unassigned": 9,
-      "Direct": 1
+      "Organic Social": 47,
+      "Unassigned": 4,
+      "Direct": 2,
+      "Organic Search": 1,
+      "Organic Shopping": 1,
+      "Paid Search": 1
      }
     },
     "28": {
@@ -369830,20 +369844,14 @@
       }
      },
      "by_channel": {
-      "Cross-network": {
+      "Organic Shopping": {
        "exit_hist": {
-        "0": 20,
-        "10": 2,
+        "0": 25,
+        "10": 3,
         "1": 1,
         "9": 1
        },
-       "exits": 24
-      },
-      "Organic Video": {
-       "exit_hist": {
-        "0": 5
-       },
-       "exits": 5
+       "exits": 30
       },
       "Organic Search": {
        "exit_hist": {
@@ -369852,12 +369860,6 @@
         "8": 1
        },
        "exits": 7
-      },
-      "Organic Shopping": {
-       "exit_hist": {
-        "0": 2
-       },
-       "exits": 2
       },
       "Organic Social": {
        "exit_hist": {
@@ -369868,6 +369870,12 @@
        },
        "exits": 6
       },
+      "Organic Video": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
+      },
       "Referral": {
        "exit_hist": {
         "0": 1,
@@ -369876,12 +369884,6 @@
         "10": 1
        },
        "exits": 4
-      },
-      "Unassigned": {
-       "exit_hist": {
-        "10": 1
-       },
-       "exits": 1
       }
      },
      "entry": {
@@ -369889,13 +369891,11 @@
       "engaged": 63
      },
      "channels": {
-      "Cross-network": 24,
+      "Organic Shopping": 30,
       "Organic Search": 7,
       "Organic Social": 6,
-      "Organic Video": 5,
       "Referral": 4,
-      "Organic Shopping": 2,
-      "Unassigned": 1
+      "Organic Video": 2
      }
     },
     "32": {
@@ -370062,11 +370062,11 @@
        },
        "exits": 22
       },
-      "Cross-network": {
+      "Organic Shopping": {
        "exit_hist": {
-        "0": 2
+        "0": 4
        },
-       "exits": 2
+       "exits": 4
       },
       "Direct": {
        "exit_hist": {
@@ -370074,12 +370074,6 @@
         "2": 1
        },
        "exits": 3
-      },
-      "Organic Shopping": {
-       "exit_hist": {
-        "0": 2
-       },
-       "exits": 2
       },
       "Referral": {
        "exit_hist": {
@@ -370116,12 +370110,11 @@
      },
      "channels": {
       "Organic Social": 22,
+      "Organic Shopping": 4,
       "Direct": 3,
       "Organic Video": 3,
       "Referral": 3,
-      "Cross-network": 2,
       "Organic Search": 2,
-      "Organic Shopping": 2,
       "Paid Search": 1
      }
     },
@@ -370254,13 +370247,19 @@
       }
      },
      "by_channel": {
-      "Cross-network": {
+      "Organic Shopping": {
        "exit_hist": {
-        "0": 11,
-        "6": 5,
+        "0": 7,
         "5": 1
        },
-       "exits": 17
+       "exits": 8
+      },
+      "Organic Video": {
+       "exit_hist": {
+        "0": 5,
+        "6": 5
+       },
+       "exits": 10
       },
       "Organic Social": {
        "exit_hist": {
@@ -370269,7 +370268,7 @@
        },
        "exits": 5
       },
-      "Organic Shopping": {
+      "Paid Social": {
        "exit_hist": {
         "0": 1
        },
@@ -370280,12 +370279,6 @@
         "6": 1
        },
        "exits": 1
-      },
-      "Unassigned": {
-       "exit_hist": {
-        "0": 1
-       },
-       "exits": 1
       }
      },
      "entry": {
@@ -370293,11 +370286,11 @@
       "engaged": 10
      },
      "channels": {
-      "Cross-network": 17,
+      "Organic Video": 10,
+      "Organic Shopping": 8,
       "Organic Social": 5,
-      "Organic Shopping": 1,
-      "Referral": 1,
-      "Unassigned": 1
+      "Paid Social": 1,
+      "Referral": 1
      }
     },
     "44": {
@@ -370415,20 +370408,20 @@
       }
      },
      "by_channel": {
-      "Organic Video": {
+      "Organic Shopping": {
        "exit_hist": {
-        "0": 5,
-        "6": 1
-       },
-       "exits": 6
-      },
-      "Cross-network": {
-       "exit_hist": {
-        "0": 2,
-        "7": 2,
+        "0": 4,
         "8": 2
        },
        "exits": 6
+      },
+      "Organic Video": {
+       "exit_hist": {
+        "0": 4,
+        "7": 2,
+        "6": 1
+       },
+       "exits": 7
       },
       "Organic Search": {
        "exit_hist": {
@@ -370448,12 +370441,6 @@
         "0": 1
        },
        "exits": 1
-      },
-      "Unassigned": {
-       "exit_hist": {
-        "0": 1
-       },
-       "exits": 1
       }
      },
      "entry": {
@@ -370461,12 +370448,11 @@
       "engaged": 9
      },
      "channels": {
-      "Cross-network": 6,
-      "Organic Video": 6,
+      "Organic Video": 7,
+      "Organic Shopping": 6,
       "Referral": 3,
       "Organic Search": 2,
-      "Organic Social": 1,
-      "Unassigned": 1
+      "Organic Social": 1
      }
     },
     "55": {
@@ -370548,12 +370534,11 @@
       }
      },
      "by_channel": {
-      "Cross-network": {
+      "Organic Shopping": {
        "exit_hist": {
+        "0": 2,
         "2": 2,
-        "0": 1,
-        "1": 1,
-        "8": 1
+        "1": 1
        },
        "exits": 5
       },
@@ -370569,9 +370554,9 @@
        },
        "exits": 1
       },
-      "Unassigned": {
+      "Organic Video": {
        "exit_hist": {
-        "0": 1
+        "8": 1
        },
        "exits": 1
       }
@@ -370581,10 +370566,10 @@
       "engaged": 5
      },
      "channels": {
-      "Cross-network": 5,
+      "Organic Shopping": 5,
       "Direct": 1,
       "Organic Social": 1,
-      "Unassigned": 1
+      "Organic Video": 1
      }
     },
     "42": {
@@ -370721,41 +370706,34 @@
      "by_channel": {
       "Direct": {
        "exit_hist": {
-        "0": 4
+        "0": 5
        },
-       "exits": 4
+       "exits": 5
       },
-      "Cross-network": {
+      "Organic Shopping": {
        "exit_hist": {
-        "0": 3,
-        "2": 1,
+        "0": 4,
         "18": 1
        },
        "exits": 5
       },
-      "Unassigned": {
+      "Organic Video": {
        "exit_hist": {
-        "0": 2,
+        "0": 1,
+        "2": 1,
         "18": 1
        },
        "exits": 3
-      },
-      "Organic Video": {
-       "exit_hist": {
-        "0": 1
-       },
-       "exits": 1
       }
      },
      "entry": {
-      "sessions": 11,
+      "sessions": 10,
       "engaged": 10
      },
      "channels": {
-      "Cross-network": 5,
-      "Direct": 4,
-      "Unassigned": 3,
-      "Organic Video": 1
+      "Direct": 5,
+      "Organic Shopping": 5,
+      "Organic Video": 3
      }
     },
     "47": {
@@ -370827,7 +370805,7 @@
       }
      },
      "by_channel": {
-      "Cross-network": {
+      "Organic Shopping": {
        "exit_hist": {
         "9": 2
        },
@@ -370847,7 +370825,7 @@
      },
      "channels": {
       "Organic Social": 3,
-      "Cross-network": 2
+      "Organic Shopping": 2
      }
     },
     "73": {
@@ -370905,7 +370883,7 @@
       }
      },
      "by_channel": {
-      "Cross-network": {
+      "Organic Video": {
        "exit_hist": {
         "7": 4
        },
@@ -370917,7 +370895,7 @@
       "engaged": 1
      },
      "channels": {
-      "Cross-network": 4
+      "Organic Video": 4
      }
     },
     "87": {
@@ -370997,11 +370975,12 @@
       }
      },
      "by_channel": {
-      "Cross-network": {
+      "Organic Search": {
        "exit_hist": {
-        "15": 1
+        "0": 1,
+        "20": 1
        },
-       "exits": 1
+       "exits": 2
       },
       "Organic Social": {
        "exit_hist": {
@@ -371010,12 +370989,11 @@
        },
        "exits": 2
       },
-      "Unassigned": {
+      "Organic Video": {
        "exit_hist": {
-        "0": 1,
-        "20": 1
+        "15": 1
        },
-       "exits": 2
+       "exits": 1
       }
      },
      "entry": {
@@ -371023,9 +371001,9 @@
       "engaged": 2
      },
      "channels": {
+      "Organic Search": 2,
       "Organic Social": 2,
-      "Unassigned": 2,
-      "Cross-network": 1
+      "Organic Video": 1
      }
     },
     "89": {
@@ -371077,24 +371055,18 @@
       }
      },
      "by_channel": {
-      "Unassigned": {
+      "Organic Social": {
        "exit_hist": {
-        "1": 2
+        "1": 3,
+        "0": 1
        },
-       "exits": 2
+       "exits": 4
       },
       "Direct": {
        "exit_hist": {
         "1": 1
        },
        "exits": 1
-      },
-      "Organic Social": {
-       "exit_hist": {
-        "0": 1,
-        "1": 1
-       },
-       "exits": 2
       }
      },
      "entry": {
@@ -371102,8 +371074,7 @@
       "engaged": 1
      },
      "channels": {
-      "Organic Social": 2,
-      "Unassigned": 2,
+      "Organic Social": 4,
       "Direct": 1
      }
     },
@@ -371215,30 +371186,25 @@
       }
      },
      "by_channel": {
-      "Cross-network": {
-       "exit_hist": {
-        "16": 1
-       },
-       "exits": 1
-      },
       "Direct": {
        "exit_hist": {
         "0": 1
        },
        "exits": 1
       },
+      "Organic Search": {
+       "exit_hist": {
+        "16": 1
+       },
+       "exits": 1
+      },
       "Paid Search": {
        "exit_hist": {
         "0": 1,
+        "14": 1,
         "16": 1
        },
-       "exits": 2
-      },
-      "Unassigned": {
-       "exit_hist": {
-        "14": 1
-       },
-       "exits": 1
+       "exits": 3
       }
      },
      "entry": {
@@ -371246,10 +371212,9 @@
       "engaged": 6
      },
      "channels": {
-      "Paid Search": 2,
-      "Cross-network": 1,
+      "Paid Search": 3,
       "Direct": 1,
-      "Unassigned": 1
+      "Organic Search": 1
      }
     },
     "61": {
@@ -371385,14 +371350,14 @@
       }
      },
      "by_channel": {
-      "Cross-network": {
+      "Organic Social": {
        "exit_hist": {
         "0": 1,
         "3": 1
        },
        "exits": 2
       },
-      "Organic Social": {
+      "Organic Video": {
        "exit_hist": {
         "0": 1,
         "3": 1
@@ -371405,8 +371370,8 @@
       "engaged": 3
      },
      "channels": {
-      "Cross-network": 2,
-      "Organic Social": 2
+      "Organic Social": 2,
+      "Organic Video": 2
      }
     },
     "63": {
@@ -371455,7 +371420,7 @@
       }
      },
      "by_channel": {
-      "Cross-network": {
+      "Organic Video": {
        "exit_hist": {
         "4": 1
        },
@@ -371467,7 +371432,7 @@
       "engaged": 2
      },
      "channels": {
-      "Cross-network": 1
+      "Organic Video": 1
      }
     },
     "83": {
@@ -371531,15 +371496,15 @@
       }
      },
      "by_channel": {
-      "Organic Social": {
+      "Organic Search": {
        "exit_hist": {
-        "13": 1
+        "12": 1
        },
        "exits": 1
       },
-      "Unassigned": {
+      "Organic Social": {
        "exit_hist": {
-        "12": 1
+        "13": 1
        },
        "exits": 1
       }
@@ -371549,8 +371514,8 @@
       "engaged": 1
      },
      "channels": {
-      "Organic Social": 1,
-      "Unassigned": 1
+      "Organic Search": 1,
+      "Organic Social": 1
      }
     },
     "88": {
@@ -371694,7 +371659,7 @@
       }
      },
      "by_channel": {
-      "Cross-network": {
+      "Organic Search": {
        "exit_hist": {
         "3": 1
        },
@@ -371706,7 +371671,7 @@
       "engaged": 3
      },
      "channels": {
-      "Cross-network": 1
+      "Organic Search": 1
      }
     },
     "51": {
@@ -371778,7 +371743,7 @@
       }
      },
      "by_channel": {
-      "Cross-network": {
+      "Organic Shopping": {
        "exit_hist": {
         "0": 2,
         "4": 1
@@ -371803,7 +371768,7 @@
       "engaged": 4
      },
      "channels": {
-      "Cross-network": 3,
+      "Organic Shopping": 3,
       "Organic Social": 2,
       "Unassigned": 1
      }
@@ -371939,7 +371904,7 @@
       }
      },
      "by_channel": {
-      "Cross-network": {
+      "Organic Shopping": {
        "exit_hist": {
         "0": 3
        },
@@ -371957,7 +371922,7 @@
       "engaged": 2
      },
      "channels": {
-      "Cross-network": 3,
+      "Organic Shopping": 3,
       "Referral": 1
      }
     },
@@ -372058,10 +372023,2469 @@
   "2026-12-11": {
    "date": "2026-12-11",
    "products": {
+    "87": {
+     "name": "[자연하] 파이토셀 BRM 10g x 30포",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 231,
+        "2": 215,
+        "3": 184,
+        "7": 179,
+        "4": 178,
+        "5": 178,
+        "6": 178,
+        "8": 161,
+        "9": 141,
+        "10": 139,
+        "11": 137,
+        "12": 134,
+        "13": 128,
+        "14": 124,
+        "15": 118,
+        "16": 118,
+        "17": 110,
+        "18": 101,
+        "19": 97,
+        "20": 92
+       },
+       "exit_hist": {
+        "0": 559,
+        "20": 75,
+        "2": 30,
+        "1": 14,
+        "7": 13,
+        "8": 12,
+        "3": 9,
+        "17": 9,
+        "16": 8,
+        "19": 8,
+        "6": 6,
+        "12": 5,
+        "14": 5,
+        "9": 4,
+        "18": 4,
+        "13": 3,
+        "10": 2,
+        "11": 2,
+        "4": 1,
+        "5": 1,
+        "15": 1
+       },
+       "events": {
+        "pdp_section": 2943,
+        "pdp_scroll": 878,
+        "pdp_exit": 771,
+        "pdp_cta_view": 404,
+        "pdp_cta_click": 147,
+        "pdp_review": 96
+       },
+       "exit_events": 771,
+       "sum_seconds": 60379,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 370,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "옵션선택": 90,
+        "바로구매": 55,
+        "상세이미지": 38,
+        "장바구니": 38,
+        "썸네일": 24,
+        "상단메뉴": 16,
+        "가격영역": 6,
+        "네이버페이": 4,
+        "상품문의": 1
+       },
+       "zone_buys": {
+        "옵션선택": 15,
+        "바로구매": 12,
+        "장바구니": 6,
+        "네이버페이": 1
+       },
+       "buyer_depth": {
+        "0": 10,
+        "2": 3,
+        "8": 1,
+        "12": 1
+       },
+       "scroll_reach": {
+        "10": 219,
+        "25": 177,
+        "50": 150,
+        "75": 130,
+        "90": 113,
+        "100": 89
+       }
+      },
+      "desktop": {
+       "section_reach": {
+        "1": 10,
+        "2": 10,
+        "3": 9,
+        "4": 9,
+        "5": 9,
+        "6": 9,
+        "7": 9,
+        "8": 9,
+        "9": 9,
+        "10": 9,
+        "11": 9,
+        "12": 8,
+        "13": 7,
+        "14": 6,
+        "15": 6,
+        "16": 6,
+        "17": 6,
+        "18": 6,
+        "19": 6,
+        "20": 4
+       },
+       "exit_hist": {
+        "0": 9,
+        "20": 4,
+        "2": 1,
+        "11": 1,
+        "12": 1,
+        "13": 1,
+        "19": 1
+       },
+       "events": {
+        "pdp_section": 156,
+        "pdp_scroll": 44,
+        "pdp_exit": 18,
+        "pdp_cta_view": 12,
+        "pdp_review": 4,
+        "pdp_cta_click": 2
+       },
+       "exit_events": 18,
+       "sum_seconds": 1208,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 11,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "상단메뉴": 5,
+        "옵션선택": 4,
+        "상세이미지": 2,
+        "네이버페이": 1,
+        "바로구매": 1
+       },
+       "zone_buys": {
+        "네이버페이": 1,
+        "상단메뉴": 1,
+        "상세이미지": 1,
+        "옵션선택": 1
+       },
+       "buyer_depth": {
+        "20": 1
+       },
+       "scroll_reach": {
+        "10": 9,
+        "25": 9,
+        "50": 9,
+        "75": 7,
+        "90": 6,
+        "100": 4
+       }
+      },
+      "tablet": {
+       "section_reach": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 3,
+        "6": 3,
+        "7": 3,
+        "8": 3,
+        "9": 3,
+        "10": 3,
+        "11": 3,
+        "12": 3,
+        "13": 3,
+        "14": 3,
+        "15": 3,
+        "16": 2,
+        "17": 2,
+        "18": 2,
+        "19": 2,
+        "20": 2
+       },
+       "exit_hist": {
+        "0": 7,
+        "1": 1,
+        "14": 1,
+        "15": 1,
+        "20": 1
+       },
+       "events": {
+        "pdp_section": 56,
+        "pdp_scroll": 15,
+        "pdp_exit": 11,
+        "pdp_cta_view": 5,
+        "pdp_cta_click": 1,
+        "pdp_review": 1
+       },
+       "exit_events": 11,
+       "sum_seconds": 997,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 5,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "바로구매": 1,
+        "옵션선택": 1
+       },
+       "scroll_reach": {
+        "10": 3,
+        "25": 3,
+        "50": 3,
+        "100": 2,
+        "75": 2,
+        "90": 2
+       }
+      }
+     },
+     "section_total": 20,
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "0": 571,
+        "20": 80,
+        "2": 31,
+        "1": 15,
+        "7": 13,
+        "8": 11,
+        "3": 9,
+        "17": 9,
+        "19": 9,
+        "16": 8,
+        "6": 6,
+        "12": 6,
+        "14": 6,
+        "9": 4,
+        "13": 4,
+        "18": 4,
+        "11": 3,
+        "10": 2,
+        "15": 2,
+        "4": 1,
+        "5": 1
+       },
+       "exits": 795
+      },
+      "vid_3종할인포스트잇_커큐진": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
+      },
+      "gif_생야채부담_베지셀": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "gif_찌고갈았어요.믹서2_베지셀": {
+       "exit_hist": {
+        "0": 1,
+        "8": 1
+       },
+       "exits": 2
+      }
+     },
+     "by_channel": {
+      "Direct": {
+       "exit_hist": {
+        "0": 367,
+        "20": 43,
+        "2": 14,
+        "1": 10,
+        "7": 10,
+        "8": 6,
+        "19": 6,
+        "6": 5,
+        "17": 5,
+        "16": 4,
+        "3": 3,
+        "9": 3,
+        "14": 3,
+        "10": 2,
+        "11": 2,
+        "12": 2,
+        "13": 2,
+        "18": 2,
+        "15": 1
+       },
+       "exits": 490
+      },
+      "Paid Search": {
+       "exit_hist": {
+        "0": 106,
+        "20": 20,
+        "2": 5,
+        "17": 4,
+        "3": 3,
+        "8": 3,
+        "16": 3,
+        "1": 2,
+        "6": 1,
+        "7": 1,
+        "11": 1,
+        "12": 1,
+        "14": 1,
+        "15": 1,
+        "19": 1
+       },
+       "exits": 153
+      },
+      "Unassigned": {
+       "exit_hist": {
+        "0": 94,
+        "20": 15,
+        "2": 12,
+        "1": 3,
+        "3": 3,
+        "12": 3,
+        "7": 2,
+        "8": 2,
+        "13": 2,
+        "14": 2,
+        "18": 2,
+        "19": 2,
+        "4": 1,
+        "9": 1,
+        "16": 1
+       },
+       "exits": 145
+      },
+      "Organic Social": {
+       "exit_hist": {
+        "0": 4,
+        "8": 1
+       },
+       "exits": 5
+      },
+      "Organic Search": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
+      },
+      "Referral": {
+       "exit_hist": {
+        "0": 2,
+        "20": 2,
+        "5": 1
+       },
+       "exits": 5
+      }
+     },
+     "entry": {
+      "sessions": 493,
+      "engaged": 485
+     },
+     "channels": {
+      "Direct": 490,
+      "Paid Search": 153,
+      "Unassigned": 145,
+      "Organic Social": 5,
+      "Referral": 5,
+      "Organic Search": 2
+     }
+    },
+    "32": {
+     "name": "자연하 베리베라진 – 아로니아 & 알로베라",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 169,
+        "2": 160,
+        "3": 129,
+        "4": 123,
+        "6": 121,
+        "5": 118,
+        "7": 116,
+        "8": 112,
+        "9": 111,
+        "12": 109,
+        "11": 108,
+        "10": 107,
+        "13": 100,
+        "14": 100,
+        "16": 98,
+        "15": 97,
+        "17": 94,
+        "18": 90,
+        "19": 82,
+        "20": 77,
+        "21": 75,
+        "22": 76,
+        "23": 70
+       },
+       "exit_hist": {
+        "0": 345,
+        "23": 62,
+        "2": 23,
+        "1": 9,
+        "12": 7,
+        "18": 7,
+        "22": 6,
+        "3": 5,
+        "4": 5,
+        "6": 5,
+        "19": 5,
+        "7": 4,
+        "14": 4,
+        "16": 4,
+        "20": 4,
+        "9": 3,
+        "17": 3,
+        "21": 2,
+        "5": 1,
+        "8": 1,
+        "13": 1
+       },
+       "events": {
+        "pdp_section": 2442,
+        "pdp_scroll": 648,
+        "pdp_exit": 506,
+        "pdp_cta_view": 298,
+        "pdp_cta_click": 85,
+        "pdp_review": 78
+       },
+       "exit_events": 506,
+       "sum_seconds": 26475,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 290,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "옵션선택": 48,
+        "정기배송선택": 38,
+        "바로구매": 27,
+        "장바구니": 26,
+        "썸네일": 25,
+        "상세이미지": 18,
+        "리뷰": 16,
+        "상단메뉴": 16,
+        "네이버페이": 9,
+        "상품문의": 4,
+        "가격영역": 2
+       },
+       "zone_buys": {
+        "옵션선택": 13,
+        "정기배송선택": 11,
+        "바로구매": 9,
+        "네이버페이": 6,
+        "장바구니": 6,
+        "리뷰": 2,
+        "상단메뉴": 2,
+        "썸네일": 2
+       },
+       "buyer_depth": {
+        "0": 9,
+        "23": 4,
+        "13": 2,
+        "2": 1
+       },
+       "scroll_reach": {
+        "10": 152,
+        "25": 129,
+        "50": 116,
+        "75": 92,
+        "90": 85,
+        "100": 74
+       }
+      },
+      "desktop": {
+       "section_reach": {
+        "1": 6,
+        "2": 6,
+        "3": 6,
+        "4": 6,
+        "5": 6,
+        "6": 6,
+        "7": 6,
+        "8": 6,
+        "9": 6,
+        "10": 6,
+        "11": 6,
+        "12": 6,
+        "13": 6,
+        "14": 6,
+        "16": 5,
+        "15": 4,
+        "17": 4,
+        "18": 3,
+        "19": 3,
+        "20": 3,
+        "21": 3,
+        "22": 3,
+        "23": 2
+       },
+       "exit_hist": {
+        "0": 3,
+        "23": 2,
+        "1": 1,
+        "14": 1,
+        "16": 1,
+        "17": 1,
+        "22": 1
+       },
+       "events": {
+        "pdp_section": 114,
+        "pdp_scroll": 26,
+        "pdp_exit": 10,
+        "pdp_cta_view": 7,
+        "pdp_review": 2
+       },
+       "exit_events": 10,
+       "sum_seconds": 12783,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 7,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "상세이미지": 2,
+        "옵션선택": 1,
+        "정기배송선택": 1
+       },
+       "scroll_reach": {
+        "10": 6,
+        "25": 6,
+        "50": 6,
+        "75": 3,
+        "90": 3,
+        "100": 2
+       }
+      },
+      "tablet": {
+       "section_reach": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1,
+        "11": 1,
+        "12": 1,
+        "13": 1,
+        "14": 1,
+        "15": 1,
+        "16": 1,
+        "17": 1,
+        "18": 1,
+        "19": 1,
+        "20": 1
+       },
+       "exit_hist": {
+        "0": 4,
+        "20": 1
+       },
+       "events": {
+        "pdp_section": 20,
+        "pdp_exit": 5,
+        "pdp_cta_view": 4,
+        "pdp_scroll": 4
+       },
+       "exit_events": 5,
+       "sum_seconds": 842,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 3,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "상세이미지": 1
+       },
+       "scroll_reach": {
+        "10": 1,
+        "25": 1,
+        "50": 1,
+        "75": 1
+       }
+      }
+     },
+     "section_total": 23,
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "0": 347,
+        "23": 64,
+        "2": 23,
+        "1": 10,
+        "12": 7,
+        "18": 7,
+        "22": 7,
+        "3": 5,
+        "4": 5,
+        "6": 5,
+        "14": 5,
+        "16": 5,
+        "19": 5,
+        "20": 5,
+        "7": 4,
+        "17": 4,
+        "9": 3,
+        "21": 2,
+        "5": 1,
+        "8": 1,
+        "13": 1
+       },
+       "exits": 516
+      },
+      "gif_생야채부담_베지셀": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
+      },
+      "gif_찌고갈았어요.믹서2_베지셀": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "img_부담이었는데3_베지셀": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "vid_3종할인포스트잇_커큐진": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      }
+     },
+     "by_channel": {
+      "Direct": {
+       "exit_hist": {
+        "0": 230,
+        "23": 30,
+        "1": 5,
+        "2": 5,
+        "3": 4,
+        "18": 4,
+        "20": 4,
+        "4": 3,
+        "6": 3,
+        "12": 3,
+        "16": 3,
+        "17": 3,
+        "19": 3,
+        "22": 3,
+        "7": 2,
+        "9": 2,
+        "14": 2
+       },
+       "exits": 309
+      },
+      "Paid Search": {
+       "exit_hist": {
+        "0": 61,
+        "23": 16,
+        "2": 9,
+        "1": 4,
+        "12": 3,
+        "7": 2,
+        "18": 2,
+        "19": 2,
+        "3": 1,
+        "6": 1,
+        "17": 1
+       },
+       "exits": 102
+      },
+      "Unassigned": {
+       "exit_hist": {
+        "0": 42,
+        "23": 13,
+        "2": 6,
+        "22": 4,
+        "4": 2,
+        "14": 2,
+        "21": 2,
+        "1": 1,
+        "5": 1,
+        "6": 1,
+        "8": 1,
+        "9": 1,
+        "12": 1,
+        "13": 1,
+        "16": 1,
+        "18": 1
+       },
+       "exits": 80
+      },
+      "Organic Social": {
+       "exit_hist": {
+        "0": 9,
+        "23": 2
+       },
+       "exits": 11
+      },
+      "Organic Search": {
+       "exit_hist": {
+        "0": 8,
+        "2": 2,
+        "14": 1,
+        "16": 1
+       },
+       "exits": 12
+      },
+      "Referral": {
+       "exit_hist": {
+        "23": 2,
+        "0": 1,
+        "2": 1
+       },
+       "exits": 4
+      },
+      "Cross-network": {
+       "exit_hist": {
+        "0": 1,
+        "20": 1
+       },
+       "exits": 2
+      },
+      "Organic Shopping": {
+       "exit_hist": {
+        "23": 1
+       },
+       "exits": 1
+      }
+     },
+     "entry": {
+      "sessions": 71,
+      "engaged": 56
+     },
+     "channels": {
+      "Direct": 309,
+      "Paid Search": 102,
+      "Unassigned": 80,
+      "Organic Search": 12,
+      "Organic Social": 11,
+      "Referral": 4,
+      "Cross-network": 2,
+      "Organic Shopping": 1
+     }
+    },
+    "31": {
+     "name": "[자연하] 커큐진 2g x 30포",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 88,
+        "2": 79,
+        "7": 71,
+        "3": 70,
+        "8": 70,
+        "4": 69,
+        "6": 69,
+        "5": 67
+       },
+       "exit_hist": {
+        "0": 188,
+        "8": 60,
+        "1": 7,
+        "2": 6,
+        "4": 3,
+        "3": 2,
+        "7": 2,
+        "5": 1,
+        "6": 1
+       },
+       "events": {
+        "pdp_section": 583,
+        "pdp_scroll": 333,
+        "pdp_exit": 270,
+        "pdp_cta_view": 149,
+        "pdp_cta_click": 43,
+        "pdp_review": 37
+       },
+       "exit_events": 270,
+       "sum_seconds": 16609,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 137,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "옵션선택": 39,
+        "정기배송선택": 31,
+        "바로구매": 19,
+        "리뷰": 14,
+        "장바구니": 11,
+        "썸네일": 10,
+        "상단메뉴": 7,
+        "상세이미지": 5,
+        "가격영역": 4,
+        "네이버페이": 4,
+        "상품문의": 1
+       },
+       "zone_buys": {
+        "옵션선택": 11,
+        "정기배송선택": 10,
+        "바로구매": 9,
+        "장바구니": 3,
+        "네이버페이": 1,
+        "썸네일": 1
+       },
+       "buyer_depth": {
+        "0": 5,
+        "2": 3,
+        "8": 2,
+        "1": 1
+       },
+       "scroll_reach": {
+        "10": 84,
+        "25": 72,
+        "50": 59,
+        "75": 45,
+        "90": 40,
+        "100": 33
+       }
+      },
+      "desktop": {
+       "section_reach": {
+        "1": 9,
+        "3": 6,
+        "7": 6,
+        "8": 6,
+        "2": 5,
+        "4": 5,
+        "5": 5,
+        "6": 5
+       },
+       "exit_hist": {
+        "8": 6,
+        "1": 4,
+        "0": 3
+       },
+       "events": {
+        "pdp_section": 47,
+        "pdp_scroll": 35,
+        "pdp_exit": 13,
+        "pdp_cta_view": 11,
+        "pdp_review": 5,
+        "pdp_cta_click": 4
+       },
+       "exit_events": 13,
+       "sum_seconds": 785,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 12,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "옵션선택": 3,
+        "정기배송선택": 3,
+        "리뷰": 2,
+        "바로구매": 2,
+        "상단메뉴": 2,
+        "상품문의": 1,
+        "썸네일": 1,
+        "장바구니": 1
+       },
+       "zone_buys": {
+        "바로구매": 2,
+        "옵션선택": 2,
+        "정기배송선택": 2,
+        "장바구니": 1
+       },
+       "buyer_depth": {
+        "0": 1,
+        "8": 1
+       },
+       "scroll_reach": {
+        "10": 6,
+        "25": 6,
+        "50": 6,
+        "75": 6,
+        "90": 6,
+        "100": 5
+       }
+      },
+      "tablet": {
+       "section_reach": {},
+       "exit_hist": {
+        "0": 1
+       },
+       "events": {
+        "pdp_exit": 1
+       },
+       "exit_events": 1,
+       "sum_seconds": 12,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 0,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0
+      }
+     },
+     "section_total": 8,
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "0": 175,
+        "8": 62,
+        "1": 11,
+        "2": 6,
+        "4": 3,
+        "7": 2,
+        "3": 1,
+        "5": 1,
+        "6": 1
+       },
+       "exits": 262
+      },
+      "vid_3종할인포스트잇_커큐진": {
+       "exit_hist": {
+        "0": 6,
+        "8": 2
+       },
+       "exits": 8
+      },
+      "vid_3종특가_커큐진": {
+       "exit_hist": {
+        "0": 3,
+        "8": 1
+       },
+       "exits": 4
+      },
+      "vid_3종특가스틱샷_커큐진": {
+       "exit_hist": {
+        "0": 3
+       },
+       "exits": 3
+      },
+      "vid_커큐진할인_커큐진": {
+       "exit_hist": {
+        "0": 3,
+        "3": 1,
+        "8": 1
+       },
+       "exits": 5
+      },
+      "gif_생야채부담_베지셀": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "img_부담이었는데_베지셀": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      }
+     },
+     "by_channel": {
+      "Direct": {
+       "exit_hist": {
+        "0": 116,
+        "8": 38,
+        "1": 2,
+        "2": 2,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1
+       },
+       "exits": 163
+      },
+      "Paid Search": {
+       "exit_hist": {
+        "0": 35,
+        "8": 9,
+        "1": 6,
+        "2": 1,
+        "4": 1,
+        "7": 1
+       },
+       "exits": 53
+      },
+      "Unassigned": {
+       "exit_hist": {
+        "0": 23,
+        "8": 12,
+        "1": 3,
+        "2": 3
+       },
+       "exits": 41
+      },
+      "Organic Social": {
+       "exit_hist": {
+        "0": 16,
+        "8": 4,
+        "3": 1
+       },
+       "exits": 21
+      },
+      "Referral": {
+       "exit_hist": {
+        "8": 3
+       },
+       "exits": 3
+      },
+      "Organic Search": {
+       "exit_hist": {
+        "0": 1,
+        "4": 1
+       },
+       "exits": 2
+      },
+      "Organic Shopping": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      }
+     },
+     "entry": {
+      "sessions": 135,
+      "engaged": 131
+     },
+     "channels": {
+      "Direct": 163,
+      "Paid Search": 53,
+      "Unassigned": 41,
+      "Organic Social": 21,
+      "Referral": 3,
+      "Organic Search": 2,
+      "Organic Shopping": 1
+     }
+    },
+    "89": {
+     "name": "[런칭 특가] 커큐진",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 42
+       },
+       "exit_hist": {
+        "1": 42,
+        "0": 32
+       },
+       "events": {
+        "pdp_scroll": 168,
+        "pdp_exit": 74,
+        "pdp_cta_view": 52,
+        "pdp_section": 42,
+        "pdp_review": 20,
+        "pdp_cta_click": 18
+       },
+       "exit_events": 74,
+       "sum_seconds": 5224,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 53,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "바로구매": 10,
+        "썸네일": 5,
+        "상세이미지": 4,
+        "장바구니": 4,
+        "상단메뉴": 2,
+        "상품문의": 1
+       },
+       "zone_buys": {
+        "바로구매": 2
+       },
+       "buyer_depth": {
+        "0": 2
+       },
+       "scroll_reach": {
+        "10": 39,
+        "25": 36,
+        "50": 32,
+        "75": 23,
+        "90": 20,
+        "100": 18
+       }
+      },
+      "tablet": {
+       "section_reach": {
+        "1": 1
+       },
+       "exit_hist": {
+        "1": 1
+       },
+       "events": {
+        "pdp_scroll": 3,
+        "pdp_cta_view": 1,
+        "pdp_exit": 1,
+        "pdp_section": 1
+       },
+       "exit_events": 1,
+       "sum_seconds": 155,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 1,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "scroll_reach": {
+        "10": 1,
+        "25": 1,
+        "50": 1
+       }
+      }
+     },
+     "section_total": 1,
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "1": 43,
+        "0": 30
+       },
+       "exits": 73
+      },
+      "gif_찌고갈았어요.믹서2_베지셀": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
+      }
+     },
+     "by_channel": {
+      "Direct": {
+       "exit_hist": {
+        "1": 27,
+        "0": 15
+       },
+       "exits": 42
+      },
+      "Unassigned": {
+       "exit_hist": {
+        "0": 10,
+        "1": 8
+       },
+       "exits": 18
+      },
+      "Paid Search": {
+       "exit_hist": {
+        "1": 7,
+        "0": 4
+       },
+       "exits": 11
+      },
+      "Organic Social": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
+      },
+      "Organic Search": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "Referral": {
+       "exit_hist": {
+        "1": 1
+       },
+       "exits": 1
+      }
+     },
+     "entry": {
+      "sessions": 4,
+      "engaged": 3
+     },
+     "channels": {
+      "Direct": 42,
+      "Unassigned": 18,
+      "Paid Search": 11,
+      "Organic Social": 2,
+      "Organic Search": 1,
+      "Referral": 1
+     }
+    },
+    "83": {
+     "name": "[런칭 특가] 베리베라진",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 29,
+        "2": 26,
+        "3": 23,
+        "4": 21,
+        "5": 19,
+        "6": 18,
+        "7": 17,
+        "8": 16,
+        "9": 13,
+        "10": 11,
+        "11": 11,
+        "12": 9,
+        "13": 7
+       },
+       "exit_hist": {
+        "0": 10,
+        "13": 7,
+        "1": 3,
+        "2": 3,
+        "8": 3,
+        "12": 3,
+        "4": 2,
+        "11": 2,
+        "3": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "9": 1
+       },
+       "events": {
+        "pdp_section": 220,
+        "pdp_scroll": 96,
+        "pdp_exit": 38,
+        "pdp_cta_view": 31,
+        "pdp_cta_click": 8,
+        "pdp_review": 7
+       },
+       "exit_events": 38,
+       "sum_seconds": 1970,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 30,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "장바구니": 6,
+        "바로구매": 5,
+        "리뷰": 3,
+        "상세이미지": 2,
+        "썸네일": 2
+       },
+       "zone_buys": {
+        "장바구니": 2
+       },
+       "buyer_depth": {
+        "4": 1,
+        "13": 1
+       },
+       "scroll_reach": {
+        "10": 26,
+        "25": 23,
+        "50": 18,
+        "75": 12,
+        "90": 10,
+        "100": 7
+       }
+      }
+     },
+     "section_total": 13,
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "0": 10,
+        "13": 7,
+        "1": 3,
+        "2": 3,
+        "12": 3,
+        "4": 2,
+        "8": 2,
+        "11": 2,
+        "3": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "9": 1
+       },
+       "exits": 37
+      },
+      "vid_3종할인포스트잇_커큐진": {
+       "exit_hist": {
+        "8": 1
+       },
+       "exits": 1
+      }
+     },
+     "by_channel": {
+      "Direct": {
+       "exit_hist": {
+        "0": 6,
+        "4": 2,
+        "13": 2,
+        "2": 1,
+        "5": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "11": 1,
+        "12": 1
+       },
+       "exits": 17
+      },
+      "Unassigned": {
+       "exit_hist": {
+        "0": 4,
+        "13": 4,
+        "1": 2,
+        "2": 2,
+        "12": 2,
+        "3": 1,
+        "6": 1,
+        "8": 1,
+        "11": 1
+       },
+       "exits": 18
+      },
+      "Organic Search": {
+       "exit_hist": {
+        "13": 1
+       },
+       "exits": 1
+      },
+      "Organic Social": {
+       "exit_hist": {
+        "8": 1
+       },
+       "exits": 1
+      },
+      "Paid Search": {
+       "exit_hist": {
+        "1": 1
+       },
+       "exits": 1
+      }
+     },
+     "entry": {
+      "sessions": 1,
+      "engaged": 0
+     },
+     "channels": {
+      "Unassigned": 18,
+      "Direct": 17,
+      "Organic Search": 1,
+      "Organic Social": 1,
+      "Paid Search": 1
+     }
+    },
+    "88": {
+     "name": "[런칭 특가] 파이토셀 BRM",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 25,
+        "2": 19,
+        "3": 18,
+        "4": 17,
+        "5": 15,
+        "6": 13,
+        "7": 13,
+        "8": 13,
+        "9": 13,
+        "10": 12,
+        "11": 10,
+        "12": 10,
+        "13": 9
+       },
+       "exit_hist": {
+        "13": 9,
+        "0": 8,
+        "1": 6,
+        "4": 2,
+        "5": 2,
+        "10": 2,
+        "2": 1,
+        "3": 1,
+        "9": 1
+       },
+       "events": {
+        "pdp_section": 187,
+        "pdp_scroll": 83,
+        "pdp_cta_view": 32,
+        "pdp_exit": 32,
+        "pdp_cta_click": 11,
+        "pdp_review": 8
+       },
+       "exit_events": 32,
+       "sum_seconds": 1950,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 30,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "바로구매": 7,
+        "상단메뉴": 3,
+        "썸네일": 3,
+        "장바구니": 3
+       },
+       "zone_buys": {
+        "바로구매": 2
+       },
+       "buyer_depth": {
+        "1": 1,
+        "13": 1
+       },
+       "scroll_reach": {
+        "10": 21,
+        "25": 18,
+        "50": 13,
+        "75": 12,
+        "90": 10,
+        "100": 9
+       }
+      },
+      "desktop": {
+       "section_reach": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+       },
+       "exit_hist": {
+        "6": 1
+       },
+       "events": {
+        "pdp_section": 6,
+        "pdp_scroll": 2,
+        "pdp_cta_view": 1,
+        "pdp_exit": 1,
+        "pdp_review": 1
+       },
+       "exit_events": 1,
+       "sum_seconds": 21,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 1,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "scroll_reach": {
+        "10": 1,
+        "25": 1
+       }
+      }
+     },
+     "section_total": 13,
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "13": 9,
+        "0": 8,
+        "1": 6,
+        "4": 2,
+        "5": 2,
+        "10": 2,
+        "2": 1,
+        "6": 1,
+        "9": 1
+       },
+       "exits": 32
+      },
+      "gif_생야채부담_베지셀": {
+       "exit_hist": {
+        "3": 1
+       },
+       "exits": 1
+      }
+     },
+     "by_channel": {
+      "Direct": {
+       "exit_hist": {
+        "13": 5,
+        "0": 2,
+        "1": 2,
+        "5": 2,
+        "4": 1,
+        "10": 1
+       },
+       "exits": 13
+      },
+      "Unassigned": {
+       "exit_hist": {
+        "0": 5,
+        "1": 3,
+        "13": 3,
+        "4": 1
+       },
+       "exits": 12
+      },
+      "Organic Social": {
+       "exit_hist": {
+        "3": 1
+       },
+       "exits": 1
+      },
+      "Paid Search": {
+       "exit_hist": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "6": 1,
+        "9": 1,
+        "10": 1,
+        "13": 1
+       },
+       "exits": 7
+      }
+     },
+     "entry": {
+      "sessions": 1,
+      "engaged": 1
+     },
+     "channels": {
+      "Direct": 13,
+      "Unassigned": 12,
+      "Paid Search": 7,
+      "Organic Social": 1
+     }
+    },
     "26": {
      "name": "[베지셀] 내몸에 베지셀 메이킹 7.4 180ml",
      "devices": {
       "mobile": {
+       "section_reach": {
+        "1": 23,
+        "2": 19,
+        "3": 19,
+        "4": 16,
+        "6": 14,
+        "8": 14,
+        "9": 14,
+        "16": 14,
+        "5": 13,
+        "7": 13,
+        "19": 13,
+        "20": 13,
+        "10": 12,
+        "12": 12,
+        "13": 12,
+        "17": 12,
+        "18": 12,
+        "11": 11,
+        "14": 11,
+        "15": 10
+       },
+       "exit_hist": {
+        "0": 85,
+        "20": 7,
+        "1": 4,
+        "3": 4,
+        "13": 2,
+        "4": 1,
+        "9": 1,
+        "16": 1
+       },
+       "events": {
+        "pdp_section": 277,
+        "pdp_scroll": 119,
+        "pdp_exit": 105,
+        "pdp_cta_view": 48,
+        "pdp_cta_click": 22,
+        "pdp_review": 14
+       },
+       "exit_events": 105,
+       "sum_seconds": 7134,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 42,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "옵션선택": 29,
+        "정기배송선택": 16,
+        "썸네일": 11,
+        "바로구매": 9,
+        "상단메뉴": 8,
+        "리뷰": 5,
+        "장바구니": 5,
+        "네이버페이": 4,
+        "상세이미지": 3,
+        "가격영역": 1,
+        "상품문의": 1
+       },
+       "zone_buys": {
+        "옵션선택": 6,
+        "정기배송선택": 5,
+        "네이버페이": 3,
+        "바로구매": 3,
+        "장바구니": 1
+       },
+       "buyer_depth": {
+        "0": 4,
+        "16": 1,
+        "20": 1
+       },
+       "scroll_reach": {
+        "10": 30,
+        "25": 23,
+        "50": 19,
+        "75": 17,
+        "90": 16,
+        "100": 14
+       }
+      },
+      "desktop": {
+       "section_reach": {
+        "1": 2,
+        "2": 2,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "8": 1
+       },
+       "exit_hist": {
+        "2": 1,
+        "8": 1
+       },
+       "events": {
+        "pdp_section": 8,
+        "pdp_scroll": 7,
+        "pdp_cta_view": 2,
+        "pdp_exit": 2,
+        "pdp_review": 1
+       },
+       "exit_events": 2,
+       "sum_seconds": 159,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 2,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "옵션선택": 1,
+        "정기배송선택": 1
+       },
+       "scroll_reach": {
+        "10": 2,
+        "100": 1,
+        "25": 1,
+        "50": 1,
+        "75": 1,
+        "90": 1
+       }
+      }
+     },
+     "section_total": 13,
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "0": 40,
+        "20": 6,
+        "3": 4,
+        "1": 3,
+        "13": 2,
+        "2": 1,
+        "4": 1,
+        "8": 1,
+        "9": 1
+       },
+       "exits": 59
+      },
+      "img_부담이었는데_베지셀": {
+       "exit_hist": {
+        "0": 12,
+        "16": 1
+       },
+       "exits": 13
+      },
+      "gif_생야채부담_베지셀": {
+       "exit_hist": {
+        "0": 7,
+        "1": 1,
+        "20": 1
+       },
+       "exits": 9
+      },
+      "gif_찌고갈았어요.믹서2_베지셀": {
+       "exit_hist": {
+        "0": 5
+       },
+       "exits": 5
+      },
+      "YT3-u75rQAQPmoVubo3zTW3nSu1JvuqfjDtGelNCMu7rtnT5_v6Z83pwbJeXlTs82l7zIyldhD4i4hTG1xyLYYtbpVB0n67hXw": {
+       "exit_hist": {
+        "0": 4
+       },
+       "exits": 4
+      },
+      "img_부담이었는데3_베지셀": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
+      },
+      "img_찌고갈았_베지셀": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
+      },
+      "vid_3종특가_커큐진": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
+      },
+      "YT3-1jLrYnw7Pk-oClQEwkLPtuO2CInp1pAFaKx8i698ZlJsblRxdQI4h6aRzbHYOYoq2l5brjL_q-D7YpUgMLojgsg_0eR2-A": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "YT3-6pOYHycm-zbqTaLExbk0pxYK1JRdz70qhwLdgu6SL31ZhdTSXj2HMqtNtp-duroGgzs8zsoxj-pCMIRnOXkFYUoszt9x1Bs": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "YT3-8-7ybgXkpxODWBdmCq_hHN0FRJRWyRq4kU4MUNndfsY2fuJ8EPVWI6-E9-sMiKAnbKLKx93DA0s5hhH39kBvjRTM45sovIQl": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "YT3-B5RUUUwbPt2ixDOK69VLBrjFx5g2FkgiJsIDS8u40KojcOSQKNqNEcP9fdeih1ic4AXl52zLQ3-OaUiff_1p3PJxg56bbw": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "YT3-BX9gu0nnSKgvogxVAWyuRvIxU_JHjZDWOA73VHf_8GYMUaSbsEF8uEOvnSohnwqGQOLcSHRxGWjAZAdczKVebYFLMSKPK-zJ": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "YT3-LR7UfRdZUN3BI_juLPQuvdHCoLIV34zecvugXVh3J3Vr-92Tg7t5PdTKRpfLYTDCnddgO5vkz15yDxY29yxneLdWIm7dqZR8": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "YT3-Y2Xyag2EoOOaqK-al3xYX2_86IR8i_1cp7A6xVKqV3VLZVQnA5MU4EJYA5SXg8MyW-R2DmP7FK_BVWfPj5-QfBrKo1613Iue": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "YT3-ozw4TAO8EjPHVe9SeBrtvlUKGO5XnCdA8hpLgRnlFGOvkKU2n0LR5qqGb7C97JY5jaSEkQDjLd48dMEyozPF61P40_R23saI": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "YT3-u4rcO3oMwBMXVs0733RB-J6-XhKdC9n36sEnBJOmb5M-_gSn8AKbqxi20V8KyMLe0cmPTP2ycaTrMjyxYcnfVndlqifb_C_b": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "YT3-w9W1ZAgI9m1EdGtHLALM11E8P4CrDca4mcUhjmUM6ZzXXLKXre1O9mFHp5cxQWQBkmDvCjIt5LFolc4fGMlIHTxVZ1QlGDg": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "img_클릭하세요_베지셀": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      }
+     },
+     "by_channel": {
+      "Unassigned": {
+       "exit_hist": {
+        "0": 25,
+        "20": 3,
+        "1": 1,
+        "4": 1,
+        "9": 1
+       },
+       "exits": 31
+      },
+      "Direct": {
+       "exit_hist": {
+        "0": 23,
+        "20": 2,
+        "1": 1,
+        "13": 1
+       },
+       "exits": 27
+      },
+      "Organic Social": {
+       "exit_hist": {
+        "0": 21,
+        "1": 2,
+        "16": 1,
+        "20": 1
+       },
+       "exits": 25
+      },
+      "Cross-network": {
+       "exit_hist": {
+        "0": 10
+       },
+       "exits": 10
+      },
+      "Paid Search": {
+       "exit_hist": {
+        "0": 4
+       },
+       "exits": 4
+      },
+      "Organic Search": {
+       "exit_hist": {
+        "3": 2,
+        "0": 1,
+        "2": 1,
+        "8": 1
+       },
+       "exits": 5
+      },
+      "Referral": {
+       "exit_hist": {
+        "3": 2,
+        "0": 1,
+        "13": 1,
+        "20": 1
+       },
+       "exits": 5
+      }
+     },
+     "entry": {
+      "sessions": 67,
+      "engaged": 60
+     },
+     "channels": {
+      "Unassigned": 31,
+      "Direct": 27,
+      "Organic Social": 25,
+      "Cross-network": 10,
+      "Organic Search": 5,
+      "Referral": 5,
+      "Paid Search": 4
+     }
+    },
+    "28": {
+     "name": "자연하 그린진 원스틱 1박스 – 유기농 동결건조 야채 건강분말",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 18,
+        "2": 16,
+        "3": 13,
+        "4": 11,
+        "5": 10,
+        "7": 11,
+        "6": 10,
+        "8": 10,
+        "9": 8,
+        "10": 8,
+        "11": 6
+       },
+       "exit_hist": {
+        "0": 44,
+        "11": 4,
+        "8": 3,
+        "1": 2,
+        "2": 2,
+        "5": 2,
+        "10": 2,
+        "3": 1,
+        "4": 1,
+        "7": 1
+       },
+       "events": {
+        "pdp_section": 121,
+        "pdp_scroll": 64,
+        "pdp_exit": 62,
+        "pdp_cta_view": 37,
+        "pdp_cta_click": 28,
+        "pdp_review": 12
+       },
+       "exit_events": 62,
+       "sum_seconds": 7557,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 34,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "옵션선택": 19,
+        "정기배송선택": 19,
+        "바로구매": 13,
+        "썸네일": 5,
+        "장바구니": 5,
+        "가격영역": 2,
+        "리뷰": 2,
+        "상세이미지": 2,
+        "네이버페이": 1,
+        "상단메뉴": 1
+       },
+       "zone_buys": {
+        "바로구매": 7,
+        "옵션선택": 7,
+        "정기배송선택": 7,
+        "장바구니": 2
+       },
+       "buyer_depth": {
+        "0": 6,
+        "11": 1
+       },
+       "scroll_reach": {
+        "10": 16,
+        "25": 13,
+        "50": 11,
+        "100": 8,
+        "75": 8,
+        "90": 8
+       }
+      },
+      "desktop": {
+       "section_reach": {
+        "5": 2,
+        "6": 2,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1,
+        "11": 1
+       },
+       "exit_hist": {
+        "6": 1,
+        "11": 1
+       },
+       "events": {
+        "pdp_section": 13,
+        "pdp_scroll": 12,
+        "pdp_cta_view": 2,
+        "pdp_exit": 2,
+        "pdp_review": 2
+       },
+       "exit_events": 2,
+       "sum_seconds": 83,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 2,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "리뷰": 1,
+        "상단메뉴": 1
+       },
+       "scroll_reach": {
+        "10": 2,
+        "100": 2,
+        "25": 2,
+        "50": 2,
+        "75": 2,
+        "90": 2
+       }
+      },
+      "tablet": {
+       "section_reach": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1
+       },
+       "exit_hist": {
+        "0": 3
+       },
+       "events": {
+        "pdp_section": 8,
+        "pdp_exit": 3,
+        "pdp_scroll": 3,
+        "pdp_cta_click": 2,
+        "pdp_cta_view": 2
+       },
+       "exit_events": 3,
+       "sum_seconds": 719,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 1,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "썸네일": 2,
+        "리뷰": 1,
+        "바로구매": 1,
+        "정기배송선택": 1
+       },
+       "zone_buys": {
+        "썸네일": 1
+       },
+       "buyer_depth": {
+        "0": 1
+       },
+       "scroll_reach": {
+        "10": 1,
+        "25": 1,
+        "50": 1
+       }
+      }
+     },
+     "section_total": 11,
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "0": 31,
+        "11": 4,
+        "1": 2,
+        "2": 2,
+        "5": 2,
+        "3": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "10": 1
+       },
+       "exits": 46
+      },
+      "YT3-MNTCtLiGUVABCS_Cnkg5NCUKlFO0DbiRCAbjcQGCU-MgGl158VFITuOtxEZwrXg21tfK_pNu_yCCH20el_yfqzClW72PVA": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
+      },
+      "YT3-RbbNTdTmykyKbNudPVLNkO0AmOKofglnNMW0frZjp9o3NMg-zgRoWSVv83M9xjT6QT8CILDCwopnglGNJDguiAIyNPgpjIX5": {
+       "exit_hist": {
+        "0": 2,
+        "11": 1
+       },
+       "exits": 3
+      },
+      "YT3-llgJGQ-DjkNHriHpZSkDCShslOsXaCDw2CiAHXxxwH2d3rIH9TZqWI_yqsm1vtc8ZyszlPCgrDe2UrDYJKWTfnWPtXFeIEQ": {
+       "exit_hist": {
+        "8": 2
+       },
+       "exits": 2
+      },
+      "YT3-ziONc3mIqlMSmekxUqrRvbEp6n0D0FAPccVKJsa0pgqGifgNnNkIkzuKN_rqadbbkFuPm6aC-2pj81NOSFEZzyo0TnMtTkXH": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
+      },
+      "vid_3종특가_커큐진": {
+       "exit_hist": {
+        "0": 4
+       },
+       "exits": 4
+      },
+      "YT3-6IW4aqdxDVdCq8sveF-348aqb1QwiAzbGGUQb1S48PpRNTb7AD3BY3xWQYIzuOextzyKLESQJCleLDx_wp0seDh1aeB3Qw": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "YT3-N3kxm07w5d6FR0o0_z96oOrsOAdjTabjf73ZlB_rYHoh6oPq-AMITPUuq_oqRIqQgConOXdCY8a_ikp2HRJRqiKx4gP7AQ": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "YT3-Z6aqwLuv_SZ-bcLh_K0ZnTIWv3RKwyd8bCi0jM8g1KeRVE4S1iMt-H_YD3I_-JlVug6BSbDnUCqZ7MpE2FBzmsHDexP4AdeP": {
+       "exit_hist": {
+        "10": 1
+       },
+       "exits": 1
+      },
+      "YT3-_paHvdPbmAZ2NbM_yTQWQJzdoW77C-xYwnG8wM2I58eFanB4deMomZoMMObgVEu5sHPxT0iENWenvxNhoDK7c7jamHO8DKd_": {
+       "exit_hist": {
+        "4": 1
+       },
+       "exits": 1
+      },
+      "YT3-pIQaxZ5WBEF3QPD0UpMopU0EWf9OPKWXM6GqAwQZjmub74jt8ApHHrc9g54hevSJ3z2AXUYhWajEFxP4dLI2PBhdriiSAA": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "YT3-tWKwlbPCx9zDJ7QkIHne9-nJiXyhsMwPh4xyOswUoNiWag6y5xeTaSH1-Jt9E4WO-WFJmEA5inSIT_mQH0lXoxXdAh5n-R-V": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "gif_생야채부담_베지셀": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "gif_찌고갈았어요.믹서2_베지셀": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      }
+     },
+     "by_channel": {
+      "Direct": {
+       "exit_hist": {
+        "0": 20,
+        "11": 2,
+        "1": 1,
+        "2": 1,
+        "7": 1
+       },
+       "exits": 25
+      },
+      "Unassigned": {
+       "exit_hist": {
+        "0": 12,
+        "8": 3,
+        "5": 2,
+        "2": 1,
+        "10": 1,
+        "11": 1
+       },
+       "exits": 20
+      },
+      "Cross-network": {
+       "exit_hist": {
+        "0": 6,
+        "4": 1,
+        "11": 1
+       },
+       "exits": 8
+      },
+      "Organic Social": {
+       "exit_hist": {
+        "0": 6,
+        "10": 1
+       },
+       "exits": 7
+      },
+      "Organic Video": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
+      },
+      "Organic Search": {
+       "exit_hist": {
+        "0": 1,
+        "1": 1,
+        "6": 1
+       },
+       "exits": 3
+      },
+      "Paid Search": {
+       "exit_hist": {
+        "3": 1
+       },
+       "exits": 1
+      },
+      "Referral": {
+       "exit_hist": {
+        "11": 1
+       },
+       "exits": 1
+      }
+     },
+     "entry": {
+      "sessions": 26,
+      "engaged": 21
+     },
+     "channels": {
+      "Direct": 25,
+      "Unassigned": 20,
+      "Cross-network": 8,
+      "Organic Social": 7,
+      "Organic Search": 3,
+      "Organic Video": 2,
+      "Paid Search": 1,
+      "Referral": 1
+     }
+    },
+    "47": {
+     "name": "기적의 항암 식단",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 10,
+        "2": 10,
+        "3": 9,
+        "4": 9,
+        "5": 9,
+        "6": 9,
+        "7": 9,
+        "8": 9,
+        "9": 9
+       },
+       "exit_hist": {
+        "9": 9,
+        "0": 8,
+        "2": 1,
+        "4": 1
+       },
+       "events": {
+        "pdp_section": 83,
+        "pdp_scroll": 52,
+        "pdp_exit": 19,
+        "pdp_cta_view": 13,
+        "pdp_review": 6,
+        "pdp_cta_click": 5
+       },
+       "exit_events": 19,
+       "sum_seconds": 637,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 13,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "바로구매": 3,
+        "상단메뉴": 3,
+        "상세이미지": 1
+       },
+       "zone_buys": {
+        "바로구매": 1
+       },
+       "buyer_depth": {
+        "0": 1
+       },
+       "scroll_reach": {
+        "10": 10,
+        "25": 10,
+        "50": 9,
+        "75": 9,
+        "90": 8,
+        "100": 6
+       }
+      },
+      "desktop": {
+       "section_reach": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1
+       },
+       "exit_hist": {
+        "9": 1
+       },
+       "events": {
+        "pdp_section": 9,
+        "pdp_scroll": 4,
+        "pdp_cta_view": 1,
+        "pdp_exit": 1
+       },
+       "exit_events": 1,
+       "sum_seconds": 86,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 1,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "상세이미지": 1
+       },
+       "scroll_reach": {
+        "10": 1,
+        "25": 1,
+        "50": 1,
+        "75": 1
+       }
+      }
+     },
+     "section_total": 9,
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "9": 6
+       },
+       "exits": 6
+      },
+      "YT3-uuFF4R-mHYkNjYXWFK0ZuuNYYvHRFeVnb-kd5j7YrMO3-BAKhF7xkZR-sQDtvTJmrpaSF-sIHzmzCFOhA6uIIK9QPLR0rwY": {
+       "exit_hist": {
+        "0": 3
+       },
+       "exits": 3
+      },
+      "gif_생야채부담_베지셀": {
+       "exit_hist": {
+        "0": 3,
+        "9": 2,
+        "2": 1,
+        "4": 1
+       },
+       "exits": 7
+      },
+      "YT3-7Bx17-C6CVz-oOKDJ6XIrhKVoyFNnYWnain1OIWfeSsnjmCDK_FS1gpycJNTBc7lrcZLF8_Tvf2Dwp1HiV2m4Tt_JP0lnzc": {
+       "exit_hist": {
+        "0": 1,
+        "9": 1
+       },
+       "exits": 2
+      },
+      "gif_찌고갈았어요.믹서2_베지셀": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "img_찌고갈았_베지셀": {
+       "exit_hist": {
+        "9": 1
+       },
+       "exits": 1
+      }
+     },
+     "by_channel": {
+      "Cross-network": {
+       "exit_hist": {
+        "0": 4,
+        "9": 1
+       },
+       "exits": 5
+      },
+      "Organic Social": {
+       "exit_hist": {
+        "0": 4,
+        "9": 3,
+        "2": 1,
+        "4": 1
+       },
+       "exits": 9
+      },
+      "Organic Search": {
+       "exit_hist": {
+        "9": 2
+       },
+       "exits": 2
+      },
+      "Referral": {
+       "exit_hist": {
+        "9": 2
+       },
+       "exits": 2
+      },
+      "Direct": {
+       "exit_hist": {
+        "9": 1
+       },
+       "exits": 1
+      },
+      "Unassigned": {
+       "exit_hist": {
+        "9": 1
+       },
+       "exits": 1
+      }
+     },
+     "entry": {
+      "sessions": 13,
+      "engaged": 13
+     },
+     "channels": {
+      "Organic Social": 9,
+      "Cross-network": 5,
+      "Organic Search": 2,
+      "Referral": 2,
+      "Direct": 1,
+      "Unassigned": 1
+     }
+    },
+    "76": {
+     "name": "[자연하] 숨촉촉365 12g x 14포",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 10,
+        "2": 10,
+        "3": 8,
+        "4": 8,
+        "5": 8,
+        "6": 7,
+        "7": 6,
+        "9": 6,
+        "10": 6,
+        "14": 6,
+        "8": 5,
+        "11": 5,
+        "13": 5,
+        "12": 3,
+        "16": 3,
+        "15": 2
+       },
+       "exit_hist": {
+        "0": 10,
+        "16": 3,
+        "14": 2,
+        "2": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "11": 1
+       },
+       "events": {
+        "pdp_section": 98,
+        "pdp_scroll": 38,
+        "pdp_exit": 21,
+        "pdp_cta_view": 17,
+        "pdp_cta_click": 5,
+        "pdp_review": 2
+       },
+       "exit_events": 21,
+       "sum_seconds": 680,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 18,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "바로구매": 3,
+        "옵션선택": 3,
+        "리뷰": 1
+       },
+       "zone_buys": {
+        "바로구매": 2,
+        "옵션선택": 2,
+        "리뷰": 1
+       },
+       "buyer_depth": {
+        "6": 1,
+        "14": 1
+       },
+       "scroll_reach": {
+        "10": 10,
+        "25": 9,
+        "50": 6,
+        "75": 5,
+        "100": 4,
+        "90": 4
+       }
+      },
+      "desktop": {
        "section_reach": {
         "1": 2,
         "2": 2,
@@ -372077,63 +374501,705 @@
         "12": 2,
         "13": 2,
         "14": 2,
-        "15": 2,
-        "16": 2,
-        "17": 2,
-        "18": 2,
-        "19": 2,
-        "20": 2
+        "15": 1,
+        "16": 1
        },
        "exit_hist": {
-        "0": 4,
-        "20": 1
+        "14": 1,
+        "16": 1
        },
        "events": {
-        "pdp_section": 40,
-        "pdp_scroll": 12,
-        "pdp_exit": 5,
-        "pdp_cta_view": 3,
-        "pdp_cta_click": 2,
-        "pdp_review": 2
+        "pdp_section": 30,
+        "pdp_scroll": 10,
+        "pdp_cta_view": 2,
+        "pdp_exit": 2,
+        "pdp_review": 1
        },
-       "exit_events": 5,
-       "sum_seconds": 214,
+       "exit_events": 2,
+       "sum_seconds": 77,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 2,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "상단메뉴": 1,
+        "옵션선택": 1
+       },
+       "scroll_reach": {
+        "10": 2,
+        "25": 2,
+        "50": 2,
+        "75": 2,
+        "100": 1,
+        "90": 1
+       }
+      },
+      "tablet": {
+       "section_reach": {
+        "1": 1,
+        "2": 1,
+        "8": 1
+       },
+       "exit_hist": {
+        "8": 1
+       },
+       "events": {
+        "pdp_section": 3,
+        "pdp_cta_view": 1,
+        "pdp_exit": 1
+       },
+       "exit_events": 1,
+       "sum_seconds": 25,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 1,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0
+      }
+     },
+     "section_total": 16,
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "0": 10,
+        "16": 4,
+        "14": 3,
+        "2": 1,
+        "4": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "11": 1
+       },
+       "exits": 23
+      },
+      "gif_생야채부담_베지셀": {
+       "exit_hist": {
+        "5": 1
+       },
+       "exits": 1
+      }
+     },
+     "by_channel": {
+      "Paid Search": {
+       "exit_hist": {
+        "0": 4,
+        "14": 2,
+        "16": 2,
+        "8": 1
+       },
+       "exits": 9
+      },
+      "Direct": {
+       "exit_hist": {
+        "0": 3,
+        "4": 1,
+        "6": 1,
+        "11": 1,
+        "16": 1
+       },
+       "exits": 7
+      },
+      "Organic Search": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
+      },
+      "Organic Shopping": {
+       "exit_hist": {
+        "16": 1
+       },
+       "exits": 1
+      },
+      "Organic Social": {
+       "exit_hist": {
+        "5": 1
+       },
+       "exits": 1
+      },
+      "Unassigned": {
+       "exit_hist": {
+        "0": 1,
+        "2": 1,
+        "7": 1,
+        "14": 1
+       },
+       "exits": 4
+      }
+     },
+     "entry": {
+      "sessions": 4,
+      "engaged": 3
+     },
+     "channels": {
+      "Paid Search": 9,
+      "Direct": 7,
+      "Unassigned": 4,
+      "Organic Search": 2,
+      "Organic Shopping": 1,
+      "Organic Social": 1
+     }
+    },
+    "44": {
+     "name": "[자연하] 크리노진 2.5g x 30포",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 9,
+        "2": 9,
+        "3": 8,
+        "4": 8,
+        "5": 8,
+        "6": 8,
+        "7": 7,
+        "8": 6
+       },
+       "exit_hist": {
+        "0": 24,
+        "8": 5,
+        "7": 4
+       },
+       "events": {
+        "pdp_section": 63,
+        "pdp_scroll": 51,
+        "pdp_exit": 33,
+        "pdp_cta_view": 15,
+        "pdp_cta_click": 10,
+        "pdp_review": 4
+       },
+       "exit_events": 33,
+       "sum_seconds": 2794,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 18,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "바로구매": 4,
+        "썸네일": 3,
+        "리뷰": 2,
+        "상단메뉴": 2,
+        "상품문의": 2,
+        "장바구니": 1,
+        "정기배송선택": 1
+       },
+       "zone_buys": {
+        "장바구니": 1,
+        "정기배송선택": 1
+       },
+       "buyer_depth": {
+        "0": 1
+       },
+       "scroll_reach": {
+        "10": 10,
+        "25": 10,
+        "50": 9,
+        "75": 9,
+        "90": 8,
+        "100": 5
+       }
+      }
+     },
+     "section_total": 8,
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "0": 12,
+        "7": 4,
+        "8": 4
+       },
+       "exits": 20
+      },
+      "YT3-gHWvAmnOJpyDb_Mol_iIAHZQSj4rdqTlfHdc6QeUTUBOzksitz4znhCPMilOo5RFoxfFJda9sw2vtchD8NMtxALmuKJbx2k": {
+       "exit_hist": {
+        "0": 3
+       },
+       "exits": 3
+      },
+      "YT3-ux0owG6PIU93cLsNaoi8wj7SSZ_bN0_Ra-TfppEw7Olf5H2mgP04_2SSoGX2QLFOZDXQHajpyb8NPj1-FMRJtJCSVH6p9cyO": {
+       "exit_hist": {
+        "0": 3
+       },
+       "exits": 3
+      },
+      "YT3-KR0fqPpD2UKCjTf2AEpbSHyLUvgBtwiX1EYLwsDH3TjjfqSwPX7yoPR2fzg25vPyUF-sTFKbegeUcnISGEumlX1pNmO6Yw": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
+      },
+      "YT3-X-IoQq9bpoe2q1YAbpuv7eE7ynFPznH3nETySQZnT9nQstxD3OwqaFyRzDyFbrDy54NAZJkH8PkoIuC0_afaxtPeLgkEIw": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
+      },
+      "YT3-FeKVvhqOJS6bGMoziP9soo7X9ZxqrdgYIP11058HrsyteN-qRXUP2yRvmV5JBClqGjcp464FuUc8qfiBrKXb18fJUzqK4jQ": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "YT3-xvIzVPjF9ZvXxpm3CE2O7IpK62KGeA85Yl6NbseG1CmJTTMFUpdwBR0OIQRIt2cJ5mBKkhwmKZ8rCtGYQS0ZVqx-wbnclynt": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "vid_3종할인포스트잇_커큐진": {
+       "exit_hist": {
+        "8": 1
+       },
+       "exits": 1
+      }
+     },
+     "by_channel": {
+      "Unassigned": {
+       "exit_hist": {
+        "0": 8,
+        "8": 3,
+        "7": 1
+       },
+       "exits": 12
+      },
+      "Cross-network": {
+       "exit_hist": {
+        "0": 5
+       },
+       "exits": 5
+      },
+      "Organic Search": {
+       "exit_hist": {
+        "0": 4,
+        "7": 2,
+        "8": 1
+       },
+       "exits": 7
+      },
+      "Organic Shopping": {
+       "exit_hist": {
+        "0": 3
+       },
+       "exits": 3
+      },
+      "Paid Search": {
+       "exit_hist": {
+        "0": 3,
+        "7": 1
+       },
+       "exits": 4
+      },
+      "Direct": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "Organic Social": {
+       "exit_hist": {
+        "8": 1
+       },
+       "exits": 1
+      }
+     },
+     "entry": {
+      "sessions": 6,
+      "engaged": 5
+     },
+     "channels": {
+      "Unassigned": 12,
+      "Organic Search": 7,
+      "Cross-network": 5,
+      "Paid Search": 4,
+      "Organic Shopping": 3,
+      "Direct": 1,
+      "Organic Social": 1
+     }
+    },
+    "40": {
+     "name": "[자연하] 스텔라진 3g x 30포",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 5,
+        "2": 5,
+        "3": 5,
+        "4": 4,
+        "5": 4,
+        "6": 3
+       },
+       "exit_hist": {
+        "0": 8,
+        "5": 2,
+        "3": 1,
+        "6": 1
+       },
+       "events": {
+        "pdp_scroll": 26,
+        "pdp_section": 26,
+        "pdp_exit": 12,
+        "pdp_cta_view": 6,
+        "pdp_review": 4
+       },
+       "exit_events": 12,
+       "sum_seconds": 649,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 4,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "리뷰": 2
+       },
+       "scroll_reach": {
+        "10": 5,
+        "25": 5,
+        "50": 5,
+        "75": 4,
+        "90": 4,
+        "100": 3
+       }
+      },
+      "desktop": {
+       "section_reach": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+       },
+       "exit_hist": {
+        "6": 1
+       },
+       "events": {
+        "pdp_scroll": 6,
+        "pdp_section": 6,
+        "pdp_cta_view": 1,
+        "pdp_exit": 1
+       },
+       "exit_events": 1,
+       "sum_seconds": 44,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 1,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "scroll_reach": {
+        "10": 1,
+        "100": 1,
+        "25": 1,
+        "50": 1,
+        "75": 1,
+        "90": 1
+       }
+      }
+     },
+     "section_total": 6,
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "0": 2,
+        "5": 2,
+        "6": 2,
+        "3": 1
+       },
+       "exits": 7
+      },
+      "YT3-M56eZ1zyKaaaB5LiAe_QgyaWrvIMndIpxW2jOdV5IHUMVYB_i4OptSFhvzNGcpfYx2Z-jUT3vLSCwS8oVvLR5d_eRdTxIw": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
+      },
+      "YT3-gpcAd0svoKVEt5b6GgEgrU8wgatUZwdGUCz2n39kaHRKBpQt93bbiMJS5TtBCMQUHSL40FJ59d1jrXyeMgx7_CW9zM9ovw": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
+      },
+      "YT3-KDvU6C-AlT-JBvFfZvWYHLPmOXH0QL8zBjExaKBJ19NWp-cXUVmW-AZnEgoRHH4Eih6iYJl2X0w4l9ItVqHiLoZapNIauNSe": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "vid_3종할인포스트잇_커큐진": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      }
+     },
+     "by_channel": {
+      "Cross-network": {
+       "exit_hist": {
+        "0": 3
+       },
+       "exits": 3
+      },
+      "Organic Social": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
+      },
+      "Paid Search": {
+       "exit_hist": {
+        "5": 2,
+        "0": 1,
+        "3": 1
+       },
+       "exits": 4
+      },
+      "Unassigned": {
+       "exit_hist": {
+        "0": 2,
+        "6": 2
+       },
+       "exits": 4
+      }
+     },
+     "entry": {
+      "sessions": 10,
+      "engaged": 10
+     },
+     "channels": {
+      "Paid Search": 4,
+      "Unassigned": 4,
+      "Cross-network": 3,
+      "Organic Social": 2
+     }
+    },
+    "63": {
+     "name": "국산 유기농 현미 귀리 잡곡 즉석밥 180g",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 5,
+        "3": 5,
+        "2": 4,
+        "4": 4,
+        "5": 4,
+        "6": 4,
+        "7": 4,
+        "8": 4,
+        "9": 3,
+        "10": 3,
+        "11": 3,
+        "12": 3,
+        "13": 3
+       },
+       "exit_hist": {
+        "13": 4,
+        "0": 2,
+        "4": 1,
+        "8": 1
+       },
+       "events": {
+        "pdp_section": 49,
+        "pdp_scroll": 23,
+        "pdp_exit": 8,
+        "pdp_cta_view": 6,
+        "pdp_review": 3,
+        "pdp_cta_click": 2
+       },
+       "exit_events": 8,
+       "sum_seconds": 516,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 7,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "바로구매": 1,
+        "상세이미지": 1,
+        "옵션선택": 1,
+        "장바구니": 1
+       },
+       "scroll_reach": {
+        "10": 5,
+        "25": 5,
+        "50": 4,
+        "100": 3,
+        "75": 3,
+        "90": 3
+       }
+      }
+     },
+     "section_total": 13,
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "13": 3,
+        "0": 1,
+        "4": 1,
+        "8": 1
+       },
+       "exits": 6
+      },
+      "gif_생야채부담_베지셀": {
+       "exit_hist": {
+        "0": 1,
+        "13": 1
+       },
+       "exits": 2
+      }
+     },
+     "by_channel": {
+      "Direct": {
+       "exit_hist": {
+        "13": 2,
+        "0": 1,
+        "8": 1
+       },
+       "exits": 4
+      },
+      "Organic Social": {
+       "exit_hist": {
+        "0": 1,
+        "13": 1
+       },
+       "exits": 2
+      },
+      "Paid Search": {
+       "exit_hist": {
+        "13": 1
+       },
+       "exits": 1
+      },
+      "Referral": {
+       "exit_hist": {
+        "4": 1
+       },
+       "exits": 1
+      }
+     },
+     "entry": {
+      "sessions": 2,
+      "engaged": 2
+     },
+     "channels": {
+      "Direct": 4,
+      "Organic Social": 2,
+      "Paid Search": 1,
+      "Referral": 1
+     }
+    },
+    "55": {
+     "name": "[베지셀] 메이킹 7.4 + 청귤라이트 시너지세트",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 4,
+        "2": 4,
+        "3": 1,
+        "4": 1
+       },
+       "exit_hist": {
+        "0": 9,
+        "2": 5,
+        "4": 1
+       },
+       "events": {
+        "pdp_exit": 15,
+        "pdp_section": 10,
+        "pdp_cta_view": 9,
+        "pdp_cta_click": 2,
+        "pdp_scroll": 1
+       },
+       "exit_events": 15,
+       "sum_seconds": 2350,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 11,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "옵션선택": 2,
+        "바로구매": 1,
+        "장바구니": 1
+       },
+       "zone_buys": {
+        "바로구매": 1,
+        "옵션선택": 1
+       },
+       "buyer_depth": {
+        "2": 1
+       },
+       "scroll_reach": {
+        "10": 1
+       }
+      },
+      "desktop": {
+       "section_reach": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1,
+        "11": 1,
+        "12": 1,
+        "13": 1,
+        "14": 1
+       },
+       "exit_hist": {
+        "0": 1,
+        "14": 1
+       },
+       "events": {
+        "pdp_section": 14,
+        "pdp_exit": 2,
+        "pdp_scroll": 2,
+        "pdp_cta_view": 1
+       },
+       "exit_events": 2,
+       "sum_seconds": 128,
        "sum_bounce_3s": 0,
        "sum_saw_cta": 1,
        "sum_saw_review": 0,
        "sum_clicked_cart": 0,
        "sum_clicked_buy": 0,
        "zone_clicks": {
-        "옵션선택": 3,
-        "바로구매": 1,
-        "썸네일": 1,
-        "정기배송선택": 1
+        "옵션선택": 2,
+        "상단메뉴": 1
        },
        "scroll_reach": {
-        "10": 2,
-        "100": 2,
-        "25": 2,
-        "50": 2,
-        "75": 2,
-        "90": 2
+        "10": 1,
+        "25": 1
        }
       }
      },
-     "section_total": 20,
+     "section_total": 31,
      "by_source": {
-      "gif_찌고갈았어요.믹서2_베지셀": {
+      "_비광고": {
+       "exit_hist": {
+        "0": 6,
+        "2": 5,
+        "14": 1
+       },
+       "exits": 12
+      },
+      "YT3-xInZQttW8RMQvYhF3tV_eQokm4eLz05iFC9Oj3tlHeoOFtr4dwiTZwesoR_tl1yS69f1ATK6Nt14zXIzq-zGZIb3DGkvG6Zp": {
        "exit_hist": {
         "0": 2
        },
        "exits": 2
       },
-      "_비광고": {
+      "YT3-Pdpgf1u9XAE8QCbdZoHmWl-K_rZVtfkiEvCGXEkrvrim3AAnbDTAEYfH7JF_fNsXywu2TzNuvMerjuGn-SiNCir-QaIaO-4": {
        "exit_hist": {
-        "20": 1
+        "4": 1
        },
        "exits": 1
       },
-      "YT3-1jLrYnw7Pk-oClQEwkLPtuO2CInp1pAFaKx8i698ZlJsblRxdQI4h6aRzbHYOYoq2l5brjL_q-D7YpUgMLojgsg_0eR2-A": {
+      "YT3-mP_VtdaC7oNLERAMBOmkHYMU5L6GP-bqqzROWiqTnhzaax5TMx7h66yZRmpwwsn4KJvCtRWqTl0Co5Mr8cpdwRUp1wnkH1Fy": {
        "exit_hist": {
         "0": 1
        },
@@ -372147,11 +375213,26 @@
       }
      },
      "by_channel": {
+      "Unassigned": {
+       "exit_hist": {
+        "0": 6,
+        "2": 1,
+        "4": 1
+       },
+       "exits": 8
+      },
       "Organic Social": {
        "exit_hist": {
-        "0": 3
+        "2": 2,
+        "0": 1
        },
        "exits": 3
+      },
+      "Referral": {
+       "exit_hist": {
+        "2": 2
+       },
+       "exits": 2
       },
       "Cross-network": {
        "exit_hist": {
@@ -372159,211 +375240,313 @@
        },
        "exits": 1
       },
-      "Referral": {
+      "Direct": {
        "exit_hist": {
-        "20": 1
+        "0": 1,
+        "14": 1
+       },
+       "exits": 2
+      },
+      "Organic Video": {
+       "exit_hist": {
+        "0": 1
        },
        "exits": 1
       }
      },
      "entry": {
-      "sessions": 9,
-      "engaged": 8
+      "sessions": 5,
+      "engaged": 5
      },
      "channels": {
+      "Unassigned": 8,
       "Organic Social": 3,
+      "Direct": 2,
+      "Referral": 2,
       "Cross-network": 1,
-      "Referral": 1
+      "Organic Video": 1
      }
     },
-    "28": {
-     "name": "[자연하] 그린진 원스틱 1.5g x 30포",
+    "42": {
+     "name": "[베지셀] 베지셀 청귤 라이트 100ml",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "7": 3,
+        "1": 2,
+        "5": 2,
+        "6": 2,
+        "8": 1
+       },
+       "exit_hist": {
+        "0": 5,
+        "7": 2,
+        "8": 2
+       },
+       "events": {
+        "pdp_section": 19,
+        "pdp_exit": 9,
+        "pdp_cta_view": 8,
+        "pdp_scroll": 6,
+        "pdp_cta_click": 1
+       },
+       "exit_events": 9,
+       "sum_seconds": 710,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 7,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "옵션선택": 3,
+        "썸네일": 1,
+        "장바구니": 1
+       },
+       "scroll_reach": {
+        "10": 3,
+        "25": 3
+       }
+      }
+     },
+     "section_total": 18,
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "0": 2,
+        "7": 2,
+        "8": 2
+       },
+       "exits": 6
+      },
+      "YT3-ZcpVx4EZscTZHtRQDhTKcpO0Tmh4DIjyjIDstzpp3z84EbQD0ILIwD4o03l-AcQx4AVuwKH1PSLNSY7XEP03zNrAbwthqAM": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "YT3-_7p19oHQglMusEjvWe7yHn1zf5WXv80Vw58lgatmmiBvTNWwIc4gMs4GuDPfufF0utBc4GzCsCID8lSmXachwPbVrLa93jee": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "vid_3종할인포스트잇_커큐진": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      }
+     },
+     "by_channel": {
+      "Direct": {
+       "exit_hist": {
+        "7": 2,
+        "8": 2,
+        "0": 1
+       },
+       "exits": 5
+      },
+      "Unassigned": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
+      },
+      "Cross-network": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "Organic Social": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      }
+     },
+     "entry": {
+      "sessions": 5,
+      "engaged": 4
+     },
+     "channels": {
+      "Direct": 5,
+      "Unassigned": 2,
+      "Cross-network": 1,
+      "Organic Social": 1
+     }
+    },
+    "62": {
+     "name": "국산 유기농 귀리 혼합 10곡 잡곡쌀 800g",
      "devices": {
       "mobile": {
        "section_reach": {
         "1": 2,
         "2": 2,
-        "3": 2,
-        "4": 1,
-        "6": 1,
-        "7": 1,
-        "8": 1,
-        "9": 1,
-        "10": 1
+        "3": 1
        },
        "exit_hist": {
-        "4": 1,
-        "10": 1
+        "0": 10
        },
        "events": {
-        "pdp_section": 12,
-        "pdp_scroll": 7,
-        "pdp_cta_view": 2,
-        "pdp_exit": 2,
-        "pdp_review": 1
+        "pdp_scroll": 12,
+        "pdp_exit": 10,
+        "pdp_cta_view": 5,
+        "pdp_section": 5,
+        "pdp_review": 2
        },
-       "exit_events": 2,
-       "sum_seconds": 82,
+       "exit_events": 10,
+       "sum_seconds": 326,
        "sum_bounce_3s": 0,
-       "sum_saw_cta": 2,
+       "sum_saw_cta": 3,
        "sum_saw_review": 0,
        "sum_clicked_cart": 0,
        "sum_clicked_buy": 0,
-       "zone_clicks": {
-        "리뷰": 1
-       },
        "scroll_reach": {
         "10": 2,
-        "100": 1,
-        "25": 1,
-        "50": 1,
-        "75": 1,
-        "90": 1
+        "100": 2,
+        "25": 2,
+        "50": 2,
+        "75": 2,
+        "90": 2
        }
       }
      },
-     "section_total": 10,
+     "section_total": 3,
      "by_source": {
       "_비광고": {
        "exit_hist": {
-        "10": 1
+        "0": 7
        },
-       "exits": 1
+       "exits": 7
       },
-      "YT3-_paHvdPbmAZ2NbM_yTQWQJzdoW77C-xYwnG8wM2I58eFanB4deMomZoMMObgVEu5sHPxT0iENWenvxNhoDK7c7jamHO8DKd_": {
+      "gif_생야채부담_베지셀": {
        "exit_hist": {
-        "4": 1
+        "0": 2
+       },
+       "exits": 2
+      },
+      "ID 120252920889460414 (이름 미설정)": {
+       "exit_hist": {
+        "0": 1
        },
        "exits": 1
       }
      },
      "by_channel": {
-      "Cross-network": {
+      "Direct": {
        "exit_hist": {
-        "4": 1
+        "0": 4
+       },
+       "exits": 4
+      },
+      "Unassigned": {
+       "exit_hist": {
+        "0": 4
+       },
+       "exits": 4
+      },
+      "Organic Shopping": {
+       "exit_hist": {
+        "0": 1
        },
        "exits": 1
       },
       "Organic Social": {
        "exit_hist": {
-        "10": 1
+        "0": 1
        },
        "exits": 1
       }
      },
      "entry": {
-      "sessions": 1,
-      "engaged": 1
+      "sessions": 4,
+      "engaged": 4
      },
      "channels": {
-      "Cross-network": 1,
+      "Direct": 4,
+      "Unassigned": 4,
+      "Organic Shopping": 1,
       "Organic Social": 1
      }
     },
-    "40": {
-     "name": "[자연하] 스텔라진 3g x 30포",
+    "73": {
+     "name": "김훈하 약사의 하루 한 장 항암 다이어리",
      "devices": {
       "mobile": {
        "section_reach": {
-        "1": 1,
-        "2": 1,
-        "3": 1,
-        "4": 1,
-        "5": 1,
-        "6": 1
-       },
-       "exit_hist": {},
-       "events": {
-        "pdp_scroll": 6,
-        "pdp_section": 6,
-        "pdp_cta_view": 1,
-        "pdp_review": 1
-       },
-       "exit_events": 0,
-       "scroll_reach": {
-        "10": 1,
-        "100": 1,
-        "25": 1,
-        "50": 1,
-        "75": 1,
-        "90": 1
-       }
-      }
-     },
-     "section_total": 6,
-     "entry": {
-      "sessions": 2,
-      "engaged": 2
-     }
-    },
-    "44": {
-     "name": "[자연하] 크리노진 2.5g x 30포",
-     "devices": {
-      "mobile": {
-       "section_reach": {
-        "1": 1,
+        "1": 2,
         "2": 1,
         "3": 1,
         "4": 1,
         "5": 1,
         "6": 1,
-        "7": 1,
-        "8": 1
+        "7": 1
        },
        "exit_hist": {
-        "0": 4
+        "0": 5,
+        "7": 1
        },
        "events": {
+        "pdp_scroll": 18,
         "pdp_section": 8,
-        "pdp_scroll": 6,
-        "pdp_exit": 4,
-        "pdp_cta_view": 2,
-        "pdp_review": 1
+        "pdp_exit": 6,
+        "pdp_cta_view": 4,
+        "pdp_review": 3
        },
-       "exit_events": 4,
-       "sum_seconds": 243,
+       "exit_events": 6,
+       "sum_seconds": 281,
        "sum_bounce_3s": 0,
-       "sum_saw_cta": 1,
+       "sum_saw_cta": 3,
        "sum_saw_review": 0,
        "sum_clicked_cart": 0,
        "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "리뷰": 1,
+        "상세이미지": 1
+       },
        "scroll_reach": {
-        "10": 1,
-        "100": 1,
-        "25": 1,
-        "50": 1,
-        "75": 1,
-        "90": 1
+        "10": 3,
+        "100": 3,
+        "25": 3,
+        "50": 3,
+        "75": 3,
+        "90": 3
        }
       }
      },
-     "section_total": 8,
+     "section_total": 7,
      "by_source": {
-      "YT3-gHWvAmnOJpyDb_Mol_iIAHZQSj4rdqTlfHdc6QeUTUBOzksitz4znhCPMilOo5RFoxfFJda9sw2vtchD8NMtxALmuKJbx2k": {
+      "_비광고": {
        "exit_hist": {
-        "0": 3
+        "0": 4
        },
-       "exits": 3
+       "exits": 4
       },
-      "YT3-xvIzVPjF9ZvXxpm3CE2O7IpK62KGeA85Yl6NbseG1CmJTTMFUpdwBR0OIQRIt2cJ5mBKkhwmKZ8rCtGYQS0ZVqx-wbnclynt": {
+      "YT3-089NQ2dj4XYx5AFceW3SdeNgYYzHu4hs_qFLh2SZTTdWjUNaDrbXdy34TYieFxq_X9KjFbxfmgA0t7MihC-RvfbQIjGdFQ": {
        "exit_hist": {
-        "0": 1
+        "0": 1,
+        "7": 1
        },
-       "exits": 1
+       "exits": 2
       }
      },
      "by_channel": {
-      "Organic Shopping": {
+      "Direct": {
        "exit_hist": {
-        "0": 3
+        "0": 4
        },
-       "exits": 3
+       "exits": 4
       },
-      "Cross-network": {
+      "Unassigned": {
        "exit_hist": {
-        "0": 1
+        "0": 1,
+        "7": 1
        },
-       "exits": 1
+       "exits": 2
       }
      },
      "entry": {
@@ -372371,8 +375554,8 @@
       "engaged": 1
      },
      "channels": {
-      "Organic Shopping": 3,
-      "Cross-network": 1
+      "Direct": 4,
+      "Unassigned": 2
      }
     },
     "46": {
@@ -372386,21 +375569,21 @@
         "5": 1
        },
        "exit_hist": {
-        "0": 2,
+        "0": 7,
         "5": 1
        },
        "events": {
         "pdp_scroll": 12,
+        "pdp_exit": 8,
         "pdp_section": 4,
-        "pdp_exit": 3,
         "pdp_cta_click": 2,
-        "pdp_review": 2,
-        "pdp_cta_view": 1
+        "pdp_cta_view": 2,
+        "pdp_review": 2
        },
-       "exit_events": 3,
-       "sum_seconds": 255,
+       "exit_events": 8,
+       "sum_seconds": 295,
        "sum_bounce_3s": 0,
-       "sum_saw_cta": 1,
+       "sum_saw_cta": 2,
        "sum_saw_review": 0,
        "sum_clicked_cart": 0,
        "sum_clicked_buy": 0,
@@ -372416,10 +375599,38 @@
         "75": 2,
         "90": 2
        }
+      },
+      "desktop": {
+       "section_reach": {},
+       "exit_hist": {
+        "0": 1
+       },
+       "events": {
+        "pdp_exit": 1
+       },
+       "exit_events": 1,
+       "sum_seconds": 41,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 0,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0
       }
      },
      "section_total": 5,
      "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "0": 3
+       },
+       "exits": 3
+      },
+      "YT3-me4dlR96GgY3GSFJsvwgPzWrHKLkOozJFT1Md_sb2Us7rOmWyOkmYYZleXxoSdaTtKrNpMKmp_-lOUFlQp6bGBX0d0yScg": {
+       "exit_hist": {
+        "0": 3
+       },
+       "exits": 3
+      },
       "YT3-ttmxTQnNOKvZpEjs7Ne3cbescndxKUks2IRn1QUUdvMaxc5waVPBolyOX7f7nmoSQ_FW7-KZEPgijSa4KTBKBZ3KRPC59DrM": {
        "exit_hist": {
         "0": 2,
@@ -372429,12 +375640,24 @@
       }
      },
      "by_channel": {
+      "Unassigned": {
+       "exit_hist": {
+        "0": 4
+       },
+       "exits": 4
+      },
       "Cross-network": {
        "exit_hist": {
         "0": 2,
         "5": 1
        },
        "exits": 3
+      },
+      "Direct": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
       }
      },
      "entry": {
@@ -372442,7 +375665,9 @@
       "engaged": 1
      },
      "channels": {
-      "Cross-network": 3
+      "Unassigned": 4,
+      "Cross-network": 3,
+      "Direct": 2
      }
     },
     "51": {
@@ -372456,24 +375681,25 @@
         "4": 1
        },
        "exit_hist": {
+        "0": 1,
         "4": 1
        },
        "events": {
         "pdp_scroll": 6,
         "pdp_section": 4,
-        "pdp_cta_view": 1,
-        "pdp_exit": 1,
-        "pdp_review": 1
+        "pdp_cta_view": 2,
+        "pdp_exit": 2,
+        "pdp_review": 2
        },
-       "exit_events": 1,
-       "sum_seconds": 122,
+       "exit_events": 2,
+       "sum_seconds": 137,
        "sum_bounce_3s": 0,
        "sum_saw_cta": 1,
        "sum_saw_review": 0,
        "sum_clicked_cart": 0,
        "sum_clicked_buy": 0,
        "zone_clicks": {
-        "썸네일": 1
+        "썸네일": 2
        },
        "scroll_reach": {
         "10": 1,
@@ -372489,12 +375715,19 @@
      "by_source": {
       "_비광고": {
        "exit_hist": {
+        "0": 1,
         "4": 1
        },
-       "exits": 1
+       "exits": 2
       }
      },
      "by_channel": {
+      "Direct": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
       "Organic Social": {
        "exit_hist": {
         "4": 1
@@ -372502,31 +375735,45 @@
        "exits": 1
       }
      },
+     "entry": {
+      "sessions": 1,
+      "engaged": 1
+     },
      "channels": {
+      "Direct": 1,
       "Organic Social": 1
      }
     },
-    "62": {
-     "name": "국산 유기농 귀리 혼합 10곡 잡곡쌀 800g",
+    "61": {
+     "name": "국산 유기농 오트밀 압착 귀리 350g",
      "devices": {
       "mobile": {
        "section_reach": {
         "1": 1,
         "2": 1,
-        "3": 1
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1,
+        "11": 1
        },
        "exit_hist": {
-        "0": 1
+        "0": 4,
+        "11": 1
        },
        "events": {
+        "pdp_section": 11,
         "pdp_scroll": 6,
-        "pdp_section": 3,
-        "pdp_cta_view": 2,
-        "pdp_exit": 1,
+        "pdp_exit": 5,
+        "pdp_cta_view": 1,
         "pdp_review": 1
        },
-       "exit_events": 1,
-       "sum_seconds": 2,
+       "exit_events": 5,
+       "sum_seconds": 256,
        "sum_bounce_3s": 0,
        "sum_saw_cta": 1,
        "sum_saw_review": 0,
@@ -372542,7 +375789,352 @@
        }
       }
      },
-     "section_total": 3,
+     "section_total": 12,
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "0": 4
+       },
+       "exits": 4
+      },
+      "gif_찌고갈았어요.믹서2_베지셀": {
+       "exit_hist": {
+        "11": 1
+       },
+       "exits": 1
+      }
+     },
+     "by_channel": {
+      "Direct": {
+       "exit_hist": {
+        "0": 3
+       },
+       "exits": 3
+      },
+      "Unassigned": {
+       "exit_hist": {
+        "0": 1,
+        "11": 1
+       },
+       "exits": 2
+      }
+     },
+     "entry": {
+      "sessions": 1,
+      "engaged": 1
+     },
+     "channels": {
+      "Direct": 3,
+      "Unassigned": 2
+     }
+    },
+    "85": {
+     "name": "[함께구매 특가] 크리노진 30포",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 1,
+        "3": 1,
+        "5": 1,
+        "9": 1
+       },
+       "exit_hist": {
+        "0": 1,
+        "9": 1
+       },
+       "events": {
+        "pdp_section": 4,
+        "pdp_cta_view": 2,
+        "pdp_exit": 2,
+        "pdp_scroll": 1
+       },
+       "exit_events": 2,
+       "sum_seconds": 38,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 2,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "scroll_reach": {
+        "10": 1
+       }
+      }
+     },
+     "section_total": 27,
+     "by_source": {
+      "YT3-_Z8nGmB9WAR0UtzkQ9KuTe6I4YSZ1Sb3tNK2kGTuomlulm4qAFQdIVfRCUUTCTnhV1P-PWSs8L3YGEU-FcOWKumWadnOfH8y": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "gif_생야채부담_베지셀": {
+       "exit_hist": {
+        "9": 1
+       },
+       "exits": 1
+      }
+     },
+     "by_channel": {
+      "Cross-network": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "Organic Social": {
+       "exit_hist": {
+        "9": 1
+       },
+       "exits": 1
+      }
+     },
+     "entry": {
+      "sessions": 1,
+      "engaged": 1
+     },
+     "channels": {
+      "Cross-network": 1,
+      "Organic Social": 1
+     }
+    },
+    "86": {
+     "name": "[함께구매 특가] 스텔라진 30포",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1,
+        "11": 1,
+        "12": 1,
+        "13": 1,
+        "14": 1
+       },
+       "exit_hist": {
+        "14": 1
+       },
+       "events": {
+        "pdp_section": 14,
+        "pdp_scroll": 2,
+        "pdp_cta_view": 1,
+        "pdp_exit": 1
+       },
+       "exit_events": 1,
+       "sum_seconds": 22,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 1,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "scroll_reach": {
+        "10": 1,
+        "25": 1
+       }
+      }
+     },
+     "section_total": 22,
+     "by_source": {
+      "gif_생야채부담_베지셀": {
+       "exit_hist": {
+        "14": 1
+       },
+       "exits": 1
+      }
+     },
+     "by_channel": {
+      "Organic Social": {
+       "exit_hist": {
+        "14": 1
+       },
+       "exits": 1
+      }
+     },
+     "entry": {
+      "sessions": 1,
+      "engaged": 1
+     },
+     "channels": {
+      "Organic Social": 1
+     }
+    },
+    "59": {
+     "name": "국산 유기농 귀리쌀 1kg",
+     "devices": {
+      "mobile": {
+       "section_reach": {},
+       "exit_hist": {
+        "0": 3
+       },
+       "events": {
+        "pdp_exit": 3,
+        "pdp_cta_view": 1
+       },
+       "exit_events": 3,
+       "sum_seconds": 66,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 1,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0
+      }
+     },
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "0": 3
+       },
+       "exits": 3
+      }
+     },
+     "by_channel": {
+      "Direct": {
+       "exit_hist": {
+        "0": 3
+       },
+       "exits": 3
+      }
+     },
+     "channels": {
+      "Direct": 3
+     }
+    },
+    "60": {
+     "name": "국산 유기농 서리태 검은콩 1kg",
+     "devices": {
+      "mobile": {
+       "section_reach": {},
+       "exit_hist": {
+        "0": 3
+       },
+       "events": {
+        "pdp_exit": 3,
+        "pdp_cta_view": 1
+       },
+       "exit_events": 3,
+       "sum_seconds": 29,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 1,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0
+      }
+     },
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "0": 3
+       },
+       "exits": 3
+      }
+     },
+     "by_channel": {
+      "Direct": {
+       "exit_hist": {
+        "0": 3
+       },
+       "exits": 3
+      }
+     },
+     "channels": {
+      "Direct": 3
+     }
+    },
+    "49": {
+     "name": "열방약국 말기암 통합요법 상담소",
+     "devices": {
+      "mobile": {
+       "section_reach": {},
+       "exit_hist": {
+        "0": 2
+       },
+       "events": {
+        "pdp_exit": 2
+       },
+       "exit_events": 2,
+       "sum_seconds": 595,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 0,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0
+      }
+     },
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "YT3--FJMIgoJG9384dMEBzOBjadumADWinSJVbWCCr4MI_W-32IJV2przZ-3tVSWpTAra5jsUHYHsgOSqqV0-B7fl7sWprX3Rl-Q": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      }
+     },
+     "by_channel": {
+      "Direct": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "Unassigned": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      }
+     },
+     "entry": {
+      "sessions": 1,
+      "engaged": 1
+     },
+     "channels": {
+      "Direct": 1,
+      "Unassigned": 1
+     }
+    },
+    "48": {
+     "name": "열방약국 유방암 상담소",
+     "devices": {
+      "mobile": {
+       "section_reach": {},
+       "exit_hist": {
+        "0": 1
+       },
+       "events": {
+        "pdp_scroll": 6,
+        "pdp_cta_view": 1,
+        "pdp_exit": 1,
+        "pdp_review": 1
+       },
+       "exit_events": 1,
+       "sum_seconds": 7,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 0,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "scroll_reach": {
+        "10": 1,
+        "100": 1,
+        "25": 1,
+        "50": 1,
+        "75": 1,
+        "90": 1
+       }
+      }
+     },
      "by_source": {
       "_비광고": {
        "exit_hist": {
@@ -372552,7 +376144,7 @@
       }
      },
      "by_channel": {
-      "Organic Shopping": {
+      "Direct": {
        "exit_hist": {
         "0": 1
        },
@@ -372564,111 +376156,7 @@
       "engaged": 1
      },
      "channels": {
-      "Organic Shopping": 1
-     }
-    },
-    "32": {
-     "name": "[자연하] 베리베라진 20g x 30포",
-     "devices": {
-      "mobile": {
-       "section_reach": {},
-       "exit_hist": {
-        "0": 1
-       },
-       "events": {
-        "pdp_exit": 1
-       },
-       "exit_events": 1,
-       "sum_seconds": 9,
-       "sum_bounce_3s": 0,
-       "sum_saw_cta": 0,
-       "sum_saw_review": 0,
-       "sum_clicked_cart": 0,
-       "sum_clicked_buy": 0
-      }
-     },
-     "by_source": {
-      "gif_찌고갈았어요.믹서2_베지셀": {
-       "exit_hist": {
-        "0": 1
-       },
-       "exits": 1
-      }
-     },
-     "by_channel": {
-      "Organic Social": {
-       "exit_hist": {
-        "0": 1
-       },
-       "exits": 1
-      }
-     },
-     "channels": {
-      "Organic Social": 1
-     }
-    },
-    "47": {
-     "name": "기적의 항암 식단",
-     "devices": {
-      "mobile": {
-       "section_reach": {},
-       "exit_hist": {
-        "0": 1
-       },
-       "events": {
-        "pdp_exit": 1
-       },
-       "exit_events": 1,
-       "sum_seconds": 10,
-       "sum_bounce_3s": 0,
-       "sum_saw_cta": 0,
-       "sum_saw_review": 0,
-       "sum_clicked_cart": 0,
-       "sum_clicked_buy": 0,
-       "zone_clicks": {
-        "상단메뉴": 1
-       }
-      }
-     },
-     "by_source": {
-      "gif_생야채부담_베지셀": {
-       "exit_hist": {
-        "0": 1
-       },
-       "exits": 1
-      }
-     },
-     "by_channel": {
-      "Organic Social": {
-       "exit_hist": {
-        "0": 1
-       },
-       "exits": 1
-      }
-     },
-     "entry": {
-      "sessions": 1,
-      "engaged": 1
-     },
-     "channels": {
-      "Organic Social": 1
-     }
-    },
-    "55": {
-     "name": "",
-     "devices": {
-      "mobile": {
-       "section_reach": {},
-       "exit_hist": {},
-       "events": {
-        "pdp_cta_view": 1
-       },
-       "exit_events": 0
-      }
-     },
-     "entry": {
-      "sessions": 1,
-      "engaged": 1
+      "Direct": 1
      }
     }
    },
@@ -372676,5 +376164,5 @@
    "missing_metrics": []
   }
  },
- "updated_at": "2026-12-11 07:00:56 KST"
+ "updated_at": "2026-12-11 20:35:42 KST"
 }
