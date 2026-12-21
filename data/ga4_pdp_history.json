@@ -404524,48 +404524,74 @@
      "devices": {
       "mobile": {
        "section_reach": {
-        "1": 5,
-        "2": 4,
-        "3": 1,
-        "4": 1,
-        "5": 1,
-        "6": 1
+        "2": 11,
+        "1": 10,
+        "3": 6,
+        "4": 6,
+        "5": 5,
+        "6": 5,
+        "7": 5,
+        "8": 4,
+        "9": 4,
+        "11": 4,
+        "12": 4,
+        "13": 4,
+        "14": 4,
+        "15": 4,
+        "16": 4,
+        "17": 4,
+        "18": 4,
+        "19": 4,
+        "20": 4,
+        "10": 3,
+        "21": 3
        },
        "exit_hist": {
-        "0": 11,
-        "2": 2,
-        "1": 1
+        "0": 22,
+        "2": 4,
+        "21": 2,
+        "1": 1,
+        "20": 1
        },
        "events": {
-        "pdp_exit": 14,
-        "pdp_section": 13,
-        "pdp_cta_view": 6,
-        "pdp_scroll": 6,
-        "pdp_cta_click": 2
+        "pdp_section": 102,
+        "pdp_scroll": 39,
+        "pdp_exit": 30,
+        "pdp_cta_view": 16,
+        "pdp_review": 5,
+        "pdp_cta_click": 4
        },
-       "exit_events": 14,
-       "sum_seconds": 159,
+       "exit_events": 30,
+       "sum_seconds": 824,
        "sum_bounce_3s": 0,
-       "sum_saw_cta": 4,
+       "sum_saw_cta": 11,
        "sum_saw_review": 0,
        "sum_clicked_cart": 0,
        "sum_clicked_buy": 0,
        "zone_clicks": {
-        "옵션선택": 5,
+        "옵션선택": 6,
         "네이버페이": 2,
+        "리뷰": 1,
+        "바로구매": 1,
         "상세이미지": 1
        },
        "zone_buys": {
+        "옵션선택": 3,
         "네이버페이": 2,
-        "옵션선택": 2
+        "바로구매": 1
        },
        "buyer_depth": {
         "0": 1,
-        "1": 1
+        "1": 1,
+        "2": 1
        },
        "scroll_reach": {
-        "10": 5,
-        "25": 1
+        "10": 12,
+        "25": 8,
+        "50": 5,
+        "75": 5,
+        "90": 5,
+        "100": 4
        }
       }
      },
@@ -404573,11 +404599,20 @@
      "by_source": {
       "_비광고": {
        "exit_hist": {
-        "0": 8,
+        "0": 12,
         "2": 2,
-        "1": 1
+        "21": 2,
+        "1": 1,
+        "20": 1
        },
-       "exits": 11
+       "exits": 18
+      },
+      "ID 120254473046660414 (이름 미설정)": {
+       "exit_hist": {
+        "0": 7,
+        "2": 2
+       },
+       "exits": 9
       },
       "ID 120254473014010414 (이름 미설정)": {
        "exit_hist": {
@@ -404593,31 +404628,34 @@
       }
      },
      "by_channel": {
+      "Paid Social": {
+       "exit_hist": {
+        "0": 9,
+        "2": 3
+       },
+       "exits": 12
+      },
       "Paid Search": {
        "exit_hist": {
-        "0": 4
+        "0": 7,
+        "20": 1
        },
-       "exits": 4
+       "exits": 8
       },
       "Cross-network": {
        "exit_hist": {
-        "0": 3,
-        "1": 1
+        "0": 4,
+        "1": 1,
+        "21": 1
        },
-       "exits": 4
-      },
-      "Paid Social": {
-       "exit_hist": {
-        "0": 2,
-        "2": 1
-       },
-       "exits": 3
+       "exits": 6
       },
       "Direct": {
        "exit_hist": {
-        "0": 1
+        "0": 1,
+        "21": 1
        },
-       "exits": 1
+       "exits": 2
       },
       "Organic Search": {
        "exit_hist": {
@@ -404633,14 +404671,14 @@
       }
      },
      "entry": {
-      "sessions": 5,
-      "engaged": 5
+      "sessions": 12,
+      "engaged": 12
      },
      "channels": {
-      "Cross-network": 4,
-      "Paid Search": 4,
-      "Paid Social": 3,
-      "Direct": 1,
+      "Paid Social": 12,
+      "Paid Search": 8,
+      "Cross-network": 6,
+      "Direct": 2,
       "Organic Search": 1,
       "Paid Other": 1
      }
@@ -404665,7 +404703,7 @@
         "13": 1
        },
        "exit_hist": {
-        "0": 5,
+        "0": 6,
         "1": 1,
         "7": 1,
         "10": 1,
@@ -404674,12 +404712,12 @@
        "events": {
         "pdp_section": 31,
         "pdp_scroll": 11,
-        "pdp_exit": 9,
+        "pdp_exit": 10,
         "pdp_cta_view": 4,
         "pdp_review": 2
        },
-       "exit_events": 9,
-       "sum_seconds": 915,
+       "exit_events": 10,
+       "sum_seconds": 945,
        "sum_bounce_3s": 0,
        "sum_saw_cta": 4,
        "sum_saw_review": 0,
@@ -404717,6 +404755,12 @@
        },
        "exits": 1
       },
+      "YT3-SEmhs9NhpMK1kP6fHyfqIDgGLixg6MU7mvr1GVlQD_YFC2S5IsDkdhsmxjCcIuEPuqSbngMEEmprpgMoHK-mcOwJLFZHhj9q": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
       "YT3-WphnJmk5kBUnE45PRoQER2_jq8vR_nkVP_6B3e8rh2OBrvPL-zGdeSqJVnu5eZ145mav9-83tqGL9J-2ISYRIAg47o7IncQn": {
        "exit_hist": {
         "0": 1,
@@ -404726,6 +404770,14 @@
       }
      },
      "by_channel": {
+      "Cross-network": {
+       "exit_hist": {
+        "0": 2,
+        "1": 1,
+        "13": 1
+       },
+       "exits": 4
+      },
       "Paid Search": {
        "exit_hist": {
         "0": 2
@@ -404739,24 +404791,183 @@
         "10": 1
        },
        "exits": 4
-      },
-      "Cross-network": {
-       "exit_hist": {
-        "0": 1,
-        "1": 1,
-        "13": 1
-       },
-       "exits": 3
       }
      },
      "entry": {
-      "sessions": 2,
-      "engaged": 2
+      "sessions": 3,
+      "engaged": 3
      },
      "channels": {
+      "Cross-network": 4,
       "Unassigned": 4,
-      "Cross-network": 3,
       "Paid Search": 2
+     }
+    },
+    "26": {
+     "name": "[베지셀] 내몸에 베지셀 메이킹 7.4 180ml",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 3,
+        "6": 3,
+        "8": 3,
+        "1": 2,
+        "7": 2,
+        "9": 2,
+        "10": 2,
+        "11": 2,
+        "12": 2,
+        "13": 2,
+        "14": 2,
+        "15": 2,
+        "16": 2,
+        "17": 2
+       },
+       "exit_hist": {
+        "0": 26,
+        "17": 1
+       },
+       "events": {
+        "pdp_section": 40,
+        "pdp_exit": 27,
+        "pdp_scroll": 14,
+        "pdp_cta_view": 13,
+        "pdp_cta_click": 10,
+        "pdp_review": 3
+       },
+       "exit_events": 27,
+       "sum_seconds": 1262,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 10,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "옵션선택": 8,
+        "정기배송선택": 5,
+        "쿠폰": 5,
+        "리뷰": 3,
+        "바로구매": 3,
+        "장바구니": 3,
+        "썸네일": 2,
+        "가격영역": 1
+       },
+       "scroll_reach": {
+        "10": 3,
+        "25": 3,
+        "100": 2,
+        "50": 2,
+        "75": 2,
+        "90": 2
+       }
+      }
+     },
+     "section_total": 17,
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "0": 16
+       },
+       "exits": 16
+      },
+      "img_부담이었는데_베지셀": {
+       "exit_hist": {
+        "0": 5,
+        "17": 1
+       },
+       "exits": 6
+      },
+      "YT3-ImglIwYP_-2vkc9izCZLClADrZJFJ7vD3hIzXoWYs62WbeQW9oCk0OwXQdYTjWtH846XB9qkZ_78QIB-lWm49im0SjUvZS4T": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "YT3-TohDxkIHtmUJXkremvmNwllzbmCWhsm2D7cqiI8a9rDVhVurnmTTFj61G8uQn7h4Biaa_W91mFfexZM2TYXsQhwVJy2Mq1Xj": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "gif_생야채부담_베지셀": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "img_찌고갈았_베지셀": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "img_클릭하세요_베지셀": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      }
+     },
+     "by_channel": {
+      "Organic Social": {
+       "exit_hist": {
+        "0": 9,
+        "17": 1
+       },
+       "exits": 10
+      },
+      "Paid Search": {
+       "exit_hist": {
+        "0": 6
+       },
+       "exits": 6
+      },
+      "Direct": {
+       "exit_hist": {
+        "0": 4
+       },
+       "exits": 4
+      },
+      "Unassigned": {
+       "exit_hist": {
+        "0": 3
+       },
+       "exits": 3
+      },
+      "Cross-network": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
+      },
+      "Organic Search": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "Organic Video": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      }
+     },
+     "entry": {
+      "sessions": 16,
+      "engaged": 16
+     },
+     "channels": {
+      "Organic Social": 10,
+      "Paid Search": 6,
+      "Direct": 4,
+      "Unassigned": 3,
+      "Cross-network": 2,
+      "Organic Search": 1,
+      "Organic Video": 1
      }
     },
     "28": {
@@ -404928,8 +405139,8 @@
       }
      },
      "entry": {
-      "sessions": 5,
-      "engaged": 5
+      "sessions": 8,
+      "engaged": 8
      },
      "channels": {
       "Cross-network": 4,
@@ -404937,56 +405148,39 @@
       "Referral": 1
      }
     },
-    "26": {
-     "name": "[베지셀] 내몸에 베지셀 메이킹 7.4 180ml",
+    "47": {
+     "name": "기적의 항암 식단",
      "devices": {
       "mobile": {
        "section_reach": {
         "1": 2,
-        "2": 2,
-        "3": 2,
-        "4": 2,
-        "5": 2,
-        "6": 2,
-        "7": 2,
-        "8": 2,
-        "9": 1,
-        "10": 1,
-        "11": 1,
-        "12": 1,
-        "13": 1,
-        "14": 1,
-        "15": 1,
-        "16": 1,
-        "17": 1
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1
        },
        "exit_hist": {
-        "0": 11
+        "0": 1,
+        "1": 1
        },
        "events": {
-        "pdp_section": 25,
-        "pdp_exit": 11,
+        "pdp_section": 10,
         "pdp_scroll": 8,
-        "pdp_cta_view": 7,
-        "pdp_cta_click": 2,
+        "pdp_cta_view": 2,
+        "pdp_exit": 2,
         "pdp_review": 1
        },
-       "exit_events": 11,
-       "sum_seconds": 464,
+       "exit_events": 2,
+       "sum_seconds": 23,
        "sum_bounce_3s": 0,
-       "sum_saw_cta": 4,
+       "sum_saw_cta": 1,
        "sum_saw_review": 0,
        "sum_clicked_cart": 0,
        "sum_clicked_buy": 0,
-       "zone_clicks": {
-        "옵션선택": 3,
-        "썸네일": 2,
-        "가격영역": 1,
-        "리뷰": 1,
-        "바로구매": 1,
-        "정기배송선택": 1,
-        "쿠폰": 1
-       },
        "scroll_reach": {
         "10": 2,
         "25": 2,
@@ -404997,75 +405191,31 @@
        }
       }
      },
-     "section_total": 17,
+     "section_total": 9,
      "by_source": {
-      "_비광고": {
+      "gif_생야채부담_베지셀": {
        "exit_hist": {
-        "0": 6
+        "0": 1,
+        "1": 1
        },
-       "exits": 6
-      },
-      "img_부담이었는데_베지셀": {
-       "exit_hist": {
-        "0": 3
-       },
-       "exits": 3
-      },
-      "YT3-ImglIwYP_-2vkc9izCZLClADrZJFJ7vD3hIzXoWYs62WbeQW9oCk0OwXQdYTjWtH846XB9qkZ_78QIB-lWm49im0SjUvZS4T": {
-       "exit_hist": {
-        "0": 1
-       },
-       "exits": 1
-      },
-      "img_찌고갈았_베지셀": {
-       "exit_hist": {
-        "0": 1
-       },
-       "exits": 1
+       "exits": 2
       }
      },
      "by_channel": {
       "Organic Social": {
        "exit_hist": {
-        "0": 5
-       },
-       "exits": 5
-      },
-      "Cross-network": {
-       "exit_hist": {
-        "0": 2
+        "0": 1,
+        "1": 1
        },
        "exits": 2
-      },
-      "Direct": {
-       "exit_hist": {
-        "0": 2
-       },
-       "exits": 2
-      },
-      "Organic Search": {
-       "exit_hist": {
-        "0": 1
-       },
-       "exits": 1
-      },
-      "Paid Search": {
-       "exit_hist": {
-        "0": 1
-       },
-       "exits": 1
       }
      },
      "entry": {
-      "sessions": 9,
-      "engaged": 9
+      "sessions": 2,
+      "engaged": 2
      },
      "channels": {
-      "Organic Social": 5,
-      "Cross-network": 2,
-      "Direct": 2,
-      "Organic Search": 1,
-      "Paid Search": 1
+      "Organic Social": 2
      }
     },
     "62": {
@@ -405123,6 +405273,10 @@
        },
        "exits": 2
       }
+     },
+     "entry": {
+      "sessions": 1,
+      "engaged": 1
      },
      "channels": {
       "Unassigned": 2
@@ -405202,6 +405356,68 @@
       "Cross-network": 2
      }
     },
+    "42": {
+     "name": "[베지셀] 베지셀 청귤 라이트 100ml",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1
+       },
+       "exit_hist": {
+        "9": 1
+       },
+       "events": {
+        "pdp_section": 9,
+        "pdp_scroll": 2,
+        "pdp_cta_view": 1,
+        "pdp_exit": 1
+       },
+       "exit_events": 1,
+       "sum_seconds": 26,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 1,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "scroll_reach": {
+        "10": 1,
+        "25": 1
+       }
+      }
+     },
+     "section_total": 23,
+     "by_source": {
+      "YT3-Qxbft4z20q78o0yEWQfmKVsqC5uiR8KhXxa9_br_xX47ruQVlzCjLiB18EOlImgqcwrv-3Gj6fxCnrqmWbr3wMMHC6HKuXMg": {
+       "exit_hist": {
+        "9": 1
+       },
+       "exits": 1
+      }
+     },
+     "by_channel": {
+      "Cross-network": {
+       "exit_hist": {
+        "9": 1
+       },
+       "exits": 1
+      }
+     },
+     "entry": {
+      "sessions": 1,
+      "engaged": 1
+     },
+     "channels": {
+      "Cross-network": 1
+     }
+    },
     "46": {
      "name": "캔서 위너",
      "devices": {
@@ -405214,17 +405430,18 @@
         "5": 1
        },
        "exit_hist": {
+        "0": 1,
         "5": 1
        },
        "events": {
         "pdp_scroll": 6,
         "pdp_section": 5,
+        "pdp_exit": 2,
         "pdp_cta_view": 1,
-        "pdp_exit": 1,
         "pdp_review": 1
        },
-       "exit_events": 1,
-       "sum_seconds": 92,
+       "exit_events": 2,
+       "sum_seconds": 99,
        "sum_bounce_3s": 0,
        "sum_saw_cta": 1,
        "sum_saw_review": 0,
@@ -405252,6 +405469,12 @@
         "5": 1
        },
        "exits": 1
+      },
+      "img_부담이었는데_베지셀": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
       }
      },
      "by_channel": {
@@ -405260,67 +405483,20 @@
         "5": 1
        },
        "exits": 1
-      }
-     },
-     "entry": {
-      "sessions": 1,
-      "engaged": 1
-     },
-     "channels": {
-      "Cross-network": 1
-     }
-    },
-    "47": {
-     "name": "기적의 항암 식단",
-     "devices": {
-      "mobile": {
-       "section_reach": {
-        "1": 1
-       },
-       "exit_hist": {
-        "1": 1
-       },
-       "events": {
-        "pdp_scroll": 2,
-        "pdp_cta_view": 1,
-        "pdp_exit": 1,
-        "pdp_section": 1
-       },
-       "exit_events": 1,
-       "sum_seconds": 9,
-       "sum_bounce_3s": 0,
-       "sum_saw_cta": 1,
-       "sum_saw_review": 0,
-       "sum_clicked_cart": 0,
-       "sum_clicked_buy": 0,
-       "scroll_reach": {
-        "10": 1,
-        "25": 1
-       }
-      }
-     },
-     "section_total": 9,
-     "by_source": {
-      "gif_생야채부담_베지셀": {
-       "exit_hist": {
-        "1": 1
-       },
-       "exits": 1
-      }
-     },
-     "by_channel": {
+      },
       "Organic Social": {
        "exit_hist": {
-        "1": 1
+        "0": 1
        },
        "exits": 1
       }
      },
      "entry": {
-      "sessions": 1,
-      "engaged": 1
+      "sessions": 2,
+      "engaged": 2
      },
      "channels": {
+      "Cross-network": 1,
       "Organic Social": 1
      }
     },
@@ -405467,16 +405643,17 @@
         "11": 1
        },
        "exit_hist": {
+        "0": 2,
         "11": 1
        },
        "events": {
         "pdp_section": 10,
+        "pdp_exit": 3,
         "pdp_cta_view": 1,
-        "pdp_exit": 1,
         "pdp_scroll": 1
        },
-       "exit_events": 1,
-       "sum_seconds": 29,
+       "exit_events": 3,
+       "sum_seconds": 69,
        "sum_bounce_3s": 0,
        "sum_saw_cta": 1,
        "sum_saw_review": 0,
@@ -405491,12 +405668,19 @@
      "by_source": {
       "_비광고": {
        "exit_hist": {
+        "0": 2,
         "11": 1
        },
-       "exits": 1
+       "exits": 3
       }
      },
      "by_channel": {
+      "Direct": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
+      },
       "Cross-network": {
        "exit_hist": {
         "11": 1
@@ -405505,6 +405689,7 @@
       }
      },
      "channels": {
+      "Direct": 2,
       "Cross-network": 1
      }
     },
@@ -405547,6 +405732,64 @@
      },
      "channels": {
       "Cross-network": 4
+     }
+    },
+    "55": {
+     "name": "[베지셀] 메이킹 7.4 + 청귤라이트 시너지세트",
+     "devices": {
+      "mobile": {
+       "section_reach": {},
+       "exit_hist": {
+        "0": 3
+       },
+       "events": {
+        "pdp_exit": 3,
+        "pdp_cta_view": 2
+       },
+       "exit_events": 3,
+       "sum_seconds": 16,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 2,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0
+      }
+     },
+     "by_source": {
+      "YT3-15Nj_P3pLQJrAZlJM7b8v871CpPz6B60vvOYvseebm26EJraTmJ6rdkgPa6wduWY2Ql8f9BxJeQA5FqwIWnNqw24Tefuu7QR": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
+      },
+      "img_부담이었는데_베지셀": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      }
+     },
+     "by_channel": {
+      "Cross-network": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
+      },
+      "Organic Social": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      }
+     },
+     "entry": {
+      "sessions": 2,
+      "engaged": 2
+     },
+     "channels": {
+      "Cross-network": 2,
+      "Organic Social": 1
      }
     },
     "84": {
@@ -405594,14 +405837,6 @@
       "Cross-network": 1
      }
     },
-    "42": {
-     "name": "",
-     "devices": {},
-     "entry": {
-      "sessions": 1,
-      "engaged": 1
-     }
-    },
     "31": {
      "name": "",
      "devices": {
@@ -405624,5 +405859,5 @@
    "missing_metrics": []
   }
  },
- "updated_at": "2026-12-21 07:01:08 KST"
+ "updated_at": "2026-12-21 10:18:18 KST"
 }
