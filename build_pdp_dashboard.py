@@ -14,6 +14,7 @@
   · 수집 경과가 7일 미만이면 상단에 배너를 띄우고 처방 문구를 아예 만들지 않는다
 """
 import os
+import re
 import sys
 
 import pdp_charts as G
@@ -722,11 +723,229 @@ def channels_block(p):
     return "".join(out)
 
 
-def reading_block(p, date, days_collected):
+_RE_SLICE_TAIL = re.compile(r"^\d{1,2}(?:[_-]\d)?$")
+
+
+def _stem(url):
+    """파일명에서 (확장자 뺀 이름, 확장자). 같은 그림인지 가늠하는 데만 쓴다."""
+    name = url.split("?")[0].rsplit("/", 1)[-1]
+    base, _, ext = name.rpartition(".")
+    return (base or name), ext.lower()
+
+
+def image_labels(imgs):
+    """구간 번호 옆에 붙일 이름표. 'S08' 만으로는 그게 무슨 그림인지 알 수 없다.
+
+    파일명 규칙으로만 붙인다(추측 금지). 규칙에 안 걸리면 빈 문자열 — 틀린 이름표가
+    없는 이름표보다 나쁘다.
+    """
+    stems = [_stem(u)[0] for u in imgs]
+    labels = []
+    for i, u in enumerate(imgs):
+        low, b = u.lower(), stems[i]
+        slices = [s for j, s in enumerate(stems)
+                  if j != i and s.startswith(b + "_") and _RE_SLICE_TAIL.match(s[len(b) + 1:])]
+        if len(slices) >= 3:
+            labels.append("통이미지(전체 상세)")
+        elif "notice_banner" in low:
+            labels.append("공식 판매처 안내")
+        elif "review" in low:
+            labels.append("리뷰 배너")
+        elif "promotion" in low:
+            labels.append("행사 배너")
+        elif "/delivery/" in low or "endyear" in low:
+            labels.append("배송 공지")
+        else:
+            m = re.match(r"^(.*?)[_-](\d{1,2})(?:[_-]\d)?$", b)
+            if m and any(s != b and s.startswith(m.group(1) + "_") for s in stems):
+                labels.append("상세 %d" % int(m.group(2)))
+            else:
+                labels.append("")
+    return labels
+
+
+def structure_findings(p):
+    """상세 구조 점검. 숫자가 아니라 '페이지가 어떻게 조립돼 있는가'를 본다.
+
+    2026-12-21 실측: 26번에 전체 상세 통이미지 1장과 같은 내용의 조각 9장이 두 달간
+    같이 걸려 있었고(페이지 길이 +43%), 76번은 행사 배너 1장이 403, 42번은 같은
+    움직이는 컷이 GIF·WebP 로 두 번 나왔다. 전부 사람이 페이지를 열어보고서야
+    알았다 — 이탈 숫자만으로는 안 보이는 종류의 문제라 따로 검사한다.
+
+    (등급, 문장) 목록을 돌려준다. 등급은 bad > warn > info.
+    """
+    imgs = p.get("images") or []
+    sizes = (p.get("image_bytes") or [])[:len(imgs)]
+    spans = p.get("section_spans") or []
+    total = p.get("section_total") or 0
+    out = []
+    if not imgs:
+        return out
+
+    if total and len(imgs) != total:
+        out.append(("bad", "수집한 이미지는 <b>%d장</b>인데 추적 스크립트가 센 구간은 "
+                           "<b>%d개</b>입니다. 구간 표의 썸네일·용량이 실제 구간과 "
+                           "<b>어긋나 있을 수 있습니다</b>. 페이지를 고친 날은 다음 수집 "
+                           "전까지 이렇게 보입니다. 이틀 넘게 이어지면 수집기 문제입니다."
+                           % (len(imgs), total)))
+
+    def share(i):
+        return (spans[i][1] - spans[i][0]) if i < len(spans) else 0.0
+
+    stems = [_stem(u) for u in imgs]
+    flagged = set()
+
+    # 통이미지 + 같은 이름의 조각들 = 같은 내용이 두 번.
+    for i, (b, _e) in enumerate(stems):
+        sl = [j for j, (s, _x) in enumerate(stems)
+              if j != i and s.startswith(b + "_") and _RE_SLICE_TAIL.match(s[len(b) + 1:])]
+        if len(sl) >= 3:
+            flagged.add(i)
+            out.append(("bad", "<b>S%02d 는 상세 전체를 한 장으로 만든 통이미지</b>이고, "
+                               "뒤에 같은 이름의 조각 %d장(S%02d~S%02d)이 또 나옵니다. "
+                               "같은 내용이 두 번 보이는 구조일 가능성이 큽니다 — 통이미지가 "
+                               "상세 길이의 %s, 조각 합이 %s 입니다. 둘 중 하나만 남기세요"
+                               "(조각 쪽이 로딩과 구간 추적에 유리합니다)."
+                               % (i + 1, len(sl), min(sl) + 1, max(sl) + 1,
+                                  G.pct(share(i)), G.pct(sum(share(j) for j in sl)))))
+
+    # 같은 이름·다른 확장자 = 같은 컷을 형식만 바꿔 두 번 올린 것.
+    by_base = {}
+    for i, (b, e) in enumerate(stems):
+        by_base.setdefault(b, []).append((i, e))
+    for b, lst in by_base.items():
+        if len({e for _i, e in lst}) >= 2:
+            flagged.update(i for i, _e in lst)
+            out.append(("bad", "<b>같은 그림이 형식만 달리 두 번</b> 들어가 있습니다: %s. "
+                               "가벼운 쪽 하나만 남기세요."
+                               % ", ".join("S%02d(.%s, %s)"
+                                           % (i + 1, e,
+                                              ("%.1fMB" % (sizes[i] / 1048576)) if i < len(sizes) and sizes[i] else "용량 미상")
+                                           for i, e in lst)))
+
+    # 완전히 같은 주소가 두 번.
+    seen = {}
+    for i, u in enumerate(imgs):
+        if u in seen:
+            out.append(("warn", "S%02d 와 S%02d 가 <b>같은 파일</b>입니다. 의도한 반복인지 "
+                                "확인하세요." % (seen[u] + 1, i + 1)))
+        else:
+            seen[u] = i
+
+    broken = [i + 1 for i, s in enumerate(sizes) if not s]
+    if broken:
+        out.append(("bad", "<b>이미지가 안 뜨거나 용량을 읽지 못한 구간</b>: %s. 고객 화면에 "
+                           "깨진 그림으로 보일 수 있으니 상세페이지를 열어 확인하세요."
+                           % ", ".join("S%02d" % i for i in broken)))
+
+    tall = [i for i in range(len(imgs)) if i not in flagged and len(imgs) >= 4 and share(i) >= 0.30]
+    for i in tall:
+        out.append(("warn", "S%02d 한 장이 <b>상세 길이의 %s</b>를 차지합니다. 한 장 안에서는 "
+                            "어디서 나가는지 볼 수 없고, 로딩도 한 번에 걸립니다. 3~5장으로 "
+                            "나누면 구간별로 보입니다." % (i + 1, G.pct(share(i)))))
+
+    heavy = [(i + 1, s) for i, s in enumerate(sizes) if s >= 1024 * 1024]
+    if heavy:
+        out.append(("warn", "<b>1MB 넘는 이미지 %d장</b>(전체 %.1fMB): %s. 모바일에서 그림이 "
+                            "뜨기 전에 스크롤이 지나갑니다."
+                            % (len(heavy), sum(sizes) / 1048576,
+                               ", ".join("S%02d %.1fMB" % (i, s / 1048576)
+                                         for i, s in sorted(heavy, key=lambda x: -x[1])[:5]))))
+
+    no_issue = not out
+    if no_issue:
+        out.append(("info", "중복·깨진 이미지·1MB 초과 이미지가 없습니다(이미지 %d장, 총 %.1fMB)."
+                            % (len(imgs), sum(sizes) / 1048576)))
+    return out
+
+
+def week_compare(pid, days):
+    """최근 7일과 그 앞 7일. 합산 화면만 보면 '지난주보다 나아졌나'를 알 수 없다.
+
+    ⚠ 전후 비교는 광고·명절·행사에 그대로 속는다(2026-10-14 판정: 글자화 전후
+      전환율은 올랐지만 안 고친 대조군이 더 올랐다). 원인을 말하지 않고 변화만 적는다.
+    """
+    ds = sorted(d for d in days if (days[d].get("products") or {}).get(pid))
+    if len(ds) < 14:
+        return None
+
+    def agg(keys):
+        r = {"sessions": 0, "s00": 0, "done": 0, "orders": 0, "net": 0}
+        for d in keys:
+            p = days[d]["products"][pid]
+            a = (p.get("devices") or {}).get("_all") or {}
+            r["sessions"] += a.get("sessions") or 0
+            r["s00"] += a.get("exit_s00") or 0
+            r["done"] += a.get("completed") or 0
+            s = p.get("sales") or {}
+            r["orders"] += s.get("orders") or 0
+            r["net"] += s.get("net") or 0
+        n = r["sessions"]
+        r["s00_rate"] = r["s00"] / n if n else None
+        r["done_rate"] = r["done"] / n if n else None
+        r["rps"] = r["net"] / n if n else None
+        r["cvr"] = r["orders"] / n if n else None
+        return r
+
+    cur, prev = agg(ds[-7:]), agg(ds[-14:-7])
+    if not cur["sessions"] or not prev["sessions"]:
+        return None
+    return {"cur": cur, "prev": prev, "cur_range": (ds[-7], ds[-1]),
+            "prev_range": (ds[-14], ds[-8])}
+
+
+def _week_table(w):
+    c, p = w["cur"], w["prev"]
+
+    def chg(a, b, kind):
+        if a is None or b is None:
+            return "–"
+        if kind == "pt":
+            d = (a - b) * 100
+            return "%+.1f%%p" % d
+        if not b:
+            return "–"
+        return "%+.0f%%" % ((a - b) / b * 100)
+
+    rows = [
+        ("세션", f"{p['sessions']:,}", f"{c['sessions']:,}", chg(c["sessions"], p["sessions"], "rel")),
+        ("상세 미도달", G.pct(p["s00_rate"]), G.pct(c["s00_rate"]), chg(c["s00_rate"], p["s00_rate"], "pt")),
+        ("끝까지 봄", G.pct(p["done_rate"]), G.pct(c["done_rate"]), chg(c["done_rate"], p["done_rate"], "pt")),
+        ("주문", f"{p['orders']:,}건", f"{c['orders']:,}건", chg(c["orders"], p["orders"], "rel")),
+        ("순매출", f"{p['net']:,}원", f"{c['net']:,}원", chg(c["net"], p["net"], "rel")),
+        ("세션당 매출", f"{round(p['rps']):,}원", f"{round(c['rps']):,}원", chg(c["rps"], p["rps"], "rel")),
+    ]
+    o = ['<div class="scroll"><table><tr><th>　</th>'
+         '<th class="num">앞 7일<br><span class="muted">%s~%s</span></th>'
+         '<th class="num">최근 7일<br><span class="muted">%s~%s</span></th>'
+         '<th class="num">변화</th></tr>'
+         % (w["prev_range"][0][5:], w["prev_range"][1][5:],
+            w["cur_range"][0][5:], w["cur_range"][1][5:])]
+    for lab, a, b, d in rows:
+        o.append('<tr><td>%s</td><td class="num">%s</td><td class="num">%s</td>'
+                 '<td class="num"><b>%s</b></td></tr>' % (lab, a, b, d))
+    o.append("</table></div>")
+    return "".join(o)
+
+
+def _hist_stats(hist, total):
+    n = sum(hist.values())
+    if not n:
+        return None
+    return {"n": n, "s0": hist.get("0", 0) / n,
+            "done": hist.get(str(total), 0) / n,
+            "avg": sum(int(k) * v for k, v in hist.items() if str(k).isdigit()) / n}
+
+
+def reading_block(p, date, days_collected, pid=None, days=None, mixed=False):
     """관찰 메모. 처방이 아니라 '지금 숫자가 무엇을 말하는가'만 적는다.
 
     문장을 손으로 쓰지 않고 데이터에서 생성하는 이유: 손으로 쓰면 다음 날 숫자가
     바뀌어도 문장이 그대로 남아 거짓말이 된다.
+
+    2026-12-21: 대표가 "분석칸에 내용이 없다"고 했다. 고정 문장 4~5개뿐이라 매일
+    같은 말로 보였다. 구조 점검 · 지난주 대비 · 구매자 목표선 · 유입별 차이 ·
+    점검 순서를 추가했다. 전부 규칙으로 만든다 — 의견을 쓰지 않는다.
     """
     a = p["devices"]["_all"]
     n = a["sessions"]
@@ -735,22 +954,72 @@ def reading_block(p, date, days_collected):
     cl = p.get("clarity") or {}
     total = p.get("section_total") or 0
     notes = []
+    labels = image_labels(p.get("images") or [])
+    # mixed: 기간 중 상세가 바뀜. 옛 구간 번호에 지금 그림의 이름을 붙이면 거짓말이 된다
+    # (2026-12-21: 통이미지였던 S08 에 '공식 판매처 안내'가 붙었다).
+    aligned = len(labels) == total and not mixed
+
+    def sec_name(i):
+        lab = labels[i - 1] if aligned and 0 < i <= len(labels) else ""
+        return "S%02d%s" % (i, "(%s)" % lab if lab else "")
+
+    # ---- 1. 구조 점검
+    findings = structure_findings(p)
+    tag = {"bad": ('<b style="color:%s">고칠 것</b>' % G.DROP),
+           "warn": '<b style="color:#C77B2E">확인</b>', "info": '<b>이상 없음</b>'}
+    struct_html = "".join('<div class="note">%s · %s</div>' % (tag[lv], t)
+                          for lv, t in findings)
+
+    # ---- 2. 지난주 대비
+    w = week_compare(pid, days) if pid and days else None
+    week_html = ""
+    if w:
+        week_html = ('<h2>지난주 대비</h2><p class="sub">변화만 적습니다. 광고·행사·명절이 '
+                     '섞이므로 <b>이 표만으로 원인을 말할 수 없습니다</b>. 상세를 고친 효과를 '
+                     '보려면 안 고친 상품과 같이 봐야 합니다.</p>' + _week_table(w))
+
+    # ---- 3. 구매자 목표선 · 유입별 차이
+    extra = []
+    b = _hist_stats(a.get("buyer_depth") or {}, total)
+    e = _hist_stats(a.get("exit_hist") or {}, total)
+    if b and e and total:
+        line = ("산 사람 %d명은 평균 <b>%s</b>까지, 나간 사람은 <b>%s</b>까지 봤습니다. "
+                "산 사람 중 <b>%s</b>는 상세 이미지를 한 장도 안 보고 샀습니다."
+                % (b["n"], sec_name(max(1, round(b["avg"]))),
+                   sec_name(max(1, round(e["avg"]))), G.pct(b["s0"])))
+        if b["s0"] >= 0.5:
+            line += (" 구매의 절반 이상이 상세를 안 보고 일어나므로, 이 상품은 <b>상세보다 "
+                     "첫 화면(썸네일·가격·옵션)</b>이 구매를 가릅니다.")
+        if b["n"] < 20:
+            line += " 구매 표본이 20건 미만이라 방향만 참고하세요."
+        extra.append(line)
+
+    ch = []
+    for name, v in (p.get("by_channel") or {}).items():
+        ex = v.get("exits") or 0
+        if ex < 100:
+            continue
+        st = _hist_stats(v.get("exit_hist") or {}, total)
+        if st:
+            ch.append((CHANNEL_KO.get(name, name), ex, st["s0"], st["done"]))
+    if len(ch) >= 2:
+        ch.sort(key=lambda x: x[2])
+        best, worst_ch = ch[0], ch[-1]
+        if worst_ch[2] - best[2] >= 0.10:
+            extra.append("유입별로 상세 미도달이 갈립니다: <b>%s</b> %s(%d세션) vs <b>%s</b> %s"
+                         "(%d세션). 미도달이 높은 유입은 페이지보다 <b>유입 소재와 첫 화면이 "
+                         "안 맞는 쪽</b>을 먼저 봐야 합니다."
+                         % (best[0], G.pct(best[2]), best[1],
+                            worst_ch[0], G.pct(worst_ch[2]), worst_ch[1]))
+        else:
+            extra.append("표본 100세션 이상 유입 %d개의 상세 미도달이 %s~%s 로 비슷합니다. "
+                         "유입 탓이 아니라 페이지 공통 문제로 읽는 편이 맞습니다."
+                         % (len(ch), G.pct(best[2]), G.pct(worst_ch[2])))
 
     # 이미지 무게를 먼저 말한다. 2026-08-07 Clarity 스크롤 실측에서 상단은 99%가
     # 통과하고 상세 이미지 초반에서 무너지는 것이 확인됐다 — "상단에서 붙잡힌다"는
     # 앞선 해석은 틀렸다. 원인 후보 1순위는 이미지 용량이다.
-    sizes = p.get("image_bytes") or []
-    heavy = [(i + 1, s) for i, s in enumerate(sizes) if s >= 1024 * 1024]
-    total_mb = sum(sizes) / 1024 / 1024
-    if heavy:
-        notes.append("상세 이미지가 <b>총 %.1fMB</b>이고 그중 <b>%d장이 1MB를 넘습니다</b>"
-                     "(가장 무거운 것 S%02d, %.1fMB). 모바일에서는 이미지가 뜨기 전에 "
-                     "스크롤이 지나가버려, 사용자는 빈 화면을 넘기다 나가고 측정은 "
-                     "'못 봤다'로 기록됩니다. <b>고칠 순서는 이미지 압축이 먼저입니다.</b>"
-                     % (total_mb, len(heavy),
-                        max(heavy, key=lambda x: x[1])[0],
-                        max(s for _, s in heavy) / 1024 / 1024))
-
+    # (무게 문장은 위 '구조 점검'으로 옮겼다 — 같은 말을 두 번 하지 않는다.)
     if a["s00_rate"] >= 0.4:
         line = ("측정상 세션의 <b>%s</b>가 상세 이미지에 도달하지 못한 것으로 나옵니다"
                 "(%d명). 다만 이 수치는 <b>이미지가 로드되지 않으면 도달로 세지 않는</b> "
@@ -772,10 +1041,16 @@ def reading_block(p, date, days_collected):
                          % G.pct(ar))
 
     if total > 1 and a.get("biggest_drop_section"):
-        notes.append("구간 중에서는 <b>S%02d</b>의 낙차가 가장 큽니다(%s, %d명). "
-                     "다만 S01 낙차는 3초 미만 이탈이 섞이므로 순위에서 제외했습니다."
-                     % (a["biggest_drop_section"], G.pct(a["biggest_drop_rate"]),
-                        a["biggest_drop_people"]))
+        rps = (p.get("derived") or {}).get("revenue_per_session") or 0
+        line = ("구간 중에서는 <b>%s</b>의 낙차가 가장 큽니다(%s, %d명). "
+                "다만 S01 낙차는 3초 미만 이탈이 섞이므로 순위에서 제외했습니다."
+                % (sec_name(a["biggest_drop_section"]), G.pct(a["biggest_drop_rate"]),
+                   a["biggest_drop_people"]))
+        if rps and a.get("biggest_drop_people"):
+            line += (" 이 인원에 세션당 매출 %s원을 곱하면 <b>약 %s원</b>입니다 — 전부 "
+                     "붙잡았을 때의 상한이지 기대값이 아닙니다."
+                     % (f"{rps:,}", f"{rps * a['biggest_drop_people']:,}"))
+        notes.append(line)
 
     dead = cl.get("dead_click_sessions", 0)
     rage = cl.get("rage_click_sessions", 0)
@@ -788,16 +1063,34 @@ def reading_block(p, date, days_collected):
             notes.append("분노 클릭이 <b>%d세션</b>에서 발생했습니다. 눌리지 않는 요소가 "
                          "있을 수 있으니 세션 리플레이로 확인할 값어치가 있습니다." % rage)
 
-    if not notes:
-        return ""
+    notes += extra
 
-    head = ("<h2>지금 숫자가 말하는 것</h2>"
-            '<p class="sub">아래는 관찰이지 처방이 아닙니다. '
-            '%s</p>'
-            % ("표본이 %d세션·수집 %d일차라 방향만 참고하세요."
-               % (n, days_collected) if days_collected < ADVICE_MIN_DAYS
-               else "수집 %d일차 기준입니다." % days_collected))
-    return head + "".join('<div class="note">%s</div>' % t for t in notes)
+    # ---- 4. 점검 순서. 규칙: 구조 결함 → 무게 → 가장 큰 낙차. 표본이 얇으면 안 만든다.
+    todo = [t for lv, t in findings if lv == "bad"]
+    todo += [t for lv, t in findings if lv == "warn"]
+    if total > 1 and a.get("biggest_drop_section") \
+            and a.get("biggest_drop_people", 0) >= ADVICE_MIN_PEOPLE:
+        todo.append("<b>%s</b> 그림을 열어 보세요. 일주일에 %d명이 여기를 마지막으로 나갑니다."
+                    % (sec_name(a["biggest_drop_section"]), a["biggest_drop_people"]))
+    todo_html = ""
+    if todo and n >= MIN_SESSIONS:
+        todo_html = ('<h2>점검 순서</h2><p class="sub">위 항목을 고칠 순서대로 다시 적은 '
+                     '것입니다. <b>한 번에 하나만</b> 바꾸고, 바꾼 날을 기록해 두세요.</p>'
+                     '<ol>%s</ol>' % "".join("<li>%s</li>" % t for t in todo[:3]))
+
+    out = ['<h2>상세페이지 구조 점검</h2>'
+           '<p class="sub">이탈 숫자와 별개로, 페이지가 어떻게 조립돼 있는지 매일 '
+           '검사합니다. 중복·깨진 이미지·통이미지·무거운 파일을 봅니다.</p>', struct_html,
+           week_html]
+    if notes:
+        out.append("<h2>지금 숫자가 말하는 것</h2>"
+                   '<p class="sub">아래는 관찰이지 처방이 아닙니다. %s</p>'
+                   % ("표본이 %d세션·수집 %d일차라 방향만 참고하세요."
+                      % (n, days_collected) if days_collected < ADVICE_MIN_DAYS
+                      else "최근 7일 합산 %s세션 기준입니다." % f"{n:,}"))
+        out.append("".join('<div class="note">%s</div>' % t for t in notes))
+    out.append(todo_html)
+    return "".join(out)
 
 
 def build_product(pid, p, date, days_collected, days=None, events=None):
@@ -859,10 +1152,36 @@ def build_product(pid, p, date, days_collected, days=None, events=None):
     out.append('<p class="sub">막대는 도달률, <span style="color:%s">붉은 조각</span>은 '
                '<b>그 구간을 마지막으로 세션이 끝난 사람</b>(pdp_exit 실측)입니다. '
                '도달률 계산 차이가 아니라 실제 이탈 지점입니다.</p>' % G.DROP)
+    # 기간 안에 상세를 고친 기록이 있으면, 고치기 전 데이터와 지금 그림이 한 표에
+    # 섞인다. 구간 수가 우연히 같아도(26번: 통이미지 −1, 연말 배너 +1 = 17 그대로)
+    # 번호가 한 칸씩 어긋나므로 구간 수 비교만으로는 못 잡는다. 기록을 보고 말한다.
+    rng = re.findall(r"\d{4}-\d{2}-\d{2}", str(date))
+    recent = []
+    if len(rng) == 2:
+        recent = [ev for ev in ((events or {}).get(pid) or [])
+                  if rng[0] <= ev.get("date", "") <= rng[1]]
+        if recent:
+            out.append('<div class="note"><b>이 기간 중 상세페이지가 바뀌었습니다.</b> %s. '
+                       '바뀌기 전 데이터와 섞여 있어 <b>구간 번호와 썸네일이 며칠간 정확히 '
+                       '맞지 않습니다</b>. 바뀐 날로부터 7일이 지나면 새 구조만 남습니다.</div>'
+                       % " / ".join("%s %s" % (G.esc(ev["date"][5:]), G.esc(ev.get("label", "")))
+                                    for ev in sorted(recent, key=lambda x: x["date"])))
+
+    # 이미지 목록과 구간 수가 다르면 썸네일이 통째로 밀린다. 조용히 틀린 그림을
+    # 보여주느니 틀렸다고 말한다(2026-12-21: 12장 vs 17구간으로 사흘간 5칸 밀림).
+    n_imgs = len(p.get("images") or [])
+    if n_imgs and n_imgs != total:
+        out.append('<div class="note"><b style="color:%s">썸네일이 구간과 어긋나 있습니다.</b> '
+                   '수집한 이미지는 %d장, 추적된 구간은 %d개입니다. 도달률·이탈 인원은 '
+                   '맞지만 <b>옆에 붙은 그림과 용량은 다른 구간의 것일 수 있습니다</b>. '
+                   '상세페이지를 고친 뒤 다음 수집(매일 07:20) 전까지 이렇게 보입니다.</div>'
+                   % (G.DROP, n_imgs, total))
     out.append('<div class="scroll"><table><tr>'
                '<th>구간</th><th>이미지</th><th>도달률</th>'
                '<th class="num">용량</th><th class="num">여기서 나감</th></tr>')
     sizes = p.get("image_bytes") or []
+    # 기간 중 구조가 바뀌었으면 이름표를 붙이지 않는다 — 옛 구간에 새 이름이 붙는다.
+    labels = image_labels(p.get("images") or []) if n_imgs == total and not recent else []
 
     # 막대와 숫자를 한 칸에 붙인다. 열을 나누면 숫자가 오른쪽 끝으로 밀려
     # 어느 막대의 값인지 눈이 왕복해야 한다.
@@ -916,6 +1235,8 @@ def build_product(pid, p, date, days_collected, days=None, events=None):
         left = exit_hist.get(i, 0)
         img = ('<img class="shot" loading="lazy" src="%s" alt="구간 %d">'
                % (G.esc(imgs[i - 1]), i) if i - 1 < len(imgs) else "")
+        if i - 1 < len(labels) and labels[i - 1]:
+            img += '<div class="muted" style="font-size:11px">%s</div>' % G.esc(labels[i - 1])
         # 1MB 넘는 이미지는 모바일에서 뜨기 전에 지나쳐진다. 붉게 표시한다.
         kb = (sizes[i - 1] // 1024) if i - 1 < len(sizes) else 0
         if not kb:
@@ -991,7 +1312,7 @@ def build_product(pid, p, date, days_collected, days=None, events=None):
         ("t3", "날짜별 추이", verdict_block(pid, p, days or {}) + trend_block(pid, days or {}, (events or {}).get(pid) or [])),
         ("t4", "구매자 동선", buyer_block(p) + zone_block(p)),
         ("t5", "행동·기기", entry_block(p) + devices_html),
-        ("t6", "요약 해석", reading_block(p, date, days_collected)),
+        ("t6", "요약 해석", reading_block(p, date, days_collected, pid, days or {}, mixed=bool(recent))),
     ]
     panes = [(i, t, h) for i, t, h in panes if h.strip()]
     del out[body_at:]

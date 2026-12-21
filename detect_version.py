@@ -86,7 +86,11 @@ def crawl_detail_images(pno):
 
     (imgs, name) 을 돌려준다. 이름은 <title> 에서 뽑은 상품명이다.
     """
-    url = f"{MALL_HOST}/product/detail.html?product_no={pno}"
+    # 캐시 우회 값을 붙인다. 2026-12-21 실측: GitHub Actions(해외 IP)는 카페24 엣지의
+    # 묵은 캐시를 받아, 12/18 에 들어간 행사 배너 5장이 사흘 내내 안 보였다. 추적
+    # 스크립트는 17구간을 세는데 이미지 목록은 12장이라 구간 표의 썸네일이 5칸씩
+    # 밀렸다. 국내 IP 에서는 재현되지 않아 로컬 실행으로는 못 잡는 문제다.
+    url = f"{MALL_HOST}/product/detail.html?product_no={pno}&_cb={int(time.time())}"
     try:
         html = http_get_text(url)
     except Exception as e:
