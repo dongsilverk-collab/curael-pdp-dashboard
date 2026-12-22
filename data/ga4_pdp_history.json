@@ -407671,49 +407671,56 @@
      "devices": {
       "mobile": {
        "section_reach": {
-        "1": 2,
-        "8": 2,
-        "9": 2,
-        "11": 2,
-        "12": 2,
-        "13": 2,
-        "14": 2,
-        "2": 1,
-        "3": 1,
-        "4": 1,
-        "5": 1,
-        "6": 1,
-        "7": 1,
-        "10": 1,
-        "15": 1,
-        "16": 1,
-        "17": 1
+        "1": 4,
+        "8": 4,
+        "9": 4,
+        "11": 4,
+        "12": 4,
+        "13": 4,
+        "14": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 3,
+        "6": 3,
+        "7": 3,
+        "10": 3,
+        "15": 3,
+        "16": 3,
+        "17": 3
        },
        "exit_hist": {
-        "0": 6,
-        "17": 1
+        "0": 18,
+        "17": 3
        },
        "events": {
-        "pdp_section": 24,
-        "pdp_scroll": 12,
-        "pdp_exit": 7,
-        "pdp_cta_view": 2,
-        "pdp_review": 2
+        "pdp_section": 58,
+        "pdp_scroll": 24,
+        "pdp_exit": 21,
+        "pdp_cta_view": 6,
+        "pdp_review": 5
        },
-       "exit_events": 7,
-       "sum_seconds": 286,
+       "exit_events": 21,
+       "sum_seconds": 1045,
        "sum_bounce_3s": 0,
-       "sum_saw_cta": 1,
+       "sum_saw_cta": 5,
        "sum_saw_review": 0,
        "sum_clicked_cart": 0,
        "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "옵션선택": 2,
+        "정기배송선택": 2,
+        "리뷰": 1,
+        "상단메뉴": 1,
+        "상세이미지": 1
+       },
        "scroll_reach": {
-        "10": 2,
-        "100": 2,
-        "25": 2,
-        "50": 2,
-        "75": 2,
-        "90": 2
+        "10": 4,
+        "100": 4,
+        "25": 4,
+        "50": 4,
+        "75": 4,
+        "90": 4
        }
       }
      },
@@ -407721,9 +407728,22 @@
      "by_source": {
       "img_부담이었는데_베지셀": {
        "exit_hist": {
-        "0": 3
+        "0": 5,
+        "17": 2
        },
-       "exits": 3
+       "exits": 7
+      },
+      "gif_생야채부담_베지셀": {
+       "exit_hist": {
+        "0": 4
+       },
+       "exits": 4
+      },
+      "YT3-9nHpR5h_LYMn227PMx0lJAESXm7TvCmpHutCxac597on_72owafNZSZ7twnlgeA6Zwq44XhyRy92__kdy6xhQAuo4m_DjOxa": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
       },
       "YT3-CuOr7XqA8yd4vkGUTWVzLz-mlOkT3TIAz_Uw-g_vJpN5wBrxDR2h8cRtKc2c-tSWe9a24uxzgg4l22jY2kF0VuIioAedYosX": {
        "exit_hist": {
@@ -407731,11 +407751,401 @@
        },
        "exits": 2
       },
+      "_비광고": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "YT3-QQDqqzT1KTQs1d-csMfbyEN-pyavP-Mz_TQGUeQH24rm2eZKr8tgw6s3-7Y4JIenY5tg4a9WX9V52MjhpUS77rFOrl4GJoA": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "YT3-VjiKX1c6LcDKL6H506XcdJnH--tSYcjI1kLS4Df5bLNIMntwuqX5vPDu7ZRqyYPzlm7PMjXe6pWvyihCchAGUdtzLEvV_uo": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "YT3-_F-hqYYgGFjAgHmwkrgN5gJtPz3f-uVQxyttQZe9nqCr4qYFMi9HuCDN_fe0QEGjWaDwlQtJJah0st1KBW7zr85ge6RUdWln": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "YT3-n92yLtFhaT7rqLPj5KXHdz4DkCnslzYmmtbLVBXEwuoPbBzUwecmWBksvBGekKtK9ETSMRkDFaqyZ8x71t6sJiFYUHrNYBDJ": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
       "YT3-tMylJ34872VeThnMhGKbMDl-7Xte02KIZOYWWZDOc4Xir7D4aoAcMYU5b9_gSWmth6cJMwuUULzQEzuw4EELBtX1jNcnk05W": {
        "exit_hist": {
         "17": 1
        },
        "exits": 1
+      }
+     },
+     "by_channel": {
+      "Organic Social": {
+       "exit_hist": {
+        "0": 8,
+        "17": 2
+       },
+       "exits": 10
+      },
+      "Unassigned": {
+       "exit_hist": {
+        "0": 5
+       },
+       "exits": 5
+      },
+      "Cross-network": {
+       "exit_hist": {
+        "0": 3,
+        "17": 1
+       },
+       "exits": 4
+      },
+      "Direct": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "Organic Video": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      }
+     },
+     "entry": {
+      "sessions": 23,
+      "engaged": 21
+     },
+     "channels": {
+      "Organic Social": 10,
+      "Unassigned": 5,
+      "Cross-network": 4,
+      "Direct": 1,
+      "Organic Video": 1
+     }
+    },
+    "44": {
+     "name": "[자연하] 크리노진 2.5g x 30포",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 4,
+        "2": 4,
+        "3": 4,
+        "4": 4,
+        "5": 4,
+        "8": 4,
+        "9": 4,
+        "10": 4,
+        "11": 4,
+        "12": 4,
+        "6": 3,
+        "7": 3,
+        "13": 3,
+        "14": 2
+       },
+       "exit_hist": {
+        "0": 2,
+        "14": 2,
+        "12": 1,
+        "13": 1
+       },
+       "events": {
+        "pdp_section": 51,
+        "pdp_scroll": 23,
+        "pdp_exit": 6,
+        "pdp_cta_view": 5,
+        "pdp_review": 2
+       },
+       "exit_events": 6,
+       "sum_seconds": 474,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 5,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "리뷰": 2
+       },
+       "scroll_reach": {
+        "10": 5,
+        "25": 4,
+        "50": 4,
+        "75": 4,
+        "90": 4,
+        "100": 2
+       }
+      },
+      "desktop": {
+       "section_reach": {},
+       "exit_hist": {
+        "0": 2
+       },
+       "events": {
+        "pdp_cta_click": 2,
+        "pdp_cta_view": 2,
+        "pdp_exit": 2
+       },
+       "exit_events": 2,
+       "sum_seconds": 110,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 2,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "네이버페이": 2
+       },
+       "zone_buys": {
+        "네이버페이": 1
+       },
+       "buyer_depth": {
+        "0": 1
+       }
+      }
+     },
+     "section_total": 14,
+     "by_source": {
+      "YT3-YVJH-m-8vUbGd-zb-nu5rv63iCsMUCiRD4LWx45cEMqBhGCXAl1PU9P3EACfkJlLKUrNTpDvTun_dceKpjGDW0hFg0bbAA": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
+      },
+      "_비광고": {
+       "exit_hist": {
+        "0": 1,
+        "14": 1
+       },
+       "exits": 2
+      },
+      "YT3-2USfVFCLVDD8KcxTEoWG0Ky0oXeFwNNheiEamkR0yei4NzJ2LdrFpOsThb0CH9cdnczuOApGWDALYUvBvj_4QQVmoNbghxL3": {
+       "exit_hist": {
+        "13": 1
+       },
+       "exits": 1
+      },
+      "YT3-fIPT4rjuwRCz45HR75Ic_258VtGjdFDJeznusN_KKiSL9ZCHMENbMjZR3JLrgNq1Q9mlNY8I-mTMWLJ3Jjs82pbw8On7Rqf7": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "YT3-pqFo3mdBOwPGT7yskOvGhxZ3LYqQh-OUj2WxgS8--YDcvEvWvDJSj9euS2jOkRfoP86LyQ_2RFi8Ix79o_WYkNrIoLkROlwz": {
+       "exit_hist": {
+        "12": 1,
+        "14": 1
+       },
+       "exits": 2
+      }
+     },
+     "by_channel": {
+      "Cross-network": {
+       "exit_hist": {
+        "0": 3,
+        "13": 1
+       },
+       "exits": 4
+      },
+      "Organic Video": {
+       "exit_hist": {
+        "12": 1,
+        "14": 1
+       },
+       "exits": 2
+      },
+      "Paid Search": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "Unassigned": {
+       "exit_hist": {
+        "14": 1
+       },
+       "exits": 1
+      }
+     },
+     "entry": {
+      "sessions": 5,
+      "engaged": 5
+     },
+     "channels": {
+      "Cross-network": 4,
+      "Organic Video": 2,
+      "Paid Search": 1,
+      "Unassigned": 1
+     }
+    },
+    "47": {
+     "name": "기적의 항암 식단",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 2,
+        "8": 2,
+        "9": 2,
+        "6": 1,
+        "7": 1
+       },
+       "exit_hist": {
+        "9": 2,
+        "0": 1,
+        "5": 1
+       },
+       "events": {
+        "pdp_section": 16,
+        "pdp_scroll": 15,
+        "pdp_exit": 4,
+        "pdp_cta_view": 2,
+        "pdp_review": 2,
+        "pdp_cta_click": 1
+       },
+       "exit_events": 4,
+       "sum_seconds": 154,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 2,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "리뷰": 1,
+        "바로구매": 1
+       },
+       "scroll_reach": {
+        "10": 3,
+        "25": 3,
+        "50": 3,
+        "100": 2,
+        "75": 2,
+        "90": 2
+       }
+      }
+     },
+     "section_total": 9,
+     "by_source": {
+      "gif_생야채부담_베지셀": {
+       "exit_hist": {
+        "9": 2
+       },
+       "exits": 2
+      },
+      "YT3-I5wTuW2cIfyRqDsyV5eEUc3Ba2RRw8JrdjhdvsB-SX3ROmdf9ZniohmK6kfn241NSb413BJNieMrlc4rnOXHZaFutOZPRmvg": {
+       "exit_hist": {
+        "0": 1,
+        "5": 1
+       },
+       "exits": 2
+      }
+     },
+     "by_channel": {
+      "Unassigned": {
+       "exit_hist": {
+        "9": 2
+       },
+       "exits": 2
+      },
+      "Cross-network": {
+       "exit_hist": {
+        "0": 1,
+        "5": 1
+       },
+       "exits": 2
+      }
+     },
+     "entry": {
+      "sessions": 2,
+      "engaged": 2
+     },
+     "channels": {
+      "Cross-network": 2,
+      "Unassigned": 2
+     }
+    },
+    "76": {
+     "name": "[자연하] 숨촉촉365 12g x 14포",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1
+       },
+       "exit_hist": {
+        "0": 8,
+        "3": 1,
+        "9": 1
+       },
+       "events": {
+        "pdp_section": 12,
+        "pdp_exit": 10,
+        "pdp_scroll": 5,
+        "pdp_cta_view": 3
+       },
+       "exit_events": 10,
+       "sum_seconds": 270,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 3,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "scroll_reach": {
+        "10": 2,
+        "25": 2,
+        "50": 1
+       }
+      },
+      "desktop": {
+       "section_reach": {},
+       "exit_hist": {
+        "0": 3
+       },
+       "events": {
+        "pdp_exit": 3,
+        "pdp_cta_view": 2
+       },
+       "exit_events": 3,
+       "sum_seconds": 35,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 2,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "상단메뉴": 1
+       }
+      }
+     },
+     "section_total": 22,
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "0": 10,
+        "3": 1,
+        "9": 1
+       },
+       "exits": 12
       },
       "gif_생야채부담_베지셀": {
        "exit_hist": {
@@ -407745,20 +408155,27 @@
       }
      },
      "by_channel": {
-      "Organic Social": {
+      "Paid Search": {
        "exit_hist": {
-        "0": 3
+        "0": 7,
+        "3": 1
        },
-       "exits": 3
+       "exits": 8
+      },
+      "Organic Search": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
       },
       "Cross-network": {
        "exit_hist": {
-        "0": 2,
-        "17": 1
+        "0": 1,
+        "9": 1
        },
-       "exits": 3
+       "exits": 2
       },
-      "Unassigned": {
+      "Organic Social": {
        "exit_hist": {
         "0": 1
        },
@@ -407766,13 +408183,14 @@
       }
      },
      "entry": {
-      "sessions": 7,
-      "engaged": 7
+      "sessions": 3,
+      "engaged": 3
      },
      "channels": {
-      "Cross-network": 3,
-      "Organic Social": 3,
-      "Unassigned": 1
+      "Paid Search": 8,
+      "Cross-network": 2,
+      "Organic Search": 2,
+      "Organic Social": 1
      }
     },
     "28": {
@@ -407811,13 +408229,13 @@
       "mobile": {
        "section_reach": {},
        "exit_hist": {
-        "0": 1
+        "0": 4
        },
        "events": {
-        "pdp_exit": 1
+        "pdp_exit": 4
        },
-       "exit_events": 1,
-       "sum_seconds": 2,
+       "exit_events": 4,
+       "sum_seconds": 1305,
        "sum_bounce_3s": 0,
        "sum_saw_cta": 0,
        "sum_saw_review": 0,
@@ -407833,25 +408251,137 @@
        },
        "exits": 1
       },
+      "YT3-01hQldGjZ5jiI5nmF2qjeYoExSzX-Qxy-3Q5LJfXMafaDvVEVUluClBQsYq0ziPNkPENk-cPN3xckDO5PLKYuNjJ9ufYzrA": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
       "YT3-IS1CQL1pFARCzmQ_pdqVfU9VVTWXfae77K5-4Tzq2hZwJlfTab-AVYfY5ksLrNmmvWOvL4eyroEb_KoOgLQv2So8BzexGA": {
        "exit_hist": {
         "0": 1,
         "6": 1
        },
        "exits": 2
+      },
+      "YT3-sOiEWBc1Fs8Ki7Y71yMuLt8jDnsmOO9CNf_ueMPSJszp3zPsZdowoDR2o2WRx3vRMDZ-T_7vYOxxQ7ia4OwfWkuGFWq7DSQ3": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "YT3-wio6xg4-o0Wuh42qsvpo5Lv4afA-hGXpFOOpbX5FusLN23iSk-mQJhzD1Ljd4nknyl_E0g6iymuXvfASn57Aw0Se1SGDaye8": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
       }
      },
      "by_channel": {
       "Cross-network": {
        "exit_hist": {
-        "0": 1,
+        "0": 2,
         "6": 1
        },
-       "exits": 2
+       "exits": 3
       },
       "Direct": {
        "exit_hist": {
         "0": 1
+       },
+       "exits": 1
+      },
+      "Organic Video": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "Unassigned": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      }
+     },
+     "entry": {
+      "sessions": 7,
+      "engaged": 7
+     },
+     "channels": {
+      "Cross-network": 3,
+      "Direct": 1,
+      "Organic Video": 1,
+      "Unassigned": 1
+     }
+    },
+    "31": {
+     "name": "[자연하] 커큐진 2g x 30포",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+       },
+       "exit_hist": {
+        "0": 4,
+        "4": 1
+       },
+       "events": {
+        "pdp_exit": 5,
+        "pdp_section": 4,
+        "pdp_cta_view": 1,
+        "pdp_scroll": 1
+       },
+       "exit_events": 5,
+       "sum_seconds": 160,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 1,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "상세이미지": 1
+       },
+       "scroll_reach": {
+        "10": 1
+       }
+      }
+     },
+     "section_total": 25,
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "0": 3,
+        "4": 1
+       },
+       "exits": 4
+      },
+      "YT3-KUqT4WXqOB9eLuWsPx-OekJgOzqWczck7rQtMYW2nx761oX-apYj0NWqtzENZnSE2LcGEwQ6wMfw74YjjLlzLol6Q67xmWz1": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      }
+     },
+     "by_channel": {
+      "Organic Search": {
+       "exit_hist": {
+        "0": 3
+       },
+       "exits": 3
+      },
+      "Cross-network": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "Unassigned": {
+       "exit_hist": {
+        "4": 1
        },
        "exits": 1
       }
@@ -407861,8 +408391,221 @@
       "engaged": 1
      },
      "channels": {
-      "Cross-network": 2,
-      "Direct": 1
+      "Organic Search": 3,
+      "Cross-network": 1,
+      "Unassigned": 1
+     }
+    },
+    "32": {
+     "name": "[자연하] 베리베라진 20g x 30포",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 1,
+        "2": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "10": 1,
+        "11": 1,
+        "14": 1,
+        "15": 1,
+        "16": 1,
+        "21": 1,
+        "22": 1,
+        "23": 1,
+        "24": 1
+       },
+       "exit_hist": {
+        "0": 1,
+        "24": 1
+       },
+       "events": {
+        "pdp_section": 15,
+        "pdp_scroll": 6,
+        "pdp_exit": 2,
+        "pdp_cta_view": 1,
+        "pdp_review": 1
+       },
+       "exit_events": 2,
+       "sum_seconds": 135,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 1,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "리뷰": 1
+       },
+       "scroll_reach": {
+        "10": 1,
+        "100": 1,
+        "25": 1,
+        "50": 1,
+        "75": 1,
+        "90": 1
+       }
+      },
+      "desktop": {
+       "section_reach": {},
+       "exit_hist": {
+        "0": 1
+       },
+       "events": {
+        "pdp_cta_view": 1,
+        "pdp_exit": 1
+       },
+       "exit_events": 1,
+       "sum_seconds": 13,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 1,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "정기배송선택": 1,
+        "쿠폰": 1
+       }
+      }
+     },
+     "section_total": 24,
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "0": 2,
+        "24": 1
+       },
+       "exits": 3
+      }
+     },
+     "by_channel": {
+      "Paid Search": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "Unassigned": {
+       "exit_hist": {
+        "0": 1,
+        "24": 1
+       },
+       "exits": 2
+      }
+     },
+     "entry": {
+      "sessions": 1,
+      "engaged": 1
+     },
+     "channels": {
+      "Unassigned": 2,
+      "Paid Search": 1
+     }
+    },
+    "42": {
+     "name": "베지셀 청귤 라이트 100ml × 10팩 – 상큼한 청귤즙 · 큐라엘",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1,
+        "11": 1,
+        "12": 1,
+        "13": 1,
+        "14": 1,
+        "15": 1,
+        "16": 1,
+        "17": 1,
+        "18": 1,
+        "19": 1
+       },
+       "exit_hist": {
+        "0": 3,
+        "19": 1
+       },
+       "events": {
+        "pdp_section": 19,
+        "pdp_cta_click": 4,
+        "pdp_exit": 4,
+        "pdp_scroll": 4,
+        "pdp_cta_view": 2
+       },
+       "exit_events": 4,
+       "sum_seconds": 80,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 2,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "바로구매": 1,
+        "상세이미지": 1,
+        "썸네일": 1,
+        "옵션선택": 1,
+        "쿠폰": 1
+       },
+       "zone_buys": {
+        "바로구매": 1,
+        "썸네일": 1,
+        "옵션선택": 1,
+        "쿠폰": 1
+       },
+       "buyer_depth": {
+        "0": 1
+       },
+       "scroll_reach": {
+        "10": 1,
+        "25": 1,
+        "50": 1,
+        "75": 1
+       }
+      }
+     },
+     "section_total": 21,
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "0": 3
+       },
+       "exits": 3
+      },
+      "YT3-Draplgzb6FqVWOfxqQwpVHbAOpB8LzzHGSacvAH_0de3ogfeJwtxZQU3rSuxQgubLY9rT67VypQpGcLr3CejDwb65EHI3XJl": {
+       "exit_hist": {
+        "19": 1
+       },
+       "exits": 1
+      }
+     },
+     "by_channel": {
+      "Organic Shopping": {
+       "exit_hist": {
+        "0": 3
+       },
+       "exits": 3
+      },
+      "Organic Video": {
+       "exit_hist": {
+        "19": 1
+       },
+       "exits": 1
+      }
+     },
+     "entry": {
+      "sessions": 2,
+      "engaged": 2
+     },
+     "channels": {
+      "Organic Shopping": 3,
+      "Organic Video": 1
      }
     },
     "55": {
@@ -407874,18 +408617,18 @@
         "2": 1
        },
        "exit_hist": {
-        "0": 1,
+        "0": 4,
         "2": 1
        },
        "events": {
-        "pdp_exit": 2,
-        "pdp_section": 2,
-        "pdp_cta_view": 1
+        "pdp_exit": 5,
+        "pdp_cta_view": 4,
+        "pdp_section": 2
        },
-       "exit_events": 2,
-       "sum_seconds": 2932,
+       "exit_events": 5,
+       "sum_seconds": 2961,
        "sum_bounce_3s": 0,
-       "sum_saw_cta": 2,
+       "sum_saw_cta": 5,
        "sum_saw_review": 0,
        "sum_clicked_cart": 0,
        "sum_clicked_buy": 0
@@ -407893,11 +408636,24 @@
      },
      "section_total": 31,
      "by_source": {
-      "YT3-DdzYk9feeaVeObx2RgEBnNvBmqugNl07ue4ae3vzLqX0zZaLoRmrYSdErqdCME6fN-2VL4A2R1kcslWLLSoLpX7vGL1D1atY": {
+      "YT3-83THZjrWss-E6cAJpI_jpvUamNpC1PgXvGGsLprDcmVxJ9mQwxnlE5okHbLArTKdS_oa8FCIbVNboieIWl0VEyo5XuUP70jx": {
        "exit_hist": {
-        "2": 1
+        "0": 1
        },
        "exits": 1
+      },
+      "YT3-DEcBkTaGkK6NSzrHvLcXtj9ctoVnADbdiMD8qFmmTR1ibFud7RT0Eyb-Gv7jpiM6ELlu7K3DcRmop6soz_260ZmCxH_ZLhLp": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
+      "YT3-DdzYk9feeaVeObx2RgEBnNvBmqugNl07ue4ae3vzLqX0zZaLoRmrYSdErqdCME6fN-2VL4A2R1kcslWLLSoLpX7vGL1D1atY": {
+       "exit_hist": {
+        "0": 1,
+        "2": 1
+       },
+       "exits": 2
       },
       "YT3-EqX5_l-yxLEMhoBjFaqZpDBOE_CLI3D1b_ZUSUSqqkWYck5Sj1K3cOhWYeLS9Q2Qbtch_ofoukm7Yg2Wc0pslforE9_tsQ": {
        "exit_hist": {
@@ -407907,98 +408663,7 @@
       }
      },
      "by_channel": {
-      "Cross-network": {
-       "exit_hist": {
-        "2": 1
-       },
-       "exits": 1
-      },
       "Organic Video": {
-       "exit_hist": {
-        "0": 1
-       },
-       "exits": 1
-      }
-     },
-     "channels": {
-      "Cross-network": 1,
-      "Organic Video": 1
-     }
-    },
-    "31": {
-     "name": "[자연하] 커큐진 2g x 30포",
-     "devices": {
-      "mobile": {
-       "section_reach": {},
-       "exit_hist": {
-        "0": 3
-       },
-       "events": {
-        "pdp_exit": 3
-       },
-       "exit_events": 3,
-       "sum_seconds": 11,
-       "sum_bounce_3s": 0,
-       "sum_saw_cta": 0,
-       "sum_saw_review": 0,
-       "sum_clicked_cart": 0,
-       "sum_clicked_buy": 0
-      }
-     },
-     "by_source": {
-      "_비광고": {
-       "exit_hist": {
-        "0": 3
-       },
-       "exits": 3
-      }
-     },
-     "by_channel": {
-      "Organic Search": {
-       "exit_hist": {
-        "0": 3
-       },
-       "exits": 3
-      }
-     },
-     "channels": {
-      "Organic Search": 3
-     }
-    },
-    "76": {
-     "name": "[자연하] 숨촉촉365 12g x 14포",
-     "devices": {
-      "desktop": {
-       "section_reach": {},
-       "exit_hist": {
-        "0": 3
-       },
-       "events": {
-        "pdp_exit": 3,
-        "pdp_cta_view": 2
-       },
-       "exit_events": 3,
-       "sum_seconds": 35,
-       "sum_bounce_3s": 0,
-       "sum_saw_cta": 2,
-       "sum_saw_review": 0,
-       "sum_clicked_cart": 0,
-       "sum_clicked_buy": 0,
-       "zone_clicks": {
-        "상단메뉴": 1
-       }
-      }
-     },
-     "by_source": {
-      "_비광고": {
-       "exit_hist": {
-        "0": 3
-       },
-       "exits": 3
-      }
-     },
-     "by_channel": {
-      "Paid Search": {
        "exit_hist": {
         "0": 2
        },
@@ -408006,18 +408671,197 @@
       },
       "Cross-network": {
        "exit_hist": {
+        "0": 1,
+        "2": 1
+       },
+       "exits": 2
+      },
+      "Direct": {
+       "exit_hist": {
         "0": 1
        },
        "exits": 1
       }
      },
      "entry": {
-      "sessions": 1,
-      "engaged": 1
+      "sessions": 3,
+      "engaged": 3
      },
      "channels": {
-      "Paid Search": 2,
-      "Cross-network": 1
+      "Cross-network": 2,
+      "Organic Video": 2,
+      "Direct": 1
+     }
+    },
+    "62": {
+     "name": "국산 유기농 귀리 혼합 10곡 잡곡쌀 800g",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 1,
+        "2": 1
+       },
+       "exit_hist": {
+        "0": 1
+       },
+       "events": {
+        "pdp_scroll": 6,
+        "pdp_section": 2,
+        "pdp_cta_view": 1,
+        "pdp_exit": 1,
+        "pdp_review": 1
+       },
+       "exit_events": 1,
+       "sum_seconds": 91477,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 0,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "리뷰": 1
+       },
+       "scroll_reach": {
+        "10": 1,
+        "100": 1,
+        "25": 1,
+        "50": 1,
+        "75": 1,
+        "90": 1
+       }
+      }
+     },
+     "section_total": 3,
+     "by_source": {
+      "ID 120252920889460414 (이름 미설정)": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      }
+     },
+     "by_channel": {
+      "Paid Social": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      }
+     },
+     "channels": {
+      "Paid Social": 1
+     }
+    },
+    "63": {
+     "name": "국산 유기농 현미 귀리 잡곡 즉석밥 180g",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+       },
+       "exit_hist": {},
+       "events": {
+        "pdp_section": 6,
+        "pdp_scroll": 4,
+        "pdp_cta_view": 1
+       },
+       "exit_events": 0,
+       "scroll_reach": {
+        "10": 1,
+        "25": 1,
+        "50": 1,
+        "75": 1
+       }
+      }
+     },
+     "section_total": 13,
+     "entry": {
+      "sessions": 1,
+      "engaged": 1
+     }
+    },
+    "87": {
+     "name": "[자연하] 파이토셀 BRM 10g x 30포",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1,
+        "11": 1,
+        "12": 1,
+        "13": 1,
+        "14": 1,
+        "15": 1,
+        "16": 1,
+        "17": 1,
+        "18": 1,
+        "19": 1,
+        "20": 1,
+        "21": 1
+       },
+       "exit_hist": {
+        "21": 1
+       },
+       "events": {
+        "pdp_section": 21,
+        "pdp_scroll": 6,
+        "pdp_cta_view": 1,
+        "pdp_exit": 1,
+        "pdp_review": 1
+       },
+       "exit_events": 1,
+       "sum_seconds": 167,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 1,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "scroll_reach": {
+        "10": 1,
+        "100": 1,
+        "25": 1,
+        "50": 1,
+        "75": 1,
+        "90": 1
+       }
+      }
+     },
+     "section_total": 21,
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "21": 1
+       },
+       "exits": 1
+      }
+     },
+     "by_channel": {
+      "Unassigned": {
+       "exit_hist": {
+        "21": 1
+       },
+       "exits": 1
+      }
+     },
+     "entry": {
+      "sessions": 1,
+      "engaged": 0
+     },
+     "channels": {
+      "Unassigned": 1
      }
     },
     "40": {
@@ -408065,105 +408909,11 @@
      "channels": {
       "Paid Search": 2
      }
-    },
-    "32": {
-     "name": "[자연하] 베리베라진 20g x 30포",
-     "devices": {
-      "desktop": {
-       "section_reach": {},
-       "exit_hist": {
-        "0": 1
-       },
-       "events": {
-        "pdp_cta_view": 1,
-        "pdp_exit": 1
-       },
-       "exit_events": 1,
-       "sum_seconds": 13,
-       "sum_bounce_3s": 0,
-       "sum_saw_cta": 1,
-       "sum_saw_review": 0,
-       "sum_clicked_cart": 0,
-       "sum_clicked_buy": 0,
-       "zone_clicks": {
-        "정기배송선택": 1,
-        "쿠폰": 1
-       }
-      }
-     },
-     "by_source": {
-      "_비광고": {
-       "exit_hist": {
-        "0": 1
-       },
-       "exits": 1
-      }
-     },
-     "by_channel": {
-      "Paid Search": {
-       "exit_hist": {
-        "0": 1
-       },
-       "exits": 1
-      }
-     },
-     "channels": {
-      "Paid Search": 1
-     }
-    },
-    "44": {
-     "name": "[자연하] 크리노진 2.5g x 30포",
-     "devices": {
-      "mobile": {
-       "section_reach": {},
-       "exit_hist": {
-        "0": 1
-       },
-       "events": {
-        "pdp_cta_view": 1,
-        "pdp_exit": 1,
-        "pdp_scroll": 1
-       },
-       "exit_events": 1,
-       "sum_seconds": 17,
-       "sum_bounce_3s": 0,
-       "sum_saw_cta": 1,
-       "sum_saw_review": 0,
-       "sum_clicked_cart": 0,
-       "sum_clicked_buy": 0,
-       "scroll_reach": {
-        "10": 1
-       }
-      }
-     },
-     "by_source": {
-      "_비광고": {
-       "exit_hist": {
-        "0": 1
-       },
-       "exits": 1
-      }
-     },
-     "by_channel": {
-      "Paid Search": {
-       "exit_hist": {
-        "0": 1
-       },
-       "exits": 1
-      }
-     },
-     "entry": {
-      "sessions": 1,
-      "engaged": 1
-     },
-     "channels": {
-      "Paid Search": 1
-     }
     }
    },
    "unknown": {},
    "missing_metrics": []
   }
  },
- "updated_at": "2026-12-22 07:00:49 KST"
+ "updated_at": "2026-12-22 12:21:19 KST"
 }
