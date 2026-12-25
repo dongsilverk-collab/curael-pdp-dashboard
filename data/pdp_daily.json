@@ -1338239,7 +1338239,7 @@
   "2026-12-25": {
    "sources": {
     "ga4": "ok",
-    "clarity": "missing",
+    "clarity": "ok",
     "cafe24": "ok"
    },
    "products": {
@@ -1338837,13 +1338837,21 @@
       "sessions": 45,
       "engaged": 44
      },
-     "clarity": null,
+     "clarity": {
+      "sessions": 161,
+      "avg_scroll_depth": 35.2,
+      "dead_click_sessions": 6,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 27,
+      "active_ratio": 0.789,
+      "truncated": false
+     },
      "sales": {
       "name": "내몸에 베지셀 메이킹 7.4",
-      "orders": 1,
-      "units": 1,
-      "gross": 55700,
-      "net": 55700,
+      "orders": 7,
+      "units": 7,
+      "gross": 589500,
+      "net": 589500,
       "canceled_units": 0
      },
      "sample": "ok",
@@ -1338972,9 +1338980,9 @@
       }
      },
      "derived": {
-      "cvr": 0.0172,
-      "revenue_per_session": 960,
-      "aov": 55700
+      "cvr": 0.1207,
+      "revenue_per_session": 10164,
+      "aov": 84214
      }
     },
     "76": {
@@ -1339477,7 +1339485,15 @@
       "sessions": 1,
       "engaged": 1
      },
-     "clarity": null,
+     "clarity": {
+      "sessions": 32,
+      "avg_scroll_depth": 38.2,
+      "dead_click_sessions": 2,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 3,
+      "active_ratio": 0.913,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {
@@ -1339964,13 +1339980,21 @@
       "sessions": 11,
       "engaged": 10
      },
-     "clarity": null,
+     "clarity": {
+      "sessions": 63,
+      "avg_scroll_depth": 39.8,
+      "dead_click_sessions": 7,
+      "rage_click_sessions": 1,
+      "quickback_sessions": 22,
+      "active_ratio": 0.976,
+      "truncated": false
+     },
      "sales": {
       "name": "자연하 그린진 원스틱",
-      "orders": 2,
-      "units": 3,
-      "gross": 53451,
-      "net": 53451,
+      "orders": 7,
+      "units": 8,
+      "gross": 245131,
+      "net": 245131,
       "canceled_units": 0
      },
      "sample": "low",
@@ -1340060,9 +1340084,9 @@
       }
      },
      "derived": {
-      "cvr": 0.08,
-      "revenue_per_session": 2138,
-      "aov": 26726
+      "cvr": 0.28,
+      "revenue_per_session": 9805,
+      "aov": 35019
      }
     },
     "40": {
@@ -1340399,7 +1340423,15 @@
       "sessions": 2,
       "engaged": 2
      },
-     "clarity": null,
+     "clarity": {
+      "sessions": 16,
+      "avg_scroll_depth": 58.9,
+      "dead_click_sessions": 1,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 2,
+      "active_ratio": 0.957,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {
@@ -1340807,8 +1340839,23 @@
       "sessions": 2,
       "engaged": 2
      },
-     "clarity": null,
-     "sales": null,
+     "clarity": {
+      "sessions": 23,
+      "avg_scroll_depth": 38.4,
+      "dead_click_sessions": 4,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 4,
+      "active_ratio": 1.0,
+      "truncated": false
+     },
+     "sales": {
+      "name": "자연하 크리노진",
+      "orders": 1,
+      "units": 1,
+      "gross": 67510,
+      "net": 67510,
+      "canceled_units": 0
+     },
      "sample": "low",
      "by_source": {
       "_비광고": {
@@ -1340850,6 +1340897,11 @@
        },
        "exits": 1
       }
+     },
+     "derived": {
+      "cvr": 0.25,
+      "revenue_per_session": 16878,
+      "aov": 67510
      }
     },
     "46": {
@@ -1341089,7 +1341141,15 @@
       "sessions": 1,
       "engaged": 1
      },
-     "clarity": null,
+     "clarity": {
+      "sessions": 1,
+      "avg_scroll_depth": 56.0,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 0,
+      "active_ratio": 1.0,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {
@@ -1341673,7 +1341733,15 @@
       "sessions": 1,
       "engaged": 1
      },
-     "clarity": null,
+     "clarity": {
+      "sessions": 9,
+      "avg_scroll_depth": 35.6,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 2,
+      "active_ratio": 0.974,
+      "truncated": false
+     },
      "sales": {
       "name": "베지셀 메이킹 7.4 + 청귤 시너지 세트",
       "orders": 1,
@@ -1342161,7 +1342229,15 @@
       "sessions": 7,
       "engaged": 7
      },
-     "clarity": null,
+     "clarity": {
+      "sessions": 23,
+      "avg_scroll_depth": 35.5,
+      "dead_click_sessions": 2,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 2,
+      "active_ratio": 1.0,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {
@@ -1342516,7 +1342592,15 @@
       "sessions": 3,
       "engaged": 3
      },
-     "clarity": null,
+     "clarity": {
+      "sessions": 8,
+      "avg_scroll_depth": 50.0,
+      "dead_click_sessions": 1,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 0,
+      "active_ratio": 0.908,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {
@@ -1342721,7 +1342805,15 @@
       "Unassigned": 3
      },
      "entry": {},
-     "clarity": null,
+     "clarity": {
+      "sessions": 4,
+      "avg_scroll_depth": 20.2,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 1,
+      "active_ratio": 1.0,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {
@@ -1342956,7 +1343048,15 @@
       "sessions": 1,
       "engaged": 1
      },
-     "clarity": null,
+     "clarity": {
+      "sessions": 6,
+      "avg_scroll_depth": 59.8,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 0,
+      "active_ratio": 0.814,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {
@@ -1343468,7 +1343568,15 @@
       "Organic Shopping": 2
      },
      "entry": {},
-     "clarity": null,
+     "clarity": {
+      "sessions": 5,
+      "avg_scroll_depth": 34.9,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 0,
+      "active_ratio": 1.0,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {
@@ -1343964,7 +1344072,15 @@
       "Paid Search": 1
      },
      "entry": {},
-     "clarity": null,
+     "clarity": {
+      "sessions": 2,
+      "avg_scroll_depth": 78.5,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 0,
+      "active_ratio": 0.993,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {
@@ -1344434,7 +1344550,15 @@
       "sessions": 1,
       "engaged": 1
      },
-     "clarity": null,
+     "clarity": {
+      "sessions": 14,
+      "avg_scroll_depth": 50.9,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 1,
+      "active_ratio": 0.548,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {
@@ -1344777,7 +1344901,15 @@
       "sessions": 2,
       "engaged": 1
      },
-     "clarity": null,
+     "clarity": {
+      "sessions": 9,
+      "avg_scroll_depth": 35.7,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 1,
+      "active_ratio": 0.309,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {
@@ -1345150,7 +1345282,15 @@
       "Unassigned": 2
      },
      "entry": {},
-     "clarity": null,
+     "clarity": {
+      "sessions": 14,
+      "avg_scroll_depth": 45.1,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 2,
+      "active_ratio": 0.997,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {
@@ -1345316,7 +1345456,15 @@
       "sessions": 1,
       "engaged": 1
      },
-     "clarity": null,
+     "clarity": {
+      "sessions": 2,
+      "avg_scroll_depth": 12.5,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 0,
+      "active_ratio": 0.93,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {
@@ -1345501,7 +1345649,15 @@
       "sessions": 1,
       "engaged": 1
      },
-     "clarity": null,
+     "clarity": {
+      "sessions": 2,
+      "avg_scroll_depth": 62.5,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 0,
+      "active_ratio": 1.0,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {
@@ -1345873,7 +1346029,15 @@
       "Organic Social": 1
      },
      "entry": {},
-     "clarity": null,
+     "clarity": {
+      "sessions": 1,
+      "avg_scroll_depth": 32.0,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 0,
+      "active_ratio": 0.429,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {
@@ -1345908,11 +1346072,11 @@
    },
    "unattributed": {
     "ga4_unknown_exit_events": 0,
-    "clarity_unmatched_sessions": 0
+    "clarity_unmatched_sessions": 352
    }
   }
  },
- "built_at": "2026-12-25 11:38:54 KST",
+ "built_at": "2026-12-26 07:00:08 KST",
  "period": {
   "range": "2026-12-19 ~ 2026-12-25",
   "dates": [
@@ -1347761,26 +1347925,26 @@
      "engaged": 909
     },
     "clarity": {
-     "sessions": 1222,
+     "sessions": 1383,
      "avg_scroll_depth": 34.6,
-     "active_ratio": 0.757,
-     "dead_click_sessions": 63,
+     "active_ratio": 0.76,
+     "dead_click_sessions": 69,
      "rage_click_sessions": 0,
-     "quickback_sessions": 153,
+     "quickback_sessions": 180,
      "truncated": false
     },
     "sales": {
-     "orders": 53,
-     "units": 54,
-     "gross": 5677355,
-     "net": 5677355,
+     "orders": 59,
+     "units": 60,
+     "gross": 6211155,
+     "net": 6211155,
      "canceled_units": 0
     },
     "sample": "ok",
     "derived": {
-     "cvr": 0.0403,
-     "revenue_per_session": 4317,
-     "aov": 107120
+     "cvr": 0.0449,
+     "revenue_per_session": 4723,
+     "aov": 105274
     }
    },
    "76": {
@@ -1348971,12 +1349135,12 @@
      "engaged": 472
     },
     "clarity": {
-     "sessions": 915,
-     "avg_scroll_depth": 37.0,
-     "active_ratio": 0.67,
-     "dead_click_sessions": 21,
+     "sessions": 947,
+     "avg_scroll_depth": 37.1,
+     "active_ratio": 0.678,
+     "dead_click_sessions": 23,
      "rage_click_sessions": 0,
-     "quickback_sessions": 70,
+     "quickback_sessions": 73,
      "truncated": false
     },
     "sales": {
@@ -1350596,26 +1350760,26 @@
      "engaged": 257
     },
     "clarity": {
-     "sessions": 473,
-     "avg_scroll_depth": 35.5,
-     "active_ratio": 0.878,
-     "dead_click_sessions": 39,
-     "rage_click_sessions": 0,
-     "quickback_sessions": 91,
+     "sessions": 536,
+     "avg_scroll_depth": 36.0,
+     "active_ratio": 0.89,
+     "dead_click_sessions": 46,
+     "rage_click_sessions": 1,
+     "quickback_sessions": 113,
      "truncated": false
     },
     "sales": {
-     "orders": 37,
-     "units": 42,
-     "gross": 1842244,
-     "net": 1842244,
+     "orders": 42,
+     "units": 47,
+     "gross": 2033924,
+     "net": 2033924,
      "canceled_units": 0
     },
     "sample": "ok",
     "derived": {
-     "cvr": 0.059,
-     "revenue_per_session": 2938,
-     "aov": 49790
+     "cvr": 0.067,
+     "revenue_per_session": 3244,
+     "aov": 48427
     }
    },
    "40": {
@@ -1351557,12 +1351721,12 @@
      "engaged": 56
     },
     "clarity": {
-     "sessions": 107,
-     "avg_scroll_depth": 41.4,
-     "active_ratio": 0.919,
-     "dead_click_sessions": 19,
+     "sessions": 123,
+     "avg_scroll_depth": 43.7,
+     "active_ratio": 0.924,
+     "dead_click_sessions": 20,
      "rage_click_sessions": 1,
-     "quickback_sessions": 12,
+     "quickback_sessions": 14,
      "truncated": false
     },
     "sales": {
@@ -1352553,12 +1352717,12 @@
      "engaged": 48
     },
     "clarity": {
-     "sessions": 95,
-     "avg_scroll_depth": 48.4,
-     "active_ratio": 0.815,
+     "sessions": 109,
+     "avg_scroll_depth": 48.7,
+     "active_ratio": 0.781,
      "dead_click_sessions": 4,
      "rage_click_sessions": 0,
-     "quickback_sessions": 14,
+     "quickback_sessions": 15,
      "truncated": false
     },
     "sales": {
@@ -1353606,12 +1353770,12 @@
      "engaged": 63
     },
     "clarity": {
-     "sessions": 129,
-     "avg_scroll_depth": 46.1,
-     "active_ratio": 0.791,
-     "dead_click_sessions": 6,
+     "sessions": 152,
+     "avg_scroll_depth": 44.5,
+     "active_ratio": 0.823,
+     "dead_click_sessions": 8,
      "rage_click_sessions": 0,
-     "quickback_sessions": 13,
+     "quickback_sessions": 15,
      "truncated": false
     },
     "sales": {
@@ -1354520,12 +1354684,12 @@
      "engaged": 38
     },
     "clarity": {
-     "sessions": 82,
-     "avg_scroll_depth": 47.2,
-     "active_ratio": 0.809,
+     "sessions": 91,
+     "avg_scroll_depth": 46.0,
+     "active_ratio": 0.76,
      "dead_click_sessions": 2,
      "rage_click_sessions": 0,
-     "quickback_sessions": 9,
+     "quickback_sessions": 10,
      "truncated": false
     },
     "sales": {
@@ -1355678,26 +1355842,26 @@
      "engaged": 153
     },
     "clarity": {
-     "sessions": 293,
-     "avg_scroll_depth": 42.3,
-     "active_ratio": 0.935,
-     "dead_click_sessions": 39,
+     "sessions": 316,
+     "avg_scroll_depth": 42.0,
+     "active_ratio": 0.94,
+     "dead_click_sessions": 43,
      "rage_click_sessions": 2,
-     "quickback_sessions": 36,
+     "quickback_sessions": 40,
      "truncated": false
     },
     "sales": {
-     "orders": 16,
-     "units": 32,
-     "gross": 2297083,
-     "net": 2297083,
+     "orders": 17,
+     "units": 33,
+     "gross": 2364593,
+     "net": 2364593,
      "canceled_units": 0
     },
     "sample": "ok",
     "derived": {
-     "cvr": 0.0265,
-     "revenue_per_session": 3803,
-     "aov": 143568
+     "cvr": 0.0281,
+     "revenue_per_session": 3915,
+     "aov": 139094
     }
    },
    "84": {
@@ -1357123,9 +1357287,9 @@
      "engaged": 4
     },
     "clarity": {
-     "sessions": 45,
-     "avg_scroll_depth": 54.2,
-     "active_ratio": 0.934,
+     "sessions": 47,
+     "avg_scroll_depth": 55.3,
+     "active_ratio": 0.937,
      "dead_click_sessions": 5,
      "rage_click_sessions": 0,
      "quickback_sessions": 5,
@@ -1358229,12 +1358393,12 @@
      "engaged": 34
     },
     "clarity": {
-     "sessions": 72,
-     "avg_scroll_depth": 48.1,
-     "active_ratio": 0.984,
+     "sessions": 86,
+     "avg_scroll_depth": 47.6,
+     "active_ratio": 0.986,
      "dead_click_sessions": 3,
      "rage_click_sessions": 0,
-     "quickback_sessions": 10,
+     "quickback_sessions": 12,
      "truncated": false
     },
     "sales": {
@@ -1358956,10 +1359120,10 @@
      "engaged": 54
     },
     "clarity": {
-     "sessions": 66,
-     "avg_scroll_depth": 47.1,
-     "active_ratio": 0.73,
-     "dead_click_sessions": 3,
+     "sessions": 74,
+     "avg_scroll_depth": 47.4,
+     "active_ratio": 0.749,
+     "dead_click_sessions": 4,
      "rage_click_sessions": 0,
      "quickback_sessions": 4,
      "truncated": false
@@ -1359447,9 +1359611,9 @@
      "engaged": 14
     },
     "clarity": {
-     "sessions": 20,
-     "avg_scroll_depth": 28.3,
-     "active_ratio": 0.896,
+     "sessions": 22,
+     "avg_scroll_depth": 26.9,
+     "active_ratio": 0.899,
      "dead_click_sessions": 0,
      "rage_click_sessions": 0,
      "quickback_sessions": 0,
@@ -1360421,9 +1360585,9 @@
      "engaged": 15
     },
     "clarity": {
-     "sessions": 27,
-     "avg_scroll_depth": 48.2,
-     "active_ratio": 0.855,
+     "sessions": 33,
+     "avg_scroll_depth": 50.3,
+     "active_ratio": 0.847,
      "dead_click_sessions": 1,
      "rage_click_sessions": 0,
      "quickback_sessions": 2,
@@ -1361251,9 +1361415,9 @@
      "engaged": 17
     },
     "clarity": {
-     "sessions": 38,
-     "avg_scroll_depth": 14.3,
-     "active_ratio": 0.965,
+     "sessions": 43,
+     "avg_scroll_depth": 16.7,
+     "active_ratio": 0.969,
      "dead_click_sessions": 2,
      "rage_click_sessions": 0,
      "quickback_sessions": 2,
@@ -1361812,8 +1361976,8 @@
      "engaged": 9
     },
     "clarity": {
-     "sessions": 15,
-     "avg_scroll_depth": 48.0,
+     "sessions": 16,
+     "avg_scroll_depth": 48.5,
      "active_ratio": 0.996,
      "dead_click_sessions": 0,
      "rage_click_sessions": 0,
@@ -1363039,12 +1363203,12 @@
      "engaged": 37
     },
     "clarity": {
-     "sessions": 62,
-     "avg_scroll_depth": 27.1,
-     "active_ratio": 0.874,
+     "sessions": 71,
+     "avg_scroll_depth": 28.1,
+     "active_ratio": 0.887,
      "dead_click_sessions": 1,
      "rage_click_sessions": 0,
-     "quickback_sessions": 8,
+     "quickback_sessions": 10,
      "truncated": false
     },
     "sales": {
@@ -1364026,12 +1364190,12 @@
      "engaged": 1
     },
     "clarity": {
-     "sessions": 6,
-     "avg_scroll_depth": 58.2,
+     "sessions": 10,
+     "avg_scroll_depth": 43.0,
      "active_ratio": 1.0,
      "dead_click_sessions": 0,
      "rage_click_sessions": 0,
-     "quickback_sessions": 0,
+     "quickback_sessions": 1,
      "truncated": false
     },
     "sales": {
@@ -1365032,9 +1365196,9 @@
      "engaged": 2
     },
     "clarity": {
-     "sessions": 14,
-     "avg_scroll_depth": 57.6,
-     "active_ratio": 1.0,
+     "sessions": 15,
+     "avg_scroll_depth": 55.9,
+     "active_ratio": 0.962,
      "dead_click_sessions": 0,
      "rage_click_sessions": 0,
      "quickback_sessions": 2,
@@ -1365511,9 +1365675,9 @@
      "engaged": 9
     },
     "clarity": {
-     "sessions": 12,
-     "avg_scroll_depth": 34.2,
-     "active_ratio": 0.758,
+     "sessions": 14,
+     "avg_scroll_depth": 38.2,
+     "active_ratio": 0.792,
      "dead_click_sessions": 0,
      "rage_click_sessions": 0,
      "quickback_sessions": 1,
@@ -1365532,11 +1365696,11 @@
    "ga4": {
     "last": "2026-12-25",
     "stale_days": 0,
-    "raw_gap": 0,
+    "raw_gap": 1,
     "normal_lag": 1
    },
    "clarity": {
-    "last": "2026-12-24",
+    "last": "2026-12-25",
     "stale_days": 0,
     "raw_gap": 1,
     "normal_lag": 1
@@ -1365544,13 +1365708,13 @@
    "cafe24": {
     "last": "2026-12-25",
     "stale_days": 0,
-    "raw_gap": 0,
+    "raw_gap": 1,
     "normal_lag": 1
    }
   },
   "unattributed": {
    "ga4_unknown_exit_events": 0,
-   "clarity_unmatched_sessions": 3371
+   "clarity_unmatched_sessions": 3723
   }
  }
 }
