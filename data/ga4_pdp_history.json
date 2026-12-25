@@ -414206,96 +414206,100 @@
       }
      },
      "by_channel": {
-      "Unassigned": {
-       "exit_hist": {
-        "0": 65,
-        "17": 8,
-        "1": 2,
-        "4": 2,
-        "9": 2,
-        "11": 1,
-        "15": 1,
-        "16": 1
-       },
-       "exits": 82
-      },
       "Organic Social": {
        "exit_hist": {
-        "0": 58,
-        "1": 2,
+        "0": 61,
+        "1": 3,
         "8": 2,
         "13": 2,
+        "17": 2,
         "4": 1,
         "7": 1,
         "9": 1,
         "11": 1,
         "12": 1,
         "14": 1,
+        "15": 1
+       },
+       "exits": 77
+      },
+      "Unassigned": {
+       "exit_hist": {
+        "0": 49,
         "15": 1,
         "17": 1
        },
-       "exits": 72
+       "exits": 51
       },
-      "Cross-network": {
+      "Organic Shopping": {
        "exit_hist": {
-        "0": 25,
-        "17": 4,
-        "1": 1,
+        "0": 22,
+        "17": 5,
+        "1": 2,
         "8": 1,
         "14": 1,
         "15": 1
        },
-       "exits": 33
-      },
-      "Organic Search": {
-       "exit_hist": {
-        "0": 10,
-        "12": 1
-       },
-       "exits": 11
+       "exits": 32
       },
       "Referral": {
        "exit_hist": {
-        "0": 9
+        "0": 16,
+        "1": 1,
+        "4": 1,
+        "9": 1
        },
-       "exits": 9
+       "exits": 19
       },
-      "Direct": {
+      "Organic Search": {
        "exit_hist": {
-        "0": 6,
-        "4": 1
+        "0": 11,
+        "17": 2,
+        "12": 1
        },
-       "exits": 7
+       "exits": 14
       },
       "Paid Search": {
        "exit_hist": {
-        "0": 6,
-        "17": 3,
+        "0": 10,
+        "17": 5,
         "3": 2,
-        "1": 1
+        "1": 1,
+        "4": 1,
+        "9": 1,
+        "11": 1,
+        "16": 1
        },
-       "exits": 12
+       "exits": 22
       },
-      "Organic Shopping": {
+      "Direct": {
        "exit_hist": {
-        "1": 1
+        "0": 8,
+        "4": 1,
+        "17": 1
        },
-       "exits": 1
+       "exits": 10
+      },
+      "Organic Video": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
       }
      },
      "entry": {
-      "sessions": 153,
+      "sessions": 144,
       "engaged": 144
      },
      "channels": {
-      "Unassigned": 82,
-      "Organic Social": 72,
-      "Cross-network": 33,
-      "Paid Search": 12,
-      "Organic Search": 11,
-      "Referral": 9,
-      "Direct": 7,
-      "Organic Shopping": 1
+      "Organic Social": 77,
+      "Unassigned": 51,
+      "Organic Shopping": 32,
+      "Paid Search": 22,
+      "Referral": 19,
+      "Organic Search": 14,
+      "Direct": 10,
+      "Organic Video": 2
      }
     },
     "28": {
@@ -414591,23 +414595,24 @@
       }
      },
      "by_channel": {
-      "Cross-network": {
+      "Organic Shopping": {
        "exit_hist": {
-        "0": 21,
-        "16": 4,
+        "0": 24,
+        "16": 5,
         "1": 2,
-        "11": 2,
+        "11": 1,
+        "13": 1,
         "14": 1
        },
-       "exits": 30
+       "exits": 34
       },
       "Paid Search": {
        "exit_hist": {
-        "0": 12,
+        "0": 16,
         "1": 1,
         "16": 1
        },
-       "exits": 14
+       "exits": 18
       },
       "Direct": {
        "exit_hist": {
@@ -414618,39 +414623,32 @@
       },
       "Organic Search": {
        "exit_hist": {
-        "0": 10,
+        "0": 11,
         "16": 1
        },
-       "exits": 11
-      },
-      "Unassigned": {
-       "exit_hist": {
-        "0": 10,
-        "16": 1
-       },
-       "exits": 11
+       "exits": 12
       },
       "Organic Social": {
        "exit_hist": {
-        "0": 6,
+        "0": 8,
         "9": 1,
         "10": 1,
         "12": 1,
         "16": 1
        },
-       "exits": 10
+       "exits": 12
       },
-      "Organic Shopping": {
+      "Organic Video": {
        "exit_hist": {
-        "0": 4,
+        "0": 3,
+        "11": 1,
         "16": 1
        },
        "exits": 5
       },
-      "Organic Video": {
+      "Unassigned": {
        "exit_hist": {
-        "0": 1,
-        "13": 1
+        "0": 2
        },
        "exits": 2
       },
@@ -414666,14 +414664,13 @@
       "engaged": 40
      },
      "channels": {
-      "Cross-network": 30,
-      "Paid Search": 14,
+      "Organic Shopping": 34,
+      "Paid Search": 18,
       "Direct": 12,
-      "Organic Search": 11,
-      "Unassigned": 11,
-      "Organic Social": 10,
-      "Organic Shopping": 5,
-      "Organic Video": 2,
+      "Organic Search": 12,
+      "Organic Social": 12,
+      "Organic Video": 5,
+      "Unassigned": 2,
       "Referral": 1
      }
     },
@@ -414863,13 +414860,13 @@
      "by_channel": {
       "Paid Search": {
        "exit_hist": {
-        "0": 19,
+        "0": 20,
         "1": 2,
         "20": 2,
         "21": 1,
         "22": 1
        },
-       "exits": 25
+       "exits": 26
       },
       "Organic Search": {
        "exit_hist": {
@@ -414887,27 +414884,35 @@
        },
        "exits": 17
       },
-      "Cross-network": {
+      "Organic Shopping": {
        "exit_hist": {
         "0": 9,
-        "7": 3,
         "22": 2,
         "2": 1,
         "3": 1,
+        "7": 1,
         "8": 1
        },
-       "exits": 17
-      },
-      "Unassigned": {
-       "exit_hist": {
-        "0": 4
-       },
-       "exits": 4
+       "exits": 15
       },
       "Direct": {
        "exit_hist": {
         "0": 3,
         "13": 1
+       },
+       "exits": 4
+      },
+      "Unassigned": {
+       "exit_hist": {
+        "0": 3
+       },
+       "exits": 3
+      },
+      "Organic Video": {
+       "exit_hist": {
+        "7": 2,
+        "0": 1,
+        "22": 1
        },
        "exits": 4
       },
@@ -414917,13 +414922,6 @@
         "20": 1
        },
        "exits": 3
-      },
-      "Organic Shopping": {
-       "exit_hist": {
-        "0": 1,
-        "22": 1
-       },
-       "exits": 2
       }
      },
      "entry": {
@@ -414931,14 +414929,14 @@
       "engaged": 11
      },
      "channels": {
-      "Paid Search": 25,
-      "Cross-network": 17,
+      "Paid Search": 26,
       "Organic Social": 17,
       "Organic Search": 15,
+      "Organic Shopping": 15,
       "Direct": 4,
-      "Unassigned": 4,
+      "Organic Video": 4,
       "Referral": 3,
-      "Organic Shopping": 2
+      "Unassigned": 3
      }
     },
     "44": {
@@ -415111,52 +415109,47 @@
      "by_channel": {
       "Organic Search": {
        "exit_hist": {
-        "0": 13,
-        "1": 1,
-        "11": 1
+        "0": 15,
+        "1": 5,
+        "3": 2,
+        "11": 1,
+        "14": 1
        },
-       "exits": 15
+       "exits": 24
       },
-      "Cross-network": {
+      "Organic Shopping": {
        "exit_hist": {
         "0": 9,
-        "13": 2,
         "14": 2,
         "5": 1,
         "8": 1,
-        "9": 1
+        "9": 1,
+        "13": 1
        },
-       "exits": 16
-      },
-      "Unassigned": {
-       "exit_hist": {
-        "1": 5,
-        "0": 4,
-        "3": 2,
-        "14": 1
-       },
-       "exits": 12
+       "exits": 15
       },
       "Direct": {
        "exit_hist": {
-        "0": 4
+        "0": 6
        },
-       "exits": 4
+       "exits": 6
       },
       "Organic Video": {
        "exit_hist": {
-        "0": 1
+        "0": 1,
+        "13": 1
        },
-       "exits": 1
+       "exits": 2
       },
       "Paid Search": {
        "exit_hist": {
         "0": 1,
+        "1": 1,
         "3": 1,
         "7": 1,
         "14": 1
        },
-       "exits": 4
+       "exits": 5
       }
      },
      "entry": {
@@ -415164,12 +415157,11 @@
       "engaged": 10
      },
      "channels": {
-      "Cross-network": 16,
-      "Organic Search": 15,
-      "Unassigned": 12,
-      "Direct": 4,
-      "Paid Search": 4,
-      "Organic Video": 1
+      "Organic Search": 24,
+      "Organic Shopping": 15,
+      "Direct": 6,
+      "Paid Search": 5,
+      "Organic Video": 2
      }
     },
     "31": {
@@ -415406,27 +415398,23 @@
       }
      },
      "by_channel": {
-      "Cross-network": {
+      "Organic Shopping": {
        "exit_hist": {
-        "0": 8,
-        "24": 2
+        "0": 10,
+        "24": 2,
+        "25": 2,
+        "3": 1
        },
-       "exits": 10
+       "exits": 15
       },
       "Direct": {
        "exit_hist": {
         "0": 3,
         "1": 1,
-        "3": 1
+        "3": 1,
+        "21": 1
        },
-       "exits": 5
-      },
-      "Organic Shopping": {
-       "exit_hist": {
-        "0": 2,
-        "25": 1
-       },
-       "exits": 3
+       "exits": 6
       },
       "Organic Social": {
        "exit_hist": {
@@ -415434,26 +415422,30 @@
        },
        "exits": 2
       },
-      "Unassigned": {
+      "Organic Search": {
        "exit_hist": {
-        "0": 2,
-        "25": 2,
-        "3": 1,
-        "15": 1,
-        "21": 1
+        "0": 1,
+        "15": 1
        },
-       "exits": 7
+       "exits": 2
       },
       "Paid Search": {
        "exit_hist": {
         "0": 1,
-        "6": 1
+        "6": 1,
+        "25": 1
        },
-       "exits": 2
+       "exits": 3
       },
       "Referral": {
        "exit_hist": {
         "25": 1
+       },
+       "exits": 1
+      },
+      "Unassigned": {
+       "exit_hist": {
+        "0": 1
        },
        "exits": 1
       }
@@ -415463,13 +415455,13 @@
       "engaged": 16
      },
      "channels": {
-      "Cross-network": 10,
-      "Unassigned": 7,
-      "Direct": 5,
-      "Organic Shopping": 3,
+      "Organic Shopping": 15,
+      "Direct": 6,
+      "Paid Search": 3,
+      "Organic Search": 2,
       "Organic Social": 2,
-      "Paid Search": 2,
-      "Referral": 1
+      "Referral": 1,
+      "Unassigned": 1
      }
     },
     "55": {
@@ -415601,20 +415593,15 @@
       }
      },
      "by_channel": {
-      "Cross-network": {
+      "Organic Shopping": {
        "exit_hist": {
-        "0": 4,
+        "0": 7,
         "29": 2,
-        "2": 1
-       },
-       "exits": 7
-      },
-      "Organic Video": {
-       "exit_hist": {
-        "0": 2,
+        "2": 1,
+        "3": 1,
         "9": 1
        },
-       "exits": 3
+       "exits": 12
       },
       "Paid Search": {
        "exit_hist": {
@@ -415622,25 +415609,28 @@
        },
        "exits": 2
       },
+      "Referral": {
+       "exit_hist": {
+        "1": 2
+       },
+       "exits": 2
+      },
       "Unassigned": {
        "exit_hist": {
-        "1": 2,
-        "0": 1,
-        "3": 1,
         "26": 1
        },
-       "exits": 5
+       "exits": 1
       }
      },
      "entry": {
-      "sessions": 8,
+      "sessions": 7,
       "engaged": 7
      },
      "channels": {
-      "Cross-network": 7,
-      "Unassigned": 5,
-      "Organic Video": 3,
-      "Paid Search": 2
+      "Organic Shopping": 12,
+      "Paid Search": 2,
+      "Referral": 2,
+      "Unassigned": 1
      }
     },
     "40": {
@@ -415775,45 +415765,32 @@
      "by_channel": {
       "Direct": {
        "exit_hist": {
-        "0": 5
+        "0": 5,
+        "8": 1
        },
-       "exits": 5
+       "exits": 6
       },
       "Organic Shopping": {
        "exit_hist": {
-        "0": 2,
-        "12": 2
+        "0": 4,
+        "12": 3,
+        "9": 1
        },
-       "exits": 4
+       "exits": 8
       },
       "Paid Search": {
        "exit_hist": {
         "0": 2,
+        "11": 1,
         "12": 1
        },
-       "exits": 3
-      },
-      "Cross-network": {
-       "exit_hist": {
-        "0": 1,
-        "9": 1,
-        "12": 1
-       },
-       "exits": 3
+       "exits": 4
       },
       "Referral": {
        "exit_hist": {
         "12": 1
        },
        "exits": 1
-      },
-      "Unassigned": {
-       "exit_hist": {
-        "0": 1,
-        "8": 1,
-        "11": 1
-       },
-       "exits": 3
       }
      },
      "entry": {
@@ -415821,11 +415798,9 @@
       "engaged": 3
      },
      "channels": {
-      "Direct": 5,
-      "Organic Shopping": 4,
-      "Cross-network": 3,
-      "Paid Search": 3,
-      "Unassigned": 3,
+      "Organic Shopping": 8,
+      "Direct": 6,
+      "Paid Search": 4,
       "Referral": 1
      }
     },
@@ -415969,13 +415944,13 @@
        },
        "exits": 5
       },
-      "Cross-network": {
+      "Organic Shopping": {
        "exit_hist": {
-        "0": 3,
+        "0": 2,
         "4": 1,
         "19": 1
        },
-       "exits": 5
+       "exits": 4
       },
       "Paid Search": {
        "exit_hist": {
@@ -415983,37 +415958,38 @@
        },
        "exits": 2
       },
-      "Organic Search": {
+      "Direct": {
        "exit_hist": {
-        "13": 1
+        "0": 1
        },
        "exits": 1
+      },
+      "Organic Search": {
+       "exit_hist": {
+        "0": 1,
+        "13": 1,
+        "14": 1,
+        "21": 1
+       },
+       "exits": 4
       },
       "Organic Social": {
        "exit_hist": {
         "0": 1
        },
        "exits": 1
-      },
-      "Unassigned": {
-       "exit_hist": {
-        "0": 1,
-        "14": 1,
-        "21": 1
-       },
-       "exits": 3
       }
      },
      "entry": {
-      "sessions": 2,
+      "sessions": 1,
       "engaged": 1
      },
      "channels": {
-      "Cross-network": 5,
       "Referral": 5,
-      "Unassigned": 3,
+      "Organic Search": 4,
+      "Organic Shopping": 4,
       "Paid Search": 2,
-      "Organic Search": 1,
+      "Direct": 1,
       "Organic Social": 1
      }
     },
@@ -416108,22 +416084,22 @@
        },
        "exits": 4
       },
-      "Cross-network": {
+      "Organic Shopping": {
        "exit_hist": {
         "0": 1,
         "9": 1
        },
        "exits": 2
       },
-      "Referral": {
+      "Paid Search": {
        "exit_hist": {
-        "0": 1
+        "5": 1
        },
        "exits": 1
       },
-      "Unassigned": {
+      "Referral": {
        "exit_hist": {
-        "5": 1
+        "0": 1
        },
        "exits": 1
       }
@@ -416134,9 +416110,9 @@
      },
      "channels": {
       "Organic Social": 4,
-      "Cross-network": 2,
-      "Referral": 1,
-      "Unassigned": 1
+      "Organic Shopping": 2,
+      "Paid Search": 1,
+      "Referral": 1
      }
     },
     "87": {
@@ -416280,7 +416256,7 @@
       }
      },
      "by_channel": {
-      "Cross-network": {
+      "Organic Shopping": {
        "exit_hist": {
         "0": 2,
         "1": 1,
@@ -416291,9 +416267,10 @@
       },
       "Direct": {
        "exit_hist": {
-        "0": 1
+        "0": 1,
+        "21": 1
        },
-       "exits": 1
+       "exits": 2
       },
       "Paid Search": {
        "exit_hist": {
@@ -416308,12 +416285,6 @@
         "20": 1
        },
        "exits": 1
-      },
-      "Unassigned": {
-       "exit_hist": {
-        "21": 1
-       },
-       "exits": 1
       }
      },
      "entry": {
@@ -416321,11 +416292,10 @@
       "engaged": 4
      },
      "channels": {
-      "Cross-network": 5,
+      "Organic Shopping": 5,
       "Paid Search": 3,
-      "Direct": 1,
-      "Referral": 1,
-      "Unassigned": 1
+      "Direct": 2,
+      "Referral": 1
      }
     },
     "32": {
@@ -416497,43 +416467,32 @@
      "by_channel": {
       "Organic Shopping": {
        "exit_hist": {
-        "0": 3,
+        "0": 4,
         "5": 1,
         "23": 1
        },
-       "exits": 5
+       "exits": 6
       },
-      "Unassigned": {
+      "Direct": {
        "exit_hist": {
-        "0": 3,
+        "0": 2,
+        "1": 1,
         "24": 1
        },
        "exits": 4
       },
-      "Cross-network": {
+      "Paid Search": {
        "exit_hist": {
-        "0": 1
+        "0": 2,
+        "24": 1
        },
-       "exits": 1
-      },
-      "Direct": {
-       "exit_hist": {
-        "1": 1
-       },
-       "exits": 1
+       "exits": 3
       },
       "Organic Social": {
        "exit_hist": {
         "0": 1
        },
        "exits": 1
-      },
-      "Paid Search": {
-       "exit_hist": {
-        "0": 1,
-        "24": 1
-       },
-       "exits": 2
       },
       "Referral": {
        "exit_hist": {
@@ -416547,11 +416506,9 @@
       "engaged": 4
      },
      "channels": {
-      "Organic Shopping": 5,
-      "Unassigned": 4,
-      "Paid Search": 2,
-      "Cross-network": 1,
-      "Direct": 1,
+      "Organic Shopping": 6,
+      "Direct": 4,
+      "Paid Search": 3,
       "Organic Social": 1,
       "Referral": 1
      }
@@ -416932,7 +416889,7 @@
       }
      },
      "by_channel": {
-      "Cross-network": {
+      "Organic Shopping": {
        "exit_hist": {
         "0": 2
        },
@@ -416944,15 +416901,15 @@
        },
        "exits": 1
       },
-      "Referral": {
+      "Organic Search": {
        "exit_hist": {
-        "0": 1
+        "5": 1
        },
        "exits": 1
       },
-      "Unassigned": {
+      "Referral": {
        "exit_hist": {
-        "5": 1
+        "0": 1
        },
        "exits": 1
       }
@@ -416962,10 +416919,10 @@
       "engaged": 2
      },
      "channels": {
-      "Cross-network": 2,
+      "Organic Shopping": 2,
       "Direct": 1,
-      "Referral": 1,
-      "Unassigned": 1
+      "Organic Search": 1,
+      "Referral": 1
      }
     },
     "49": {
@@ -417271,7 +417228,7 @@
       }
      },
      "by_channel": {
-      "Cross-network": {
+      "Organic Shopping": {
        "exit_hist": {
         "22": 1
        },
@@ -417285,7 +417242,7 @@
       }
      },
      "channels": {
-      "Cross-network": 1,
+      "Organic Shopping": 1,
       "Referral": 1
      }
     },
@@ -417342,13 +417299,13 @@
        },
        "exits": 2
       },
-      "Unassigned": {
+      "Organic Social": {
        "exit_hist": {
         "0": 2
        },
        "exits": 2
       },
-      "Organic Social": {
+      "Paid Search": {
        "exit_hist": {
         "0": 1
        },
@@ -417361,8 +417318,8 @@
      },
      "channels": {
       "Organic Search": 2,
-      "Unassigned": 2,
-      "Organic Social": 1
+      "Organic Social": 2,
+      "Paid Search": 1
      }
     },
     "48": {
@@ -417493,7 +417450,7 @@
        },
        "exits": 1
       },
-      "Unassigned": {
+      "Referral": {
        "exit_hist": {
         "0": 1
        },
@@ -417506,7 +417463,7 @@
      },
      "channels": {
       "Organic Social": 1,
-      "Unassigned": 1
+      "Referral": 1
      }
     }
    },
@@ -417521,68 +417478,73 @@
      "devices": {
       "mobile": {
        "section_reach": {
-        "1": 6,
-        "2": 6,
-        "3": 6,
-        "4": 6,
-        "5": 6,
-        "6": 6,
-        "7": 6,
-        "8": 6,
-        "9": 6,
-        "10": 5,
-        "11": 4,
-        "12": 4,
-        "13": 4,
-        "14": 3,
-        "15": 3,
-        "16": 3,
-        "17": 3
+        "1": 17,
+        "2": 17,
+        "3": 17,
+        "4": 17,
+        "5": 17,
+        "6": 17,
+        "7": 17,
+        "8": 17,
+        "9": 17,
+        "10": 14,
+        "11": 13,
+        "12": 13,
+        "13": 13,
+        "16": 13,
+        "17": 13,
+        "14": 12,
+        "15": 12
        },
        "exit_hist": {
-        "0": 19,
-        "17": 3,
-        "9": 1,
+        "0": 42,
+        "17": 11,
+        "9": 2,
         "10": 1,
         "13": 1
        },
        "events": {
-        "pdp_section": 83,
-        "pdp_exit": 25,
-        "pdp_scroll": 25,
-        "pdp_cta_view": 8,
-        "pdp_cta_click": 3,
-        "pdp_review": 3
+        "pdp_section": 256,
+        "pdp_scroll": 85,
+        "pdp_exit": 57,
+        "pdp_cta_view": 26,
+        "pdp_cta_click": 15,
+        "pdp_review": 13
        },
-       "exit_events": 25,
-       "sum_seconds": 676,
+       "exit_events": 57,
+       "sum_seconds": 2124,
        "sum_bounce_3s": 0,
-       "sum_saw_cta": 7,
+       "sum_saw_cta": 22,
        "sum_saw_review": 0,
        "sum_clicked_cart": 0,
        "sum_clicked_buy": 0,
        "zone_clicks": {
-        "옵션선택": 5,
+        "옵션선택": 15,
+        "정기배송선택": 10,
+        "바로구매": 7,
+        "쿠폰": 5,
         "상단메뉴": 4,
-        "바로구매": 2,
-        "정기배송선택": 2,
-        "쿠폰": 2,
-        "리뷰": 1,
+        "리뷰": 3,
         "상세이미지": 1
        },
        "zone_buys": {
-        "상단메뉴": 1
+        "바로구매": 1,
+        "상단메뉴": 1,
+        "옵션선택": 1,
+        "정기배송선택": 1,
+        "쿠폰": 1
        },
        "buyer_depth": {
-        "0": 1
+        "0": 1,
+        "17": 1
        },
        "scroll_reach": {
-        "10": 6,
-        "25": 6,
-        "50": 4,
-        "100": 3,
-        "75": 3,
-        "90": 3
+        "10": 17,
+        "25": 17,
+        "100": 13,
+        "50": 13,
+        "90": 13,
+        "75": 12
        }
       },
       "tablet": {
@@ -417622,8 +417584,8 @@
        "sum_clicked_cart": 0,
        "sum_clicked_buy": 0,
        "zone_clicks": {
-        "리뷰": 1,
-        "옵션선택": 1
+        "옵션선택": 2,
+        "리뷰": 1
        },
        "scroll_reach": {
         "10": 1,
@@ -417639,25 +417601,38 @@
      "by_source": {
       "img_부담이었는데_베지셀": {
        "exit_hist": {
-        "0": 7,
-        "13": 1,
-        "17": 1
+        "0": 13,
+        "17": 5,
+        "9": 1,
+        "13": 1
        },
-       "exits": 9
-      },
-      "img_찌고갈았_베지셀": {
-       "exit_hist": {
-        "0": 5,
-        "17": 1
-       },
-       "exits": 6
+       "exits": 20
       },
       "_비광고": {
        "exit_hist": {
-        "17": 2,
-        "0": 1
+        "0": 8,
+        "17": 3
        },
-       "exits": 3
+       "exits": 11
+      },
+      "img_찌고갈았_베지셀": {
+       "exit_hist": {
+        "0": 6,
+        "17": 2
+       },
+       "exits": 8
+      },
+      "gif_생야채부담_베지셀": {
+       "exit_hist": {
+        "0": 5
+       },
+       "exits": 5
+      },
+      "img_클릭하세요_베지셀": {
+       "exit_hist": {
+        "0": 4
+       },
+       "exits": 4
       },
       "YT3-OYtI2zMcXh3rRCO3LsYcjggHf_N2Oi8_0ni6JVS9IlF0SGM3QYKKLHbRPnHy9fDpBIEpFhGXZk949XX9ddUYqZMQ53IhuBdg": {
        "exit_hist": {
@@ -417671,6 +417646,18 @@
        },
        "exits": 2
       },
+      "YT3-4RdhurDCz40zNYvUH43DTs05TKgmoEsV48QHLK5OPFkvgs-0vBCuBdCBHImRc38D_Al82eD1BsyqcGtGjZ2tkxc-SFoDAtQ": {
+       "exit_hist": {
+        "17": 1
+       },
+       "exits": 1
+      },
+      "YT3-BPRBrz0yqZ_HEF24WyufzyAg2Lz6HSnfEOSIISWik-4N_AOZ6zKY0obpMlY-lcOOEoomXRn4dQmV392jAEcJzyY4vPwimoGR": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
       "YT3-Spc9jeOpjnxDIF-BTRhiq7vvZ5VQFbd3rBqARIAXbOYKbHcnazF_9jhTCnaGGWvYzdaQhmNcl7jb12VXwbtyKOaz2s-j9t3d": {
        "exit_hist": {
         "9": 1
@@ -417683,9 +417670,9 @@
        },
        "exits": 1
       },
-      "gif_생야채부담_베지셀": {
+      "YT3-_hrXtHxw5BFrG1iJ-0ndfnMIEOfiANybrKcoZLEIRrCWBx7hqy_y1Bd9dKYoQAVdK1CNKEiKHuKorWAE59LnpMXgnTNhyuZk": {
        "exit_hist": {
-        "0": 1
+        "17": 1
        },
        "exits": 1
       },
@@ -417699,34 +417686,36 @@
      "by_channel": {
       "Organic Social": {
        "exit_hist": {
-        "0": 11,
-        "17": 3,
+        "0": 21,
+        "17": 7,
+        "9": 1,
         "13": 1
        },
-       "exits": 15
-      },
-      "Cross-network": {
-       "exit_hist": {
-        "0": 4,
-        "9": 1,
-        "10": 1,
-        "17": 1
-       },
-       "exits": 7
+       "exits": 30
       },
       "Unassigned": {
        "exit_hist": {
-        "0": 2
+        "0": 12,
+        "17": 2
        },
-       "exits": 2
+       "exits": 14
       },
-      "Direct": {
+      "Cross-network": {
        "exit_hist": {
-        "0": 1
+        "0": 5,
+        "17": 3,
+        "9": 1,
+        "10": 1
        },
-       "exits": 1
+       "exits": 10
       },
       "Referral": {
+       "exit_hist": {
+        "0": 3
+       },
+       "exits": 3
+      },
+      "Direct": {
        "exit_hist": {
         "0": 1
        },
@@ -417734,15 +417723,141 @@
       }
      },
      "entry": {
-      "sessions": 20,
-      "engaged": 20
+      "sessions": 45,
+      "engaged": 44
      },
      "channels": {
-      "Organic Social": 15,
-      "Cross-network": 7,
-      "Unassigned": 2,
-      "Direct": 1,
-      "Referral": 1
+      "Organic Social": 30,
+      "Unassigned": 14,
+      "Cross-network": 10,
+      "Referral": 3,
+      "Direct": 1
+     }
+    },
+    "76": {
+     "name": "자연하 숨촉촉 365",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 8,
+        "3": 7,
+        "2": 6,
+        "4": 6,
+        "5": 6,
+        "6": 6,
+        "7": 6,
+        "8": 6,
+        "9": 6,
+        "10": 6,
+        "11": 6,
+        "12": 6,
+        "14": 4,
+        "15": 4,
+        "16": 4,
+        "21": 4,
+        "22": 4,
+        "13": 3,
+        "17": 3,
+        "18": 3,
+        "19": 3,
+        "20": 3
+       },
+       "exit_hist": {
+        "0": 6,
+        "22": 2,
+        "1": 1,
+        "3": 1,
+        "12": 1
+       },
+       "events": {
+        "pdp_section": 110,
+        "pdp_scroll": 29,
+        "pdp_exit": 11,
+        "pdp_cta_view": 9,
+        "pdp_review": 5,
+        "pdp_cta_click": 3
+       },
+       "exit_events": 11,
+       "sum_seconds": 383,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 6,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "바로구매": 1,
+        "상세이미지": 1,
+        "상품문의": 1,
+        "옵션선택": 1,
+        "장바구니": 1
+       },
+       "scroll_reach": {
+        "10": 7,
+        "25": 6,
+        "100": 4,
+        "50": 4,
+        "75": 4,
+        "90": 4
+       }
+      }
+     },
+     "section_total": 22,
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "0": 5,
+        "22": 2,
+        "1": 1,
+        "3": 1,
+        "12": 1
+       },
+       "exits": 10
+      },
+      "gif_생야채부담_베지셀": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      }
+     },
+     "by_channel": {
+      "Organic Social": {
+       "exit_hist": {
+        "0": 5
+       },
+       "exits": 5
+      },
+      "Cross-network": {
+       "exit_hist": {
+        "0": 1,
+        "1": 1,
+        "12": 1,
+        "22": 1
+       },
+       "exits": 4
+      },
+      "Referral": {
+       "exit_hist": {
+        "22": 1
+       },
+       "exits": 1
+      },
+      "Unassigned": {
+       "exit_hist": {
+        "3": 1
+       },
+       "exits": 1
+      }
+     },
+     "entry": {
+      "sessions": 1,
+      "engaged": 1
+     },
+     "channels": {
+      "Organic Social": 5,
+      "Cross-network": 4,
+      "Referral": 1,
+      "Unassigned": 1
      }
     },
     "28": {
@@ -417750,65 +417865,91 @@
      "devices": {
       "mobile": {
        "section_reach": {
-        "1": 3,
-        "2": 3,
-        "3": 3,
-        "4": 3,
-        "5": 3,
-        "6": 3,
-        "7": 3,
-        "8": 3,
-        "9": 3,
-        "10": 3,
-        "11": 3,
-        "12": 2,
-        "14": 2,
-        "16": 2,
-        "13": 1,
-        "15": 1
+        "1": 4,
+        "2": 4,
+        "3": 4,
+        "4": 4,
+        "5": 4,
+        "6": 4,
+        "7": 4,
+        "8": 4,
+        "9": 4,
+        "10": 4,
+        "11": 4,
+        "12": 3,
+        "14": 3,
+        "16": 3,
+        "13": 2,
+        "15": 2
        },
        "exit_hist": {
-        "0": 7,
-        "11": 1,
-        "16": 1
+        "0": 22,
+        "16": 2,
+        "11": 1
        },
        "events": {
-        "pdp_section": 41,
-        "pdp_scroll": 14,
-        "pdp_exit": 9,
-        "pdp_cta_view": 5,
-        "pdp_review": 1
+        "pdp_section": 57,
+        "pdp_exit": 25,
+        "pdp_scroll": 20,
+        "pdp_cta_view": 10,
+        "pdp_cta_click": 4,
+        "pdp_review": 3
        },
-       "exit_events": 9,
-       "sum_seconds": 375,
+       "exit_events": 25,
+       "sum_seconds": 831,
        "sum_bounce_3s": 0,
-       "sum_saw_cta": 4,
+       "sum_saw_cta": 8,
        "sum_saw_review": 0,
        "sum_clicked_cart": 0,
        "sum_clicked_buy": 0,
        "zone_clicks": {
-        "옵션선택": 2,
-        "쿠폰": 2,
+        "쿠폰": 7,
+        "옵션선택": 5,
+        "장바구니": 4,
+        "정기배송선택": 3,
+        "바로구매": 2,
         "리뷰": 1,
         "상단메뉴": 1
        },
+       "zone_buys": {
+        "바로구매": 1,
+        "옵션선택": 1,
+        "장바구니": 1,
+        "정기배송선택": 1,
+        "쿠폰": 1
+       },
+       "buyer_depth": {
+        "0": 1
+       },
        "scroll_reach": {
-        "10": 3,
-        "25": 3,
-        "50": 3,
-        "75": 2,
-        "90": 2,
-        "100": 1
+        "10": 4,
+        "25": 4,
+        "50": 4,
+        "75": 3,
+        "90": 3,
+        "100": 2
        }
       }
      },
      "section_total": 16,
      "by_source": {
+      "img_찌고갈았_베지셀": {
+       "exit_hist": {
+        "0": 7
+       },
+       "exits": 7
+      },
       "_비광고": {
        "exit_hist": {
-        "0": 2,
-        "11": 1,
-        "16": 1
+        "0": 5,
+        "16": 2,
+        "11": 1
+       },
+       "exits": 8
+      },
+      "img_부담이었는데_베지셀": {
+       "exit_hist": {
+        "0": 4
        },
        "exits": 4
       },
@@ -417824,6 +417965,12 @@
        },
        "exits": 2
       },
+      "YT3-iKZe4HxpLcvy0Ece_Gdbdgql3umlygXcjPj0OiUR8USFoP1Ns_wCqu9eF5NFd14nnzXdpNsUqwmpW8PAFg_TZMbNfquoGw": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
       "YT3-yiRZcjw4AchtlGnqbN8wuzYfEOgoeJanW7CrX6zz53dka77L8hUhpLfm3CevCP43VXsiGg4uDpOOlgRKlSxaZFNjfEmqXxE": {
        "exit_hist": {
         "0": 1
@@ -417832,11 +417979,24 @@
       }
      },
      "by_channel": {
+      "Unassigned": {
+       "exit_hist": {
+        "0": 9
+       },
+       "exits": 9
+      },
       "Cross-network": {
        "exit_hist": {
-        "0": 4
+        "0": 5
        },
-       "exits": 4
+       "exits": 5
+      },
+      "Organic Social": {
+       "exit_hist": {
+        "0": 5,
+        "16": 1
+       },
+       "exits": 6
       },
       "Organic Shopping": {
        "exit_hist": {
@@ -417858,108 +418018,103 @@
       }
      },
      "entry": {
-      "sessions": 5,
-      "engaged": 5
+      "sessions": 11,
+      "engaged": 10
      },
      "channels": {
-      "Cross-network": 4,
+      "Unassigned": 9,
+      "Organic Social": 6,
+      "Cross-network": 5,
       "Organic Shopping": 3,
       "Direct": 1,
       "Referral": 1
      }
     },
-    "76": {
-     "name": "자연하 숨촉촉 365",
+    "40": {
+     "name": "자연하 스텔라진",
      "devices": {
       "mobile": {
        "section_reach": {
-        "1": 3,
-        "2": 3,
-        "3": 3,
-        "4": 3,
-        "5": 3,
-        "6": 3,
-        "7": 3,
-        "8": 3,
-        "9": 3,
-        "10": 3,
-        "11": 3,
-        "12": 3,
-        "13": 2,
-        "14": 2,
-        "15": 2,
-        "16": 2,
-        "17": 2,
-        "18": 2,
-        "19": 2,
-        "20": 2,
-        "21": 2,
-        "22": 2
+        "9": 2,
+        "1": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "10": 1,
+        "11": 1,
+        "12": 1
        },
        "exit_hist": {
-        "0": 3,
-        "12": 1,
-        "22": 1
+        "0": 5,
+        "9": 1,
+        "12": 1
        },
        "events": {
-        "pdp_section": 56,
-        "pdp_scroll": 14,
-        "pdp_exit": 5,
-        "pdp_cta_view": 4,
+        "pdp_scroll": 12,
+        "pdp_section": 10,
+        "pdp_exit": 7,
+        "pdp_cta_view": 2,
         "pdp_review": 2
        },
-       "exit_events": 5,
-       "sum_seconds": 141,
+       "exit_events": 7,
+       "sum_seconds": 309,
        "sum_bounce_3s": 0,
-       "sum_saw_cta": 3,
+       "sum_saw_cta": 2,
        "sum_saw_review": 0,
        "sum_clicked_cart": 0,
        "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "리뷰": 2
+       },
        "scroll_reach": {
-        "10": 3,
-        "25": 3,
+        "10": 2,
         "100": 2,
+        "25": 2,
         "50": 2,
         "75": 2,
         "90": 2
        }
       }
      },
-     "section_total": 22,
+     "section_total": 12,
      "by_source": {
       "_비광고": {
        "exit_hist": {
-        "0": 3,
-        "12": 1,
-        "22": 1
+        "0": 5,
+        "9": 1
        },
-       "exits": 5
+       "exits": 6
+      },
+      "YT3-_hrHmjM6yHDrXwM1NPG7QHs_gOiVNeBn8QCrdviRYq9eVm_mNL2ptIa6BMW9pWpZRweH-KAmja6CzleG_NjWq15RwQtjNA": {
+       "exit_hist": {
+        "12": 1
+       },
+       "exits": 1
       }
      },
      "by_channel": {
-      "Organic Social": {
+      "Organic Shopping": {
        "exit_hist": {
-        "0": 3
+        "0": 5,
+        "9": 1
        },
-       "exits": 3
+       "exits": 6
       },
       "Cross-network": {
        "exit_hist": {
         "12": 1
        },
        "exits": 1
-      },
-      "Referral": {
-       "exit_hist": {
-        "22": 1
-       },
-       "exits": 1
       }
      },
+     "entry": {
+      "sessions": 2,
+      "engaged": 2
+     },
      "channels": {
-      "Organic Social": 3,
-      "Cross-network": 1,
-      "Referral": 1
+      "Organic Shopping": 6,
+      "Cross-network": 1
      }
     },
     "44": {
@@ -417983,18 +418138,18 @@
         "14": 2
        },
        "exit_hist": {
-        "14": 2,
-        "0": 1
+        "0": 2,
+        "14": 2
        },
        "events": {
         "pdp_section": 28,
         "pdp_scroll": 12,
-        "pdp_exit": 3,
+        "pdp_exit": 4,
         "pdp_cta_view": 2,
         "pdp_review": 2
        },
-       "exit_events": 3,
-       "sum_seconds": 356,
+       "exit_events": 4,
+       "sum_seconds": 401,
        "sum_bounce_3s": 0,
        "sum_saw_cta": 2,
        "sum_saw_review": 0,
@@ -418018,9 +418173,10 @@
      "by_source": {
       "_비광고": {
        "exit_hist": {
-        "14": 2
+        "14": 2,
+        "0": 1
        },
-       "exits": 2
+       "exits": 3
       },
       "gif_생야채부담_베지셀": {
        "exit_hist": {
@@ -418042,6 +418198,12 @@
        },
        "exits": 1
       },
+      "Paid Search": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
       "Unassigned": {
        "exit_hist": {
         "0": 1
@@ -418050,12 +418212,13 @@
       }
      },
      "entry": {
-      "sessions": 1,
-      "engaged": 1
+      "sessions": 2,
+      "engaged": 2
      },
      "channels": {
       "Organic Shopping": 1,
       "Organic Social": 1,
+      "Paid Search": 1,
       "Unassigned": 1
      }
     },
@@ -418125,6 +418288,102 @@
       "Cross-network": 2
      }
     },
+    "55": {
+     "name": "베지셀 메이킹 7.4 + 청귤 시너지 세트",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 2,
+        "2": 2,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1,
+        "11": 1,
+        "12": 1,
+        "13": 1,
+        "14": 1,
+        "15": 1,
+        "16": 1,
+        "17": 1
+       },
+       "exit_hist": {
+        "0": 2,
+        "2": 1,
+        "17": 1
+       },
+       "events": {
+        "pdp_section": 19,
+        "pdp_cta_view": 4,
+        "pdp_exit": 4,
+        "pdp_scroll": 4,
+        "pdp_cta_click": 2
+       },
+       "exit_events": 4,
+       "sum_seconds": 133,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 3,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "바로구매": 1,
+        "상단메뉴": 1,
+        "옵션선택": 1
+       },
+       "scroll_reach": {
+        "10": 2,
+        "25": 1,
+        "50": 1
+       }
+      }
+     },
+     "section_total": 29,
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "0": 1,
+        "17": 1
+       },
+       "exits": 2
+      },
+      "YT3-1YfqFkzO0IGsOnFxj0wHhF1PE1FBwkUuH1KAoA8SfSt1i3UWMsGFX2ZXOlb2fD1o-vK5l9hFUgyUsxvhiTh6ZGWJij5Usg": {
+       "exit_hist": {
+        "0": 1,
+        "2": 1
+       },
+       "exits": 2
+      }
+     },
+     "by_channel": {
+      "Cross-network": {
+       "exit_hist": {
+        "0": 1,
+        "2": 1
+       },
+       "exits": 2
+      },
+      "Unassigned": {
+       "exit_hist": {
+        "0": 1,
+        "17": 1
+       },
+       "exits": 2
+      }
+     },
+     "entry": {
+      "sessions": 1,
+      "engaged": 1
+     },
+     "channels": {
+      "Cross-network": 2,
+      "Unassigned": 2
+     }
+    },
     "31": {
      "name": "자연하 커큐진",
      "devices": {
@@ -418135,17 +418394,17 @@
         "3": 1
        },
        "exit_hist": {
-        "0": 5,
+        "0": 6,
         "3": 1
        },
        "events": {
-        "pdp_exit": 6,
+        "pdp_exit": 7,
         "pdp_section": 3,
         "pdp_cta_view": 1,
         "pdp_review": 1
        },
-       "exit_events": 6,
-       "sum_seconds": 2046,
+       "exit_events": 7,
+       "sum_seconds": 2473,
        "sum_bounce_3s": 0,
        "sum_saw_cta": 1,
        "sum_saw_review": 0,
@@ -418164,6 +418423,12 @@
         "0": 2
        },
        "exits": 2
+      },
+      "YT3-8wQv7nBQ9HAa4KlCq44ONGdH39rbzCC1WHhpXj9L4MQ_XwxcDn7tIUk0f1_UByxLZMpKptu7JbFiMYuM5b-zfmLMKdIkoWpJ": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
       },
       "YT3-EN2_BAeDej8MmzIiybYbqLPn6qewktw8AKSOS4vzitX5iwqLiVKIKflRJSc0ZSSxE0zQtRcXLZny4LXiJj24je85vMvLwJim": {
        "exit_hist": {
@@ -418210,79 +418475,24 @@
         "0": 1
        },
        "exits": 1
+      },
+      "Unassigned": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
       }
      },
      "entry": {
-      "sessions": 5,
-      "engaged": 5
+      "sessions": 7,
+      "engaged": 7
      },
      "channels": {
       "Organic Shopping": 2,
       "Organic Social": 2,
       "Direct": 1,
-      "Organic Video": 1
-     }
-    },
-    "40": {
-     "name": "자연하 스텔라진",
-     "devices": {
-      "mobile": {
-       "section_reach": {
-        "1": 1,
-        "9": 1
-       },
-       "exit_hist": {
-        "0": 5,
-        "9": 1
-       },
-       "events": {
-        "pdp_exit": 6,
-        "pdp_scroll": 6,
-        "pdp_cta_view": 2,
-        "pdp_section": 2,
-        "pdp_review": 1
-       },
-       "exit_events": 6,
-       "sum_seconds": 169,
-       "sum_bounce_3s": 0,
-       "sum_saw_cta": 2,
-       "sum_saw_review": 0,
-       "sum_clicked_cart": 0,
-       "sum_clicked_buy": 0,
-       "zone_clicks": {
-        "리뷰": 1
-       },
-       "scroll_reach": {
-        "10": 1,
-        "100": 1,
-        "25": 1,
-        "50": 1,
-        "75": 1,
-        "90": 1
-       }
-      }
-     },
-     "section_total": 12,
-     "by_source": {
-      "_비광고": {
-       "exit_hist": {
-        "0": 5,
-        "9": 1
-       },
-       "exits": 6
-      }
-     },
-     "by_channel": {
-      "Organic Shopping": {
-       "exit_hist": {
-        "0": 5,
-        "9": 1
-       },
-       "exits": 6
-      }
-     },
-     "channels": {
-      "Organic Shopping": 6
+      "Organic Video": 1,
+      "Unassigned": 1
      }
     },
     "47": {
@@ -418299,13 +418509,22 @@
         "7": 1,
         "8": 1
        },
-       "exit_hist": {},
+       "exit_hist": {
+        "0": 1
+       },
        "events": {
         "pdp_section": 8,
         "pdp_scroll": 4,
-        "pdp_cta_view": 1
+        "pdp_cta_view": 1,
+        "pdp_exit": 1
        },
-       "exit_events": 0,
+       "exit_events": 1,
+       "sum_seconds": 1,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 0,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
        "zone_clicks": {
         "상세이미지": 1
        },
@@ -418318,9 +418537,147 @@
       }
      },
      "section_total": 9,
+     "by_source": {
+      "img_찌고갈았_베지셀": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      }
+     },
+     "by_channel": {
+      "Organic Social": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      }
+     },
+     "entry": {
+      "sessions": 3,
+      "engaged": 3
+     },
+     "channels": {
+      "Organic Social": 1
+     }
+    },
+    "59": {
+     "name": "국산 유기농 귀리쌀 1kg",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 1
+       },
+       "exit_hist": {
+        "0": 2,
+        "1": 1
+       },
+       "events": {
+        "pdp_cta_click": 4,
+        "pdp_exit": 3,
+        "pdp_cta_view": 1,
+        "pdp_section": 1
+       },
+       "exit_events": 3,
+       "sum_seconds": 23,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 1,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "바로구매": 2,
+        "장바구니": 1
+       }
+      }
+     },
+     "section_total": 5,
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "0": 2,
+        "1": 1
+       },
+       "exits": 3
+      }
+     },
+     "by_channel": {
+      "Unassigned": {
+       "exit_hist": {
+        "0": 2,
+        "1": 1
+       },
+       "exits": 3
+      }
+     },
+     "channels": {
+      "Unassigned": 3
+     }
+    },
+    "62": {
+     "name": "국산 유기농 귀리 혼합 10곡 잡곡쌀 800g",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 1,
+        "2": 1,
+        "3": 1
+       },
+       "exit_hist": {
+        "3": 1
+       },
+       "events": {
+        "pdp_scroll": 6,
+        "pdp_section": 3,
+        "pdp_cta_view": 2,
+        "pdp_cta_click": 1,
+        "pdp_exit": 1,
+        "pdp_review": 1
+       },
+       "exit_events": 1,
+       "sum_seconds": 164,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 1,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "리뷰": 1,
+        "바로구매": 1
+       },
+       "scroll_reach": {
+        "10": 1,
+        "100": 1,
+        "25": 1,
+        "50": 1,
+        "75": 1,
+        "90": 1
+       }
+      }
+     },
+     "section_total": 3,
+     "by_source": {
+      "gif_생야채부담_베지셀": {
+       "exit_hist": {
+        "3": 1
+       },
+       "exits": 1
+      }
+     },
+     "by_channel": {
+      "Organic Social": {
+       "exit_hist": {
+        "3": 1
+       },
+       "exits": 1
+      }
+     },
      "entry": {
       "sessions": 1,
       "engaged": 1
+     },
+     "channels": {
+      "Organic Social": 1
      }
     },
     "85": {
@@ -418384,19 +418741,175 @@
       "Organic Shopping": 2
      }
     },
+    "86": {
+     "name": "[함께구매 특가] 스텔라진 30포",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1,
+        "11": 1,
+        "12": 1,
+        "13": 1,
+        "14": 1,
+        "15": 1,
+        "16": 1,
+        "17": 1,
+        "18": 1,
+        "19": 1,
+        "20": 1,
+        "21": 1,
+        "22": 1
+       },
+       "exit_hist": {
+        "22": 1
+       },
+       "events": {
+        "pdp_section": 22,
+        "pdp_scroll": 6,
+        "pdp_cta_view": 1,
+        "pdp_exit": 1,
+        "pdp_review": 1
+       },
+       "exit_events": 1,
+       "sum_seconds": 278,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 1,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "리뷰": 1,
+        "상세이미지": 1
+       },
+       "scroll_reach": {
+        "10": 1,
+        "100": 1,
+        "25": 1,
+        "50": 1,
+        "75": 1,
+        "90": 1
+       }
+      }
+     },
+     "section_total": 22,
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "22": 1
+       },
+       "exits": 1
+      }
+     },
+     "by_channel": {
+      "Paid Search": {
+       "exit_hist": {
+        "22": 1
+       },
+       "exits": 1
+      }
+     },
+     "channels": {
+      "Paid Search": 1
+     }
+    },
+    "87": {
+     "name": "자연하 파이토셀 BRM",
+     "devices": {
+      "mobile": {
+       "section_reach": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1,
+        "11": 1,
+        "12": 1,
+        "13": 1,
+        "14": 1,
+        "15": 1,
+        "16": 1,
+        "17": 1,
+        "18": 1,
+        "19": 1,
+        "20": 1
+       },
+       "exit_hist": {
+        "20": 1
+       },
+       "events": {
+        "pdp_section": 20,
+        "pdp_scroll": 5,
+        "pdp_cta_view": 1,
+        "pdp_exit": 1
+       },
+       "exit_events": 1,
+       "sum_seconds": 72,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 1,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "scroll_reach": {
+        "10": 1,
+        "25": 1,
+        "50": 1,
+        "75": 1,
+        "90": 1
+       }
+      }
+     },
+     "section_total": 21,
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "20": 1
+       },
+       "exits": 1
+      }
+     },
+     "by_channel": {
+      "Unassigned": {
+       "exit_hist": {
+        "20": 1
+       },
+       "exits": 1
+      }
+     },
+     "entry": {
+      "sessions": 1,
+      "engaged": 1
+     },
+     "channels": {
+      "Unassigned": 1
+     }
+    },
     "32": {
      "name": "[자연하] 베리베라진 20g x 30포",
      "devices": {
       "mobile": {
        "section_reach": {},
        "exit_hist": {
-        "0": 1
+        "0": 3
        },
        "events": {
-        "pdp_exit": 1
+        "pdp_exit": 3
        },
-       "exit_events": 1,
-       "sum_seconds": 54,
+       "exit_events": 3,
+       "sum_seconds": 62,
        "sum_bounce_3s": 0,
        "sum_saw_cta": 0,
        "sum_saw_review": 0,
@@ -418407,12 +418920,109 @@
      "by_source": {
       "_비광고": {
        "exit_hist": {
-        "0": 1
+        "0": 3
        },
-       "exits": 1
+       "exits": 3
       }
      },
      "by_channel": {
+      "Unassigned": {
+       "exit_hist": {
+        "0": 3
+       },
+       "exits": 3
+      }
+     },
+     "entry": {
+      "sessions": 2,
+      "engaged": 1
+     },
+     "channels": {
+      "Unassigned": 3
+     }
+    },
+    "42": {
+     "name": "베지셀 청귤 라이트",
+     "devices": {
+      "mobile": {
+       "section_reach": {},
+       "exit_hist": {
+        "0": 2
+       },
+       "events": {
+        "pdp_cta_view": 2,
+        "pdp_exit": 2,
+        "pdp_cta_click": 1
+       },
+       "exit_events": 2,
+       "sum_seconds": 46,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 2,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0,
+       "zone_clicks": {
+        "옵션선택": 2,
+        "상단메뉴": 1,
+        "장바구니": 1
+       }
+      }
+     },
+     "by_source": {
+      "_비광고": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
+      }
+     },
+     "by_channel": {
+      "Unassigned": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
+      }
+     },
+     "channels": {
+      "Unassigned": 2
+     }
+    },
+    "49": {
+     "name": "[도서] 열방약국 말기암 통합요법 상담소",
+     "devices": {
+      "mobile": {
+       "section_reach": {},
+       "exit_hist": {
+        "0": 2
+       },
+       "events": {
+        "pdp_exit": 2
+       },
+       "exit_events": 2,
+       "sum_seconds": 1768,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 0,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0
+      }
+     },
+     "by_source": {
+      "YT3-k79L8VQF0ZBgyCrwz2-yaEI0Pq4OpPnDBVSz5AIIJkO_2sbwXkHG5-Gof20Dhd7dgBQF-IWyUo89_DVZtGz0vCRD6wwJOjkC": {
+       "exit_hist": {
+        "0": 2
+       },
+       "exits": 2
+      }
+     },
+     "by_channel": {
+      "Cross-network": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
+      },
       "Unassigned": {
        "exit_hist": {
         "0": 1
@@ -418422,9 +419032,10 @@
      },
      "entry": {
       "sessions": 1,
-      "engaged": 0
+      "engaged": 1
      },
      "channels": {
+      "Cross-network": 1,
       "Unassigned": 1
      }
     },
@@ -418476,6 +419087,22 @@
     "63": {
      "name": "국산 유기농 현미 귀리 잡곡 즉석밥 180g",
      "devices": {
+      "mobile": {
+       "section_reach": {},
+       "exit_hist": {
+        "0": 1
+       },
+       "events": {
+        "pdp_exit": 1
+       },
+       "exit_events": 1,
+       "sum_seconds": 7,
+       "sum_bounce_3s": 0,
+       "sum_saw_cta": 0,
+       "sum_saw_review": 0,
+       "sum_clicked_cart": 0,
+       "sum_clicked_buy": 0
+      },
       "tablet": {
        "section_reach": {},
        "exit_hist": {
@@ -418504,6 +419131,12 @@
         "0": 1
        },
        "exits": 1
+      },
+      "gif_생야채부담_베지셀": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
       }
      },
      "by_channel": {
@@ -418512,10 +419145,17 @@
         "0": 1
        },
        "exits": 1
+      },
+      "Organic Social": {
+       "exit_hist": {
+        "0": 1
+       },
+       "exits": 1
       }
      },
      "channels": {
-      "Cross-network": 1
+      "Cross-network": 1,
+      "Organic Social": 1
      }
     }
    },
@@ -418523,5 +419163,5 @@
    "missing_metrics": []
   }
  },
- "updated_at": "2026-12-25 07:00:47 KST"
+ "updated_at": "2026-12-25 11:37:43 KST"
 }
