@@ -1350355,11 +1350355,11 @@
      },
      "sales": {
       "name": "내몸에 베지셀 메이킹 7.4",
-      "orders": 2,
-      "units": 2,
-      "gross": 162400,
-      "net": 56200,
-      "canceled_units": 1
+      "orders": 12,
+      "units": 12,
+      "gross": 1108615,
+      "net": 900215,
+      "canceled_units": 2
      },
      "sample": "ok",
      "by_source": {
@@ -1350584,9 +1350584,9 @@
       }
      },
      "derived": {
-      "cvr": 0.0147,
-      "revenue_per_session": 413,
-      "aov": 28100
+      "cvr": 0.0882,
+      "revenue_per_session": 6619,
+      "aov": 75018
      }
     },
     "28": {
@@ -1351216,10 +1351216,10 @@
      },
      "sales": {
       "name": "자연하 그린진 원스틱",
-      "orders": 1,
-      "units": 1,
-      "gross": 47000,
-      "net": 47000,
+      "orders": 6,
+      "units": 6,
+      "gross": 152964,
+      "net": 152964,
       "canceled_units": 0
      },
      "sample": "ok",
@@ -1351473,9 +1351473,9 @@
       }
      },
      "derived": {
-      "cvr": 0.0101,
-      "revenue_per_session": 475,
-      "aov": 47000
+      "cvr": 0.0606,
+      "revenue_per_session": 1545,
+      "aov": 25494
      }
     },
     "87": {
@@ -1353812,10 +1353812,10 @@
      },
      "sales": {
       "name": "자연하 커큐진",
-      "orders": 1,
-      "units": 1,
-      "gross": 234000,
-      "net": 234000,
+      "orders": 3,
+      "units": 3,
+      "gross": 461120,
+      "net": 461120,
       "canceled_units": 0
      },
      "sample": "ok",
@@ -1353913,9 +1353913,9 @@
       }
      },
      "derived": {
-      "cvr": 0.0312,
-      "revenue_per_session": 7312,
-      "aov": 234000
+      "cvr": 0.0938,
+      "revenue_per_session": 14410,
+      "aov": 153707
      }
     },
     "32": {
@@ -1354494,10 +1354494,10 @@
      },
      "sales": {
       "name": "[자연하] 베리베라진 20g x 30포",
-      "orders": 1,
-      "units": 1,
-      "gross": 125000,
-      "net": 125000,
+      "orders": 2,
+      "units": 2,
+      "gross": 251880,
+      "net": 251880,
       "canceled_units": 0
      },
      "sample": "low",
@@ -1354571,9 +1354571,9 @@
       }
      },
      "derived": {
-      "cvr": 0.0556,
-      "revenue_per_session": 6944,
-      "aov": 125000
+      "cvr": 0.1111,
+      "revenue_per_session": 13993,
+      "aov": 125940
      }
     },
     "40": {
@@ -1356599,10 +1356599,10 @@
      },
      "sales": {
       "name": "베지셀 청귤 라이트",
-      "orders": 1,
-      "units": 1,
-      "gross": 104000,
-      "net": 104000,
+      "orders": 2,
+      "units": 2,
+      "gross": 131791,
+      "net": 131791,
       "canceled_units": 0
      },
      "sample": "low",
@@ -1356701,9 +1356701,9 @@
       }
      },
      "derived": {
-      "cvr": 0.0667,
-      "revenue_per_session": 6933,
-      "aov": 104000
+      "cvr": 0.1333,
+      "revenue_per_session": 8786,
+      "aov": 65896
      }
     },
     "49": {
@@ -1359653,7 +1359653,14 @@
       "active_ratio": 0.336,
       "truncated": false
      },
-     "sales": null,
+     "sales": {
+      "name": "국산 유기농 현미 귀리 잡곡 즉석밥 180g",
+      "orders": 1,
+      "units": 1,
+      "gross": 16900,
+      "net": 16900,
+      "canceled_units": 0
+     },
      "sample": "low",
      "by_source": {
       "gif_생야채부담_베지셀": {
@@ -1359684,6 +1359691,11 @@
        },
        "exits": 2
       }
+     },
+     "derived": {
+      "cvr": 0.25,
+      "revenue_per_session": 4225,
+      "aov": 16900
      }
     },
     "62": {
@@ -1359862,7 +1359874,14 @@
       "active_ratio": 0.393,
       "truncated": false
      },
-     "sales": null,
+     "sales": {
+      "name": "국산 유기농 귀리 혼합 10곡 잡곡쌀 800g",
+      "orders": 1,
+      "units": 1,
+      "gross": 10900,
+      "net": 10900,
+      "canceled_units": 0
+     },
      "sample": "low",
      "by_source": {
       "_비광고": {
@@ -1359921,6 +1359940,11 @@
        },
        "exits": 1
       }
+     },
+     "derived": {
+      "cvr": 0.125,
+      "revenue_per_session": 1362,
+      "aov": 10900
      }
     },
     "85": {
@@ -1360608,8 +1360632,8 @@
   "2026-12-27": {
    "sources": {
     "ga4": "ok",
-    "clarity": "missing",
-    "cafe24": "missing"
+    "clarity": "ok",
+    "cafe24": "ok"
    },
    "products": {
     "26": {
@@ -1361060,8 +1361084,23 @@
       "sessions": 23,
       "engaged": 21
      },
-     "clarity": null,
-     "sales": null,
+     "clarity": {
+      "sessions": 171,
+      "avg_scroll_depth": 36.4,
+      "dead_click_sessions": 10,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 21,
+      "active_ratio": 0.743,
+      "truncated": false
+     },
+     "sales": {
+      "name": "내몸에 베지셀 메이킹 7.4",
+      "orders": 11,
+      "units": 11,
+      "gross": 1451886,
+      "net": 1344756,
+      "canceled_units": 1
+     },
      "sample": "low",
      "by_source": {
       "_비광고": {
@@ -1361148,6 +1361187,11 @@
        },
        "exits": 2
       }
+     },
+     "derived": {
+      "cvr": 0.4583,
+      "revenue_per_session": 56032,
+      "aov": 122251
      }
     },
     "87": {
@@ -1361623,7 +1361667,15 @@
       "sessions": 5,
       "engaged": 5
      },
-     "clarity": null,
+     "clarity": {
+      "sessions": 20,
+      "avg_scroll_depth": 55.6,
+      "dead_click_sessions": 1,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 5,
+      "active_ratio": 0.904,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {
@@ -1362084,8 +1362136,23 @@
       "sessions": 8,
       "engaged": 8
      },
-     "clarity": null,
-     "sales": null,
+     "clarity": {
+      "sessions": 65,
+      "avg_scroll_depth": 44.4,
+      "dead_click_sessions": 11,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 19,
+      "active_ratio": 0.826,
+      "truncated": false
+     },
+     "sales": {
+      "name": "자연하 그린진 원스틱",
+      "orders": 5,
+      "units": 7,
+      "gross": 261151,
+      "net": 261151,
+      "canceled_units": 0
+     },
      "sample": "low",
      "by_source": {
       "_비광고": {
@@ -1362149,6 +1362216,11 @@
        },
        "exits": 2
       }
+     },
+     "derived": {
+      "cvr": 0.625,
+      "revenue_per_session": 32644,
+      "aov": 52230
      }
     },
     "76": {
@@ -1362651,8 +1362723,23 @@
       "sessions": 1,
       "engaged": 1
      },
-     "clarity": null,
-     "sales": null,
+     "clarity": {
+      "sessions": 54,
+      "avg_scroll_depth": 38.0,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 8,
+      "active_ratio": 0.86,
+      "truncated": false
+     },
+     "sales": {
+      "name": "자연하 숨촉촉 365",
+      "orders": 1,
+      "units": 1,
+      "gross": 19746,
+      "net": 19746,
+      "canceled_units": 0
+     },
      "sample": "low",
      "by_source": {
       "_비광고": {
@@ -1362692,6 +1362779,11 @@
        },
        "exits": 1
       }
+     },
+     "derived": {
+      "cvr": 0.0909,
+      "revenue_per_session": 1795,
+      "aov": 19746
      }
     },
     "31": {
@@ -1363222,7 +1363314,15 @@
       "sessions": 2,
       "engaged": 2
      },
-     "clarity": null,
+     "clarity": {
+      "sessions": 11,
+      "avg_scroll_depth": 43.8,
+      "dead_click_sessions": 1,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 1,
+      "active_ratio": 0.995,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {
@@ -1363752,8 +1363852,23 @@
       "Direct": 1
      },
      "entry": {},
-     "clarity": null,
-     "sales": null,
+     "clarity": {
+      "sessions": 11,
+      "avg_scroll_depth": 34.0,
+      "dead_click_sessions": 1,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 4,
+      "active_ratio": 0.961,
+      "truncated": false
+     },
+     "sales": {
+      "name": "[자연하] 베리베라진 20g x 30포",
+      "orders": 1,
+      "units": 1,
+      "gross": 252003,
+      "net": 252003,
+      "canceled_units": 0
+     },
      "sample": "low",
      "by_source": {
       "_비광고": {
@@ -1363770,6 +1363885,11 @@
        },
        "exits": 1
       }
+     },
+     "derived": {
+      "cvr": 1.0,
+      "revenue_per_session": 252003,
+      "aov": 252003
      }
     },
     "42": {
@@ -1364214,7 +1364334,15 @@
       "sessions": 2,
       "engaged": 2
      },
-     "clarity": null,
+     "clarity": {
+      "sessions": 10,
+      "avg_scroll_depth": 48.0,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 4,
+      "active_ratio": 0.078,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {
@@ -1364369,8 +1364497,23 @@
       "sessions": 1,
       "engaged": 1
      },
-     "clarity": null,
-     "sales": null,
+     "clarity": {
+      "sessions": 5,
+      "avg_scroll_depth": 46.6,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 0,
+      "active_ratio": 0.084,
+      "truncated": false
+     },
+     "sales": {
+      "name": "국산 유기농 귀리 혼합 10곡 잡곡쌀 800g",
+      "orders": 1,
+      "units": 1,
+      "gross": 10362,
+      "net": 10362,
+      "canceled_units": 0
+     },
      "sample": "low",
      "by_source": {},
      "by_channel": {}
@@ -1364640,7 +1364783,15 @@
       "sessions": 1,
       "engaged": 1
      },
-     "clarity": null,
+     "clarity": {
+      "sessions": 3,
+      "avg_scroll_depth": 29.0,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 0,
+      "active_ratio": 0.921,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {
@@ -1364874,8 +1365025,23 @@
       "Cross-network": 2
      },
      "entry": {},
-     "clarity": null,
-     "sales": null,
+     "clarity": {
+      "sessions": 15,
+      "avg_scroll_depth": 50.3,
+      "dead_click_sessions": 1,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 4,
+      "active_ratio": 1.0,
+      "truncated": false
+     },
+     "sales": {
+      "name": "자연하 스텔라진",
+      "orders": 3,
+      "units": 13,
+      "gross": 382450,
+      "net": 382450,
+      "canceled_units": 0
+     },
      "sample": "low",
      "by_source": {
       "YT3-ND3ZhiE_z6HgY2ffyjJ7wcmP4ukyDXqgPiljs6MWO2_KIbnMkHSr6dJTqd_D1TnsSxkJT3-YGaInPzdg5Ekj7wDuUlaSlUYN": {
@@ -1364892,6 +1365058,11 @@
        },
        "exits": 2
       }
+     },
+     "derived": {
+      "cvr": 1.5,
+      "revenue_per_session": 191225,
+      "aov": 127483
      }
     },
     "44": {
@@ -1365139,8 +1365310,23 @@
       "sessions": 2,
       "engaged": 2
      },
-     "clarity": null,
-     "sales": null,
+     "clarity": {
+      "sessions": 15,
+      "avg_scroll_depth": 43.2,
+      "dead_click_sessions": 3,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 3,
+      "active_ratio": 0.784,
+      "truncated": false
+     },
+     "sales": {
+      "name": "자연하 크리노진",
+      "orders": 2,
+      "units": 2,
+      "gross": 131550,
+      "net": 131550,
+      "canceled_units": 0
+     },
      "sample": "low",
      "by_source": {
       "YT3-Unda0tviKr25YJ1-2VuXkR3LxlW7ACJ0PG7Rfe1zC4ajE11rN1yvukgAtSTO3vSjXmALMfbh7MrGf64APSk0ckB3AIJByA": {
@@ -1365163,6 +1365349,11 @@
        },
        "exits": 2
       }
+     },
+     "derived": {
+      "cvr": 1.0,
+      "revenue_per_session": 65775,
+      "aov": 65775
      }
     },
     "47": {
@@ -1365384,7 +1365575,15 @@
       "sessions": 1,
       "engaged": 1
      },
-     "clarity": null,
+     "clarity": {
+      "sessions": 14,
+      "avg_scroll_depth": 55.3,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 0,
+      "active_ratio": 0.892,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {
@@ -1365885,8 +1366084,23 @@
       "sessions": 1,
       "engaged": 1
      },
-     "clarity": null,
-     "sales": null,
+     "clarity": {
+      "sessions": 9,
+      "avg_scroll_depth": 33.2,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 1,
+      "active_ratio": 0.892,
+      "truncated": false
+     },
+     "sales": {
+      "name": "베지셀 메이킹 7.4 + 청귤 시너지 세트",
+      "orders": 1,
+      "units": 2,
+      "gross": 169800,
+      "net": 169800,
+      "canceled_units": 0
+     },
      "sample": "low",
      "by_source": {
       "YT3-Jxpqb5WwXzhixcEVDnDBjQDtmFYsVItRybPbWIHhV1y0K7SdFG0oX6JpLFDQQJ29EgZk4jpzyEoa__b6XQMvQdenPgWdQw": {
@@ -1365903,6 +1366117,11 @@
        },
        "exits": 1
       }
+     },
+     "derived": {
+      "cvr": 1.0,
+      "revenue_per_session": 169800,
+      "aov": 169800
      }
     },
     "85": {
@@ -1366338,7 +1366557,15 @@
       "sessions": 1,
       "engaged": 1
      },
-     "clarity": null,
+     "clarity": {
+      "sessions": 4,
+      "avg_scroll_depth": 17.2,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 1,
+      "active_ratio": 1.0,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {
@@ -1366361,11 +1366588,11 @@
    },
    "unattributed": {
     "ga4_unknown_exit_events": 0,
-    "clarity_unmatched_sessions": 0
+    "clarity_unmatched_sessions": 368
    }
   }
  },
- "built_at": "2026-12-27 10:37:33 KST",
+ "built_at": "2026-12-28 07:00:10 KST",
  "period": {
   "range": "2026-12-21 ~ 2026-12-27",
   "dates": [
@@ -1368128,26 +1368355,26 @@
      "engaged": 790
     },
     "clarity": {
-     "sessions": 1037,
-     "avg_scroll_depth": 34.5,
-     "active_ratio": 0.682,
-     "dead_click_sessions": 41,
+     "sessions": 1208,
+     "avg_scroll_depth": 34.8,
+     "active_ratio": 0.69,
+     "dead_click_sessions": 51,
      "rage_click_sessions": 0,
-     "quickback_sessions": 143,
+     "quickback_sessions": 164,
      "truncated": false
     },
     "sales": {
-     "orders": 41,
-     "units": 42,
-     "gross": 3967388,
-     "net": 3861188,
-     "canceled_units": 1
+     "orders": 62,
+     "units": 63,
+     "gross": 6365489,
+     "net": 6049959,
+     "canceled_units": 3
     },
     "sample": "ok",
     "derived": {
-     "cvr": 0.0387,
-     "revenue_per_session": 3643,
-     "aov": 94175
+     "cvr": 0.0585,
+     "revenue_per_session": 5708,
+     "aov": 97580
     }
    },
    "76": {
@@ -1369282,26 +1369509,26 @@
      "engaged": 90
     },
     "clarity": {
-     "sessions": 317,
-     "avg_scroll_depth": 37.7,
-     "active_ratio": 0.842,
+     "sessions": 371,
+     "avg_scroll_depth": 37.8,
+     "active_ratio": 0.844,
      "dead_click_sessions": 12,
      "rage_click_sessions": 0,
-     "quickback_sessions": 34,
+     "quickback_sessions": 42,
      "truncated": false
     },
     "sales": {
-     "orders": 6,
-     "units": 6,
-     "gross": 267900,
-     "net": 202800,
+     "orders": 7,
+     "units": 7,
+     "gross": 287646,
+     "net": 222546,
      "canceled_units": 1
     },
     "sample": "ok",
     "derived": {
-     "cvr": 0.0126,
-     "revenue_per_session": 427,
-     "aov": 33800
+     "cvr": 0.0147,
+     "revenue_per_session": 469,
+     "aov": 31792
     }
    },
    "44": {
@@ -1370246,26 +1370473,26 @@
      "engaged": 65
     },
     "clarity": {
-     "sessions": 146,
+     "sessions": 161,
      "avg_scroll_depth": 43.9,
-     "active_ratio": 0.888,
-     "dead_click_sessions": 26,
+     "active_ratio": 0.878,
+     "dead_click_sessions": 29,
      "rage_click_sessions": 1,
-     "quickback_sessions": 23,
+     "quickback_sessions": 26,
      "truncated": false
     },
     "sales": {
-     "orders": 15,
-     "units": 31,
-     "gross": 2164593,
-     "net": 2164593,
+     "orders": 17,
+     "units": 33,
+     "gross": 2296143,
+     "net": 2296143,
      "canceled_units": 0
     },
     "sample": "ok",
     "derived": {
-     "cvr": 0.0593,
-     "revenue_per_session": 8556,
-     "aov": 144306
+     "cvr": 0.0672,
+     "revenue_per_session": 9076,
+     "aov": 135067
     }
    },
    "28": {
@@ -1371941,26 +1372168,26 @@
      "engaged": 223
     },
     "clarity": {
-     "sessions": 385,
-     "avg_scroll_depth": 37.6,
-     "active_ratio": 0.926,
-     "dead_click_sessions": 34,
+     "sessions": 450,
+     "avg_scroll_depth": 38.6,
+     "active_ratio": 0.912,
+     "dead_click_sessions": 45,
      "rage_click_sessions": 1,
-     "quickback_sessions": 82,
+     "quickback_sessions": 101,
      "truncated": false
     },
     "sales": {
-     "orders": 23,
-     "units": 27,
-     "gross": 1214218,
-     "net": 1214218,
+     "orders": 33,
+     "units": 39,
+     "gross": 1581333,
+     "net": 1581333,
      "canceled_units": 0
     },
     "sample": "ok",
     "derived": {
-     "cvr": 0.0467,
-     "revenue_per_session": 2468,
-     "aov": 52792
+     "cvr": 0.0671,
+     "revenue_per_session": 3214,
+     "aov": 47919
     }
    },
    "55": {
@@ -1373201,26 +1373428,26 @@
      "engaged": 37
     },
     "clarity": {
-     "sessions": 53,
-     "avg_scroll_depth": 27.5,
-     "active_ratio": 0.862,
+     "sessions": 62,
+     "avg_scroll_depth": 28.3,
+     "active_ratio": 0.866,
      "dead_click_sessions": 1,
      "rage_click_sessions": 0,
-     "quickback_sessions": 6,
+     "quickback_sessions": 7,
      "truncated": false
     },
     "sales": {
-     "orders": 3,
-     "units": 3,
-     "gross": 390349,
-     "net": 390349,
+     "orders": 4,
+     "units": 5,
+     "gross": 560149,
+     "net": 560149,
      "canceled_units": 0
     },
     "sample": "ok",
     "derived": {
-     "cvr": 0.0366,
-     "revenue_per_session": 4760,
-     "aov": 130116
+     "cvr": 0.0488,
+     "revenue_per_session": 6831,
+     "aov": 140037
     }
    },
    "86": {
@@ -1374648,26 +1374875,26 @@
      "engaged": 31
     },
     "clarity": {
-     "sessions": 73,
-     "avg_scroll_depth": 47.5,
-     "active_ratio": 0.941,
-     "dead_click_sessions": 10,
+     "sessions": 88,
+     "avg_scroll_depth": 47.9,
+     "active_ratio": 0.951,
+     "dead_click_sessions": 11,
      "rage_click_sessions": 1,
-     "quickback_sessions": 9,
+     "quickback_sessions": 13,
      "truncated": false
     },
     "sales": {
-     "orders": 8,
-     "units": 12,
-     "gross": 348214,
-     "net": 348214,
+     "orders": 11,
+     "units": 25,
+     "gross": 730664,
+     "net": 730664,
      "canceled_units": 0
     },
     "sample": "ok",
     "derived": {
-     "cvr": 0.0667,
-     "revenue_per_session": 2902,
-     "aov": 43527
+     "cvr": 0.0917,
+     "revenue_per_session": 6089,
+     "aov": 66424
     }
    },
    "47": {
@@ -1375249,9 +1375476,9 @@
      "engaged": 42
     },
     "clarity": {
-     "sessions": 52,
-     "avg_scroll_depth": 46.5,
-     "active_ratio": 0.827,
+     "sessions": 66,
+     "avg_scroll_depth": 48.4,
+     "active_ratio": 0.841,
      "dead_click_sessions": 1,
      "rage_click_sessions": 0,
      "quickback_sessions": 3,
@@ -1376328,26 +1376555,26 @@
      "engaged": 51
     },
     "clarity": {
-     "sessions": 108,
-     "avg_scroll_depth": 42.9,
-     "active_ratio": 0.918,
-     "dead_click_sessions": 5,
+     "sessions": 119,
+     "avg_scroll_depth": 43.0,
+     "active_ratio": 0.925,
+     "dead_click_sessions": 6,
      "rage_click_sessions": 0,
-     "quickback_sessions": 11,
+     "quickback_sessions": 12,
      "truncated": false
     },
     "sales": {
-     "orders": 5,
-     "units": 5,
-     "gross": 695521,
-     "net": 695521,
+     "orders": 7,
+     "units": 7,
+     "gross": 922641,
+     "net": 922641,
      "canceled_units": 0
     },
     "sample": "ok",
     "derived": {
-     "cvr": 0.0439,
-     "revenue_per_session": 6101,
-     "aov": 139104
+     "cvr": 0.0614,
+     "revenue_per_session": 8093,
+     "aov": 131806
     }
    },
    "32": {
@@ -1377436,26 +1377663,26 @@
      "engaged": 35
     },
     "clarity": {
-     "sessions": 72,
-     "avg_scroll_depth": 41.8,
-     "active_ratio": 0.706,
-     "dead_click_sessions": 2,
+     "sessions": 83,
+     "avg_scroll_depth": 40.8,
+     "active_ratio": 0.739,
+     "dead_click_sessions": 3,
      "rage_click_sessions": 0,
-     "quickback_sessions": 8,
+     "quickback_sessions": 12,
      "truncated": false
     },
     "sales": {
-     "orders": 2,
-     "units": 2,
-     "gross": 248500,
-     "net": 248500,
+     "orders": 4,
+     "units": 4,
+     "gross": 627383,
+     "net": 627383,
      "canceled_units": 0
     },
     "sample": "ok",
     "derived": {
-     "cvr": 0.0247,
-     "revenue_per_session": 3068,
-     "aov": 124250
+     "cvr": 0.0494,
+     "revenue_per_session": 7745,
+     "aov": 156846
     }
    },
    "42": {
@@ -1378552,26 +1378779,26 @@
      "engaged": 42
     },
     "clarity": {
-     "sessions": 68,
-     "avg_scroll_depth": 45.3,
-     "active_ratio": 0.983,
+     "sessions": 78,
+     "avg_scroll_depth": 45.6,
+     "active_ratio": 0.867,
      "dead_click_sessions": 3,
      "rage_click_sessions": 0,
-     "quickback_sessions": 11,
+     "quickback_sessions": 15,
      "truncated": false
     },
     "sales": {
-     "orders": 4,
-     "units": 4,
-     "gross": 281701,
-     "net": 281701,
+     "orders": 5,
+     "units": 5,
+     "gross": 309492,
+     "net": 309492,
      "canceled_units": 0
     },
     "sample": "ok",
     "derived": {
-     "cvr": 0.0465,
-     "revenue_per_session": 3276,
-     "aov": 70425
+     "cvr": 0.0581,
+     "revenue_per_session": 3599,
+     "aov": 61898
     }
    },
    "62": {
@@ -1378911,26 +1379138,26 @@
      "engaged": 19
     },
     "clarity": {
-     "sessions": 26,
-     "avg_scroll_depth": 46.3,
-     "active_ratio": 0.667,
+     "sessions": 31,
+     "avg_scroll_depth": 46.4,
+     "active_ratio": 0.573,
      "dead_click_sessions": 1,
      "rage_click_sessions": 0,
      "quickback_sessions": 1,
      "truncated": false
     },
     "sales": {
-     "orders": 2,
-     "units": 3,
-     "gross": 32678,
-     "net": 32678,
+     "orders": 4,
+     "units": 5,
+     "gross": 53940,
+     "net": 53940,
      "canceled_units": 0
     },
     "sample": "low",
     "derived": {
-     "cvr": 0.0714,
-     "revenue_per_session": 1167,
-     "aov": 16339
+     "cvr": 0.1429,
+     "revenue_per_session": 1926,
+     "aov": 13485
     }
    },
    "85": {
@@ -1379724,12 +1379951,12 @@
      "engaged": 15
     },
     "clarity": {
-     "sessions": 32,
-     "avg_scroll_depth": 20.8,
-     "active_ratio": 0.978,
+     "sessions": 36,
+     "avg_scroll_depth": 20.4,
+     "active_ratio": 0.98,
      "dead_click_sessions": 1,
      "rage_click_sessions": 0,
-     "quickback_sessions": 2,
+     "quickback_sessions": 3,
      "truncated": false
     },
     "sales": {
@@ -1380941,12 +1381168,12 @@
      "engaged": 67
     },
     "clarity": {
-     "sessions": 114,
-     "avg_scroll_depth": 52.4,
-     "active_ratio": 0.691,
-     "dead_click_sessions": 7,
+     "sessions": 134,
+     "avg_scroll_depth": 52.9,
+     "active_ratio": 0.723,
+     "dead_click_sessions": 8,
      "rage_click_sessions": 0,
-     "quickback_sessions": 13,
+     "quickback_sessions": 18,
      "truncated": false
     },
     "sales": {
@@ -1383012,16 +1383239,16 @@
      "truncated": false
     },
     "sales": {
-     "orders": 1,
-     "units": 1,
-     "gross": 16900,
-     "net": 16900,
+     "orders": 2,
+     "units": 2,
+     "gross": 33800,
+     "net": 33800,
      "canceled_units": 0
     },
     "sample": "low",
     "derived": {
-     "cvr": 0.0556,
-     "revenue_per_session": 939,
+     "cvr": 0.1111,
+     "revenue_per_session": 1878,
      "aov": 16900
     }
    },
@@ -1383872,9 +1384099,9 @@
      "engaged": 5
     },
     "clarity": {
-     "sessions": 11,
-     "avg_scroll_depth": 41.2,
-     "active_ratio": 0.91,
+     "sessions": 14,
+     "avg_scroll_depth": 38.6,
+     "active_ratio": 0.913,
      "dead_click_sessions": 0,
      "rage_click_sessions": 0,
      "quickback_sessions": 0,
@@ -1385319,17 +1385546,17 @@
    "ga4": {
     "last": "2026-12-27",
     "stale_days": 0,
-    "raw_gap": 0,
+    "raw_gap": 1,
     "normal_lag": 1
    },
    "clarity": {
-    "last": "2026-12-26",
+    "last": "2026-12-27",
     "stale_days": 0,
     "raw_gap": 1,
     "normal_lag": 1
    },
    "cafe24": {
-    "last": "2026-12-26",
+    "last": "2026-12-27",
     "stale_days": 0,
     "raw_gap": 1,
     "normal_lag": 1
@@ -1385337,7 +1385564,7 @@
   },
   "unattributed": {
    "ga4_unknown_exit_events": 0,
-   "clarity_unmatched_sessions": 2355
+   "clarity_unmatched_sessions": 2723
   }
  }
 }
