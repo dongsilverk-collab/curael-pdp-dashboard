@@ -253,7 +253,7 @@ def entry_block(p):
 
 # 눌러야 결제가 되는 영역. 여기 전환율이 높은 건 정보가 아니다 — 정의상 그렇다.
 # 화면에서 흐리게 처리해, 읽을 값이 있는 영역과 눈으로 구분되게 한다.
-CHECKOUT_ZONES = {"장바구니", "바로구매", "네이버페이", "정기배송선택", "옵션선택"}
+CHECKOUT_ZONES = {"장바구니", "바로구매", "네이버페이", "정기배송선택", "배송주기", "옵션선택"}
 
 
 def buyer_block(p):
@@ -367,7 +367,11 @@ def zone_block(p):
     has_buy = any(buys.values())
     out = ["<h2>어느 영역을 만졌나</h2>",
            '<p class="sub">그 영역을 <b>건드린 세션 수</b>입니다(총 클릭수 아님). '
-           '한 사람이 열 번 눌러도 1로 셉니다.</p>']
+           '한 사람이 열 번 눌러도 1로 셉니다.</p>',
+           '<p class="sub">집계 기준 변경: <b>2026-12-29부터 「배송주기」(정기배송 주기 선택)를 따로 '
+           '셉니다.</b> 그 전의 「썸네일」에는 배송주기 선택 클릭이 섞여 있었고, 첫 화면이 개편된 '
+           '12/22~12/28에는 배송주기 클릭이 집계에서 빠졌습니다. 12/29부터 「썸네일」은 상품 사진만, '
+           '상단 띠배너는 「상단메뉴」로, 카카오톡 채널 배너는 「카톡채널」로 셉니다.</p>']
     if has_buy:
         out.append('<p class="sub"><b>구입</b>은 그 영역을 만졌던 사람 중 실제로 '
                    '산 수입니다. <b>인과가 아닙니다</b> — "눌러서 샀다"가 아니라 '
@@ -578,6 +582,12 @@ def verdict_block(pid, p, days):
              % (len(adays), f"{n_ses:,}", orders))
     o.append("</div>")
     return "".join(o)
+
+
+def events_for(events, pid):
+    """상품별 기록 + 전 상품 공통 기록("*" 키). 스킨 개편처럼 모든 상품에 걸리는 변경용."""
+    ev = list((events or {}).get(pid) or []) + list((events or {}).get("*") or [])
+    return sorted(ev, key=lambda x: x.get("date", ""), reverse=True)
 
 
 def trend_block(pid, days, events=()):
@@ -1158,8 +1168,18 @@ def build_product(pid, p, date, days_collected, days=None, events=None):
     rng = re.findall(r"\d{4}-\d{2}-\d{2}", str(date))
     recent = []
     if len(rng) == 2:
-        recent = [ev for ev in ((events or {}).get(pid) or [])
+        in_rng = [ev for ev in events_for(events, pid)
                   if rng[0] <= ev.get("date", "") <= rng[1]]
+        # kind 가 없으면 상세 본문 변경으로 본다(기존 기록 호환). "top"=첫 화면·스킨,
+        # "tracking"=집계 기준. 이 둘은 구간 번호를 안 건드리므로 이름표는 그대로 둔다.
+        recent = [ev for ev in in_rng if ev.get("kind", "detail") == "detail"]
+        other = [ev for ev in in_rng if ev.get("kind", "detail") != "detail"]
+        if other:
+            out.append('<div class="note"><b>이 기간 중 첫 화면 또는 집계 기준이 바뀌었습니다.</b> %s. '
+                       '상세 구간 번호는 그대로지만, 바뀌기 전후의 <b>상세 미도달·클릭 영역·전환 숫자는 '
+                       '같은 조건이 아닙니다</b>. 전후를 그대로 비교하지 마세요.</div>'
+                       % " / ".join("%s %s" % (G.esc(ev["date"][5:]), G.esc(ev.get("label", "")))
+                                    for ev in sorted(other, key=lambda x: x["date"])))
         if recent:
             out.append('<div class="note"><b>이 기간 중 상세페이지가 바뀌었습니다.</b> %s. '
                        '바뀌기 전 데이터와 섞여 있어 <b>구간 번호와 썸네일이 며칠간 정확히 '
@@ -1309,7 +1329,7 @@ def build_product(pid, p, date, days_collected, days=None, events=None):
     panes = [
         ("t1", "구간별 이탈", "".join(out[body_at:]) + scroll_block(p)),
         ("t2", "유입 분석", source_block(p) + channels_block(p)),
-        ("t3", "날짜별 추이", verdict_block(pid, p, days or {}) + trend_block(pid, days or {}, (events or {}).get(pid) or [])),
+        ("t3", "날짜별 추이", verdict_block(pid, p, days or {}) + trend_block(pid, days or {}, events_for(events, pid))),
         ("t4", "구매자 동선", buyer_block(p) + zone_block(p)),
         ("t5", "행동·기기", entry_block(p) + devices_html),
         ("t6", "요약 해석", reading_block(p, date, days_collected, pid, days or {}, mixed=bool(recent))),
