@@ -190,12 +190,27 @@ tr.pending td:first-child{box-shadow:inset 3px 0 0 #9AA5A3}
 .pendtag{font-size:10px;background:#EEF2F1;color:#6B7876;border-radius:4px;
  padding:1px 5px;margin-left:5px;font-style:normal}
 footer{margin-top:34px;font-size:12px;color:#9AA5A3}
+.topnav{display:flex;gap:4px;margin:0 0 18px;border-bottom:2px solid #E3E9E8}
+.topnav a{padding:8px 14px;font-size:13px;color:#6B7876;border-radius:7px 7px 0 0;
+ margin-bottom:-2px;border:1px solid transparent;border-bottom:0}
+.topnav a:hover{color:#15776A;background:#F1F5F4;text-decoration:none}
+.topnav a.on{color:#15776A;font-weight:650;background:#fff;border-color:#E3E9E8;
+ border-bottom:2px solid #fff}
 """
 
 
-def page(title, body, back=None):
-    nav = ('<p class="sub"><a href="index.html">&larr; 전체 목록</a></p>'
-           if back else "")
+def topnav(active=None):
+    """모든 화면 맨 위 메뉴. 외부 JS 없이 링크만 둔다."""
+    items = (("index", "index.html", "이탈 분석"),
+             ("changes", "changes.html", "개편 성과 기록"))
+    return '<nav class="topnav">%s</nav>' % "".join(
+        '<a class="%s" href="%s">%s</a>' % ("on" if k == active else "", href, label)
+        for k, href, label in items)
+
+
+def page(title, body, back=None, active=None):
+    nav = topnav(active) + (
+        '<p class="sub"><a href="index.html">&larr; 전체 목록</a></p>' if back else "")
     return (
         '<!doctype html><html lang="ko"><head><meta charset="utf-8">'
         '<meta name="viewport" content="width=device-width,initial-scale=1">'

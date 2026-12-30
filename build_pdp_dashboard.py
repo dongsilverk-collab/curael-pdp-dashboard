@@ -186,7 +186,7 @@ def build_index(date, rec, days_collected):
                'GA4 미귀속은 추적 스크립트 v1.2 게시(2026-08-06) 이전 세션입니다.</footer>'
                % (f"{un['ga4_unknown_exit_events']:,}",
                   f"{un['clarity_unmatched_sessions']:,}"))
-    return G.page("큐라엘몰 상세페이지 이탈 분석", "".join(out))
+    return G.page("큐라엘몰 상세페이지 이탈 분석", "".join(out), active="index")
 
 
 # 유료 지면. by_channel 키와 정확히 일치해야 한다.
@@ -1388,6 +1388,15 @@ def main():
                   encoding="utf-8") as f:
             f.write(build_product(pid, p, date, n_days, days, events))
         made += 1
+
+    # 개편 성과 기록 탭. 여기서 죽어도 이탈 분석 화면은 나가야 하므로 따로 감싼다.
+    try:
+        import pdp_changes
+        names = {pid: p.get("name", "") for pid, p in rec["products"].items()}
+        pdp_changes.build(days, events, names)
+        made += 1
+    except Exception as e:   # noqa: BLE001 — 부가 화면 실패로 전체 빌드를 막지 않는다
+        print("  ! 개편 성과 기록(changes.html) 생성 실패: %s" % e, file=sys.stderr)
 
     print("docs/ 에 %d개 페이지 생성 (기준일 %s, 수집 %d일차)" % (made, date, n_days))
     return 0

@@ -1,0 +1,141 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>개편 성과 기록</title><style>
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",
+ "Malgun Gothic",sans-serif;color:#1D2624;background:#F6F8F8}
+.wrap{max-width:1040px;margin:0 auto;padding:22px 16px 72px}
+h1{font-size:21px;margin:0 0 2px}
+h2{font-size:16px;margin:34px 0 10px}
+.sub{color:#6B7876;font-size:13px;margin:0 0 18px}
+.note{background:#FFF6E5;border:1px solid #F0DCB4;border-radius:8px;
+ padding:11px 13px;font-size:13px;color:#6B5A34;margin:0 0 20px}
+.note b{color:#4A3D22}
+/* 수집 끊김은 참고사항이 아니라 경보다. 흐린 노란 알림과 같은 무게로 그리면
+   그냥 지나치게 된다. */
+.alert{background:#FDECEA;border:1px solid #F0B4AE;border-left:5px solid #C0392B;
+ border-radius:8px;padding:13px 15px;font-size:13px;color:#7A2E24;margin:0 0 20px}
+.alert b{color:#5C1E17}
+.alert ul{margin:8px 0;padding-left:20px}
+.alert li{margin:4px 0}
+.ok{background:#EDF6F1;border:1px solid #BFE0CD;border-radius:8px;
+ padding:9px 13px;font-size:12px;color:#2E6B4A;margin:0 0 20px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kpi{background:#fff;border:1px solid #E3E9E8;border-radius:9px;padding:13px 14px}
+.kpi-v{font-size:23px;font-weight:650;letter-spacing:-.01em}
+.kpi-l{font-size:12px;color:#6B7876;margin-top:3px}
+.kpi-s{font-size:11px;color:#9AA5A3;margin-top:1px}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;background:#fff;font-size:13px;
+ border:1px solid #E3E9E8;border-radius:9px;overflow:hidden}
+th,td{padding:9px 11px;text-align:left;border-bottom:1px solid #EEF2F1;
+ white-space:nowrap;vertical-align:middle}
+th{font-size:11px;color:#6B7876;font-weight:600;background:#FBFCFC}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+/* 막대와 값을 한 칸에 나란히 — 열을 나누면 숫자가 오른쪽 끝으로 밀려
+   어느 막대의 값인지 확인하려고 눈이 좌우로 왕복하게 된다. */
+td.bar{white-space:nowrap}
+td.bar svg{vertical-align:middle}
+.barval{margin-left:9px;font-variant-numeric:tabular-nums;color:#3D4C49}
+/* 스크롤 도달 지점 표시. 구간 위치와 스크롤 %가 같은 좌표계(상세영역 기준)라
+   바로 겹쳐 놓을 수 있다. Clarity 평균은 페이지 전체 기준이라 여기 못 얹는다. */
+.mark{margin-top:5px;font-size:11px;color:#8A6D3B;background:#FCF3E3;
+ border-left:3px solid #E0A94A;padding:2px 7px;border-radius:0 3px 3px 0;
+ display:block;white-space:normal;max-width:210px;line-height:1.35}
+/* 출처가 다르면 색도 달라야 한다 — 우리 측정(주황)과 Clarity(파랑)를 같은 색으로
+   그리면 좌표계가 다른 두 수를 같은 것으로 읽게 된다. */
+.mark.clarity{color:#2A5C7A;background:#EAF2F7;border-left-color:#5A93BC}
+tr:last-child td{border-bottom:0}
+a{color:#15776A;text-decoration:none}
+a:hover{text-decoration:underline}
+.thumb{width:34px;height:34px;object-fit:cover;border-radius:5px;
+ border:1px solid #E3E9E8;background:#F1F4F4;display:block}
+.shot{width:74px;border-radius:5px;border:1px solid #E3E9E8;display:block;
+ background:#F1F4F4}
+.badge{font-size:10px;background:#EEF2F1;color:#6B7876;border-radius:4px;
+ padding:1px 5px;margin-left:5px}
+.badge.low{background:#F4E9E7;color:#9C5A4E}
+.dim{opacity:.55}
+.hi{background:#FDF3E7}
+.muted{color:#9AA5A3}
+
+/* 탭. 라디오 + 형제 선택자로 만든다 — 외부 JS 없이 동작해야 한다는 원칙 때문이다.
+   블록이 9개까지 늘어 한 페이지 스크롤로는 아무도 끝까지 안 본다. */
+.tabs{margin:26px 0 0}
+.tabs input{position:absolute;opacity:0;pointer-events:none}
+.tabnav{display:flex;gap:2px;flex-wrap:wrap;border-bottom:2px solid #E3E9E8}
+.tabnav label{padding:9px 15px;font-size:13px;color:#6B7876;cursor:pointer;
+ border-radius:7px 7px 0 0;white-space:nowrap;user-select:none;
+ border:1px solid transparent;border-bottom:0;margin-bottom:-2px}
+.tabnav label:hover{color:#15776A;background:#F1F5F4}
+.tabpane{display:none;padding-top:2px}
+.tabpane h2:first-of-type{margin-top:20px}
+#t1:checked~.tabnav label[for=t1],#t2:checked~.tabnav label[for=t2],
+#t3:checked~.tabnav label[for=t3],#t4:checked~.tabnav label[for=t4],
+#t5:checked~.tabnav label[for=t5]{
+ color:#15776A;font-weight:650;background:#fff;border-color:#E3E9E8;
+ border-bottom:2px solid #fff}
+#t1:checked~#p1,#t2:checked~#p2,#t3:checked~#p3,
+#t4:checked~#p4,#t5:checked~#p5{display:block}
+/* 키보드 이동 시 어디에 있는지 보이게 한다 */
+.tabs input:focus-visible+.tabnav label,.tabnav label:focus-within{outline:2px solid #15776A}
+
+/* 광고 집행일. 광고 전후를 눈으로 갈라 보려고 왼쪽에 띠를 세운다 —
+   배경색만 칠하면 표본 부족 회색 처리와 섞여 구분이 안 된다. */
+tr.adday td:first-child{box-shadow:inset 3px 0 0 #C77B2E}
+.adtag{font-size:10px;background:#FBEEDF;color:#8A5A22;border-radius:4px;
+ padding:1px 5px;margin-left:5px}
+/* 판정 카드. 읽는 사람이 다음에 뭘 할지 한 줄로 가져가게 만든다. */
+.verdict{border:1px solid #E3E9E8;border-left:5px solid #15776A;border-radius:8px;
+ padding:15px 17px;margin:0 0 16px;background:#fff}
+.verdict.warn{border-left-color:#C77B2E;background:#FFFBF5}
+.verdict.bad{border-left-color:#C0392B;background:#FDF6F5}
+.verdict h3{margin:0 0 7px;font-size:15px}
+.verdict .why{font-size:13px;color:#5A6664;margin:0 0 10px;line-height:1.6}
+.verdict .do{font-size:13px;color:#1D2624;background:#F1F5F4;border-radius:6px;
+ padding:9px 12px;margin:0}
+.verdict .do b{color:#15776A}
+.verdict .hold{font-size:12px;color:#8A6D3B;margin:9px 0 0}
+
+/* 미확정 데이터. GA4 는 유입 정보를 세션 종료 후에 붙이고 약 48시간 확정된다.
+   당일 행은 항상 미분류가 높게 나오는데(실측 8/21 69% vs 확정일 4~7%)
+   확정된 날과 같은 모양으로 그리면 그 숫자를 결과로 읽게 된다. */
+tr.pending td{color:#9AA5A3;font-style:italic}
+tr.pending td:first-child{box-shadow:inset 3px 0 0 #9AA5A3}
+.pendtag{font-size:10px;background:#EEF2F1;color:#6B7876;border-radius:4px;
+ padding:1px 5px;margin-left:5px;font-style:normal}
+footer{margin-top:34px;font-size:12px;color:#9AA5A3}
+.topnav{display:flex;gap:4px;margin:0 0 18px;border-bottom:2px solid #E3E9E8}
+.topnav a{padding:8px 14px;font-size:13px;color:#6B7876;border-radius:7px 7px 0 0;
+ margin-bottom:-2px;border:1px solid transparent;border-bottom:0}
+.topnav a:hover{color:#15776A;background:#F1F5F4;text-decoration:none}
+.topnav a.on{color:#15776A;font-weight:650;background:#fff;border-color:#E3E9E8;
+ border-bottom:2px solid #fff}
+
+tr.evt td{background:#FDF3E7;border-top:2px solid #C0392B;border-bottom:2px solid #C0392B;
+  font-size:12px;color:#7A4A12;padding:6px 8px}
+tr.evt td b{color:#C0392B}
+
+.chg{border:1px solid #E3E9E8;border-left:5px solid #15776A;border-radius:8px;
+ padding:16px 18px;margin:0 0 22px;background:#fff}
+.chg.warn{border-left-color:#C77B2E}
+.chg.bad{border-left-color:#C0392B}
+.chg h3{margin:0 0 4px;font-size:16px}
+.chg .meta{font-size:12px;color:#6B7876;margin:0 0 9px}
+.chg .what{font-size:13px;color:#3D4C49;margin:0 0 12px;line-height:1.6;white-space:normal}
+.chg .state{display:inline-block;font-size:12px;font-weight:650;border-radius:5px;
+ padding:2px 8px;margin-left:8px;background:#EEF2F1;color:#3D4C49;vertical-align:middle}
+.chg .state.good{background:#E3F2EA;color:#1F6B45}
+.chg .state.badv{background:#FBE7E4;color:#9C2F22}
+.chg h4{font-size:13px;margin:16px 0 6px;color:#3D4C49}
+.chg ul{margin:6px 0 0;padding-left:19px;font-size:13px;color:#3D4C49;line-height:1.65}
+.chg li{margin:3px 0;white-space:normal}
+.diff{font-size:11px;color:#6B7876;margin-left:4px}
+.diff.up{color:#1F6B45}.diff.down{color:#9C2F22}
+tr.base td{background:#FBFCFC;color:#6B7876}
+tr.part td{color:#9AA5A3;font-style:italic}
+.tag{font-size:10px;border-radius:4px;padding:1px 5px;margin-left:5px;
+ background:#FBEEDF;color:#8A5A22;font-style:normal}
+.v-good{color:#1F6B45;font-weight:650}.v-bad{color:#9C2F22;font-weight:650}
+.v-same{color:#3D4C49;font-weight:650}
+.focus{font-size:13px;background:#F1F5F4;border-radius:6px;padding:9px 12px;margin:10px 0 0;
+ white-space:normal;line-height:1.6}
+</style></head><body><div class="wrap"><nav class="topnav"><a class="" href="index.html">이탈 분석</a><a class="on" href="changes.html">개편 성과 기록</a></nav><h1>개편 성과 기록</h1><p class="sub">화면을 바꾼 뒤 매주 같은 기준으로 다시 봅니다 · 끝난 날 기준 2026-12-29 까지 · 생성 12-30 09:04</p><div class="note"><b>판정 기준(숫자를 보기 전에 정해 둔 것)</b><br>· 주문÷세션이 기준 주보다 <b>1.0%p 이상</b> 달라야 좋아짐/나빠짐입니다. 그 안쪽은 같음입니다.<br>· 한 주 세션이 2,000 미만이면 표본 부족으로 두고 판정하지 않습니다.<br>· 같은 판정이 <b>2주 연속</b> 나와야 확정입니다. 행사가 겹친 주는 「행사 중」 표시를 붙입니다.<br>· 주는 바꾼 날부터 7일씩 끊습니다. 숫자 옆 작은 글씨는 기준 주와의 차이(%p)입니다.</div><div class="chg warn"><h3>「함께구매」 묶음을 구매 버튼 위로 이동<span class="state ">첫 주 진행 중</span></h3><p class="meta">2026-12-30 · 직원(스킨 공통)</p><p class="what">숨촉촉·크리노진·스텔라진 「함께구매」 묶음(모바일 높이 약 566px)이 구매 버튼 아래에서 위로 올라왔다. 모바일 구매 버튼 위치: 12/29 측정 1,545px → 12/30 측정 2,065px(1회구매) · 2,348px(정기배송 기본 상태, 화면 2.9장 아래). 옮긴 시각은 12/29 낮 측정 이후~12/30 사이로만 확인됨.</p><h4>정기배송 상품 6개(26·28·31·32·40·44)</h4><div class="scroll"><table><tr><th>구간</th><th class="num">세션</th><th class="num">주문÷세션</th><th class="num">세션당 매출</th><th class="num">상세 미도달</th><th class="num">버튼 본 비율<br>(모바일)</th><th class="num">옵션 만짐<br>(모바일)</th><th class="num">바로구매 누름<br>(모바일)</th><th>판정</th></tr><tr class="base"><td>기준 · 12/8~12/21<br><span class='muted'>옛 화면 2주</span></td><td class="num">6,607</td><td class="num">4.2%</td><td class="num">4,022원</td><td class="num">68.9%</td><td class="num">49.4%</td><td class="num">14.1%</td><td class="num">8.6%</td><td></td></tr></table></div><h4>베지셀(26)</h4><div class="scroll"><table><tr><th>구간</th><th class="num">세션</th><th class="num">주문÷세션</th><th class="num">세션당 매출</th><th class="num">상세 미도달</th><th class="num">버튼 본 비율<br>(모바일)</th><th class="num">옵션 만짐<br>(모바일)</th><th class="num">바로구매 누름<br>(모바일)</th><th>판정</th></tr><tr class="base"><td>기준 · 12/8~12/21<br><span class='muted'>옛 화면 2주</span></td><td class="num">2,468</td><td class="num">4.4%</td><td class="num">5,017원</td><td class="num">73.8%</td><td class="num">42.7%</td><td class="num">19.9%</td><td class="num">10.6%</td><td></td></tr></table></div><div class="focus"><b>미리 정한 확인 기준</b> · 정기배송 상품 6개(26·28·31·32·40·44) 의 모바일 구매 버튼 본 비율, 기준선 44%<br>아직 끝난 날이 없습니다.</div><h4>점검 메모</h4><ul><li><b>2026-12-30</b> 점검 기준을 미리 정함: 정기배송 상품의 모바일 구매 버튼 본 비율이 한 주 평균 44% 이하면 원인 확정. 참고값은 옛 화면 49.4%, 하락 기간(12/22~12/28 17시) 39.7%.</li></ul></div><div class="chg warn"><h3>첫 화면 개편 — 상단 영역 120% 확대, 옵션·배송주기를 박스형 버튼으로<span class="state ">관찰 중 · 1주 지남(최근 주: 같음)</span></h3><p class="meta">2026-12-22 · 직원(스킨 공통, PC·모바일)</p><p class="what">상품명·설명·옵션 등 상단 영역을 키우고, 옵션과 배송주기를 내려 고르는 칸에서 눌러 고르는 박스로 바꿨다(노션 12/22 마케팅 리포트).</p><h4>전 상품</h4><div class="scroll"><table><tr><th>구간</th><th class="num">세션</th><th class="num">주문÷세션</th><th class="num">세션당 매출</th><th class="num">상세 미도달</th><th class="num">버튼 본 비율<br>(모바일)</th><th class="num">옵션 만짐<br>(모바일)</th><th class="num">바로구매 누름<br>(모바일)</th><th>판정</th></tr><tr class="base"><td>기준 · 12/8~12/14<br><span class='muted'>행사 전 평소 주</span></td><td class="num">5,658</td><td class="num">4.6%</td><td class="num">4,914원</td><td class="num">65.9%</td><td class="num">53.5%</td><td class="num">12.8%</td><td class="num">8.5%</td><td></td></tr><tr class=""><td>1주차 · 12/22~12/28<span class="tag" title="크리스마스 행사(숨촉촉·크리노진·스텔라진 할인, 12/20 카톡 발송)">행사 중</span></td><td class="num">3,719</td><td class="num">4.6%<span class="diff ">+0.0</span></td><td class="num">3,758원</td><td class="num">69.1%<span class="diff down">+3.2</span></td><td class="num">44.0%<span class="diff down">-9.5</span></td><td class="num">15.6%<span class="diff up">+2.8</span></td><td class="num">8.6%<span class="diff up">+0.2</span></td><td><span class="v-same">같음</span></td></tr><tr class="part"><td>2주차 · 12/29~12/29 <span class='pendtag'>진행 중 1/7일</span></td><td class="num">335</td><td class="num">3.9%<span class="diff down">-0.7</span></td><td class="num">3,112원</td><td class="num">68.1%<span class="diff down">+2.2</span></td><td class="num">51.3%<span class="diff down">-2.2</span></td><td class="num">20.7%<span class="diff up">+7.9</span></td><td class="num">5.7%<span class="diff down">-2.7</span></td><td></td></tr></table></div><h4>베지셀(26)</h4><div class="scroll"><table><tr><th>구간</th><th class="num">세션</th><th class="num">주문÷세션</th><th class="num">세션당 매출</th><th class="num">상세 미도달</th><th class="num">버튼 본 비율<br>(모바일)</th><th class="num">옵션 만짐<br>(모바일)</th><th class="num">바로구매 누름<br>(모바일)</th><th>판정</th></tr><tr class="base"><td>기준 · 12/8~12/14<br><span class='muted'>행사 전 평소 주</span></td><td class="num">1,162</td><td class="num">4.6%</td><td class="num">5,559원</td><td class="num">72.5%</td><td class="num">42.5%</td><td class="num">20.8%</td><td class="num">11.0%</td><td></td></tr><tr class=""><td>1주차 · 12/22~12/28<span class="tag" title="크리스마스 행사(숨촉촉·크리노진·스텔라진 할인, 12/20 카톡 발송)">행사 중</span></td><td class="num">1,337</td><td class="num">4.5%<span class="diff down">-0.2</span></td><td class="num">4,490원</td><td class="num">76.1%<span class="diff down">+3.6</span></td><td class="num">34.7%<span class="diff down">-7.9</span></td><td class="num">21.4%<span class="diff up">+0.6</span></td><td class="num">9.8%<span class="diff down">-1.2</span></td><td><span class="muted">표본 부족</span></td></tr><tr class="part"><td>2주차 · 12/29~12/29 <span class='pendtag'>진행 중 1/7일</span></td><td class="num">160</td><td class="num">3.1%<span class="diff down">-1.5</span></td><td class="num">3,128원</td><td class="num">75.0%<span class="diff down">+2.5</span></td><td class="num">43.5%<span class="diff up">+1.0</span></td><td class="num">29.9%<span class="diff up">+9.1</span></td><td class="num">7.5%<span class="diff down">-3.5</span></td><td></td></tr></table></div><h4>겹친 일</h4><ul><li>크리스마스 행사(숨촉촉·크리노진·스텔라진 할인, 12/20 카톡 발송)</li></ul><h4>점검 메모</h4><ul><li><b>2026-12-30</b> 주문÷세션은 평소 주 4.6% → 개편 첫 주 4.6%로 같다. 옵션을 만진 사람은 12.8% → 15.6%로 늘었지만 바로구매 누름은 8.5% → 8.6%로 그대로다. 직전 주(12/15~21, 3.2%)보다 좋아 보이는 것은 12/20 카톡 발송으로 구경 방문이 몰린 탓이다.</li><li><b>2026-12-30</b> 구매 버튼 본 비율(모바일, 정기배송 상품)이 12/22~12/28 17시에 49.4% → 39.7%로 내려갔다가 12/28 18시 이후 50.6%로 돌아왔다. 상세까지 본 사람은 내내 97%가 버튼을 봤고, 줄어든 것은 상세 전에 나간 사람(27.8% → 17.7%)뿐이다. 추적 고장이 아니고, 유입 구성 변화로 설명되는 것은 9.7%p 중 1.7%p다. 구매 누름과 주문은 변하지 않았다.</li><li><b>2026-12-30</b> 그 기간 화면 사본이 없어 버튼을 밀어낸 요소는 확정하지 못했다(「함께구매」 묶음 위치로 추정 — 위 12/30 기록에서 확인 중). 첫 주는 크리스마스 행사와 겹쳐 개편만의 효과는 분리되지 않는다.</li></ul></div><h2>변경 일지</h2><div class='scroll'><table><tr><th>날짜</th><th>대상</th><th>종류</th><th>내용</th></tr><tr><td>2026-12-29</td><td>전 상품</td><td>집계 기준</td><td style="white-space:normal">클릭 영역 집계 기준 변경(GTM 버전 16) — 배송주기를 따로 세고, 썸네일은 상품 사진만. 이전 썸네일 숫자에는 배송주기 선택 클릭이 섞여 있었음</td></tr><tr><td>2026-12-22</td><td>전 상품</td><td>첫 화면</td><td style="white-space:normal">첫 화면 개편(전 상품 공통) — 상단 확대, 옵션·배송주기를 박스형 버튼으로. 12/22~28은 배송주기 클릭이 집계에서 빠짐</td></tr><tr><td>2026-12-21</td><td>76번 자연하 숨촉촉 365</td><td>상세·그 외</td><td style="white-space:normal">깨진 행사 배너 1장 복구(쿠폰 배너 파일명 오타)</td></tr><tr><td>2026-12-21</td><td>42번 베지셀 청귤 라이트</td><td>상세·그 외</td><td style="white-space:normal">움직이는 컷 3개 GIF 제거(WebP 와 중복, 15.1MB→5.9MB)</td></tr><tr><td>2026-12-21</td><td>26번 내몸에 베지셀 메이킹 7.4</td><td>상세·그 외</td><td style="white-space:normal">통이미지(전체 상세 1장) 제거 — 같은 내용 조각 9장과 중복이었음. 같은 날 연말 배송 배너 추가</td></tr><tr><td>2026-08-26</td><td>76번 자연하 숨촉촉 365</td><td>상세·그 외</td><td style="white-space:normal">메타 캠페인 목표: 트래픽 → 전환</td></tr><tr><td>2026-08-20</td><td>76번 자연하 숨촉촉 365</td><td>상세·그 외</td><td style="white-space:normal">상세페이지 첫 화면 카피 교체</td></tr></table></div><footer>주문·매출은 카페24, 나머지는 GA4 기준입니다. 버튼 본 비율은 본문 안 구매 버튼만 셉니다(모바일 하단 고정 구매 바는 제외). 2026-12-29 부터 클릭 영역 집계 기준이 바뀌어 「옵션 만짐」은 그 전후를 참고로만 보세요.</footer></div></body></html>
