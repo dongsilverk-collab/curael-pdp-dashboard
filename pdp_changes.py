@@ -40,6 +40,7 @@ CSS_CHANGES = """
 .diff.up{color:#1F6B45}.diff.down{color:#9C2F22}
 tr.base td{background:#FBFCFC;color:#6B7876}
 tr.part td{color:#9AA5A3;font-style:italic}
+tr.ref td{color:#9AA5A3;border-bottom:1px dashed #DDE3E2}
 .tag{font-size:10px;border-radius:4px;padding:1px 5px;margin-left:5px;
  background:#FBEEDF;color:#8A5A22;font-style:normal}
 .v-good{color:#1F6B45;font-weight:650}.v-bad{color:#9C2F22;font-weight:650}
@@ -156,7 +157,7 @@ def _won(v):
     return ("%s원" % f"{round(v):,}") if v is not None else '<span class="muted">–</span>'
 
 
-def group_table(days, grp, base_rng, weeks, promos, rule, judged):
+def group_table(days, grp, base_rng, weeks, promos, rule, judged, ref_rng=None):
     pids = set(grp["products"]) if grp.get("products") else None
     base = agg(days, _span(_d(base_rng["start"]), _d(base_rng["end"])), pids)
     head = ('<tr><th>구간</th><th class="num">세션</th><th class="num">주문÷세션</th>'
@@ -175,9 +176,17 @@ def group_table(days, grp, base_rng, weeks, promos, rule, judged):
                    _pct(r["saw"], b and b["saw"]), _pct(r["opt"], b and b["opt"]),
                    _pct(r["buy"], b and b["buy"]), verdict))
 
-    rows = [tr("기준 · %s~%s<br><span class='muted'>%s</span>"
-               % (_md(base_rng["start"]), _md(base_rng["end"]),
-                  G.esc(base_rng.get("label", ""))), base, "base", "", with_diff=False)]
+    rows = []
+    if ref_rng:
+        # 참고 줄: 판정에 쓰지 않는 긴 평균.
+        ref = agg(days, _span(_d(ref_rng["start"]), _d(ref_rng["end"])), pids)
+        rows.append(tr("참고 · %s~%s<br><span class='muted'>%s</span>"
+                       % (_md(ref_rng["start"]), _md(ref_rng["end"]),
+                          G.esc(ref_rng.get("label", ""))), ref, "ref",
+                       '<span class="muted">판정 안 함</span>', with_diff=False))
+    rows.append(tr("기준 · %s~%s<br><span class='muted'>%s</span>"
+                   % (_md(base_rng["start"]), _md(base_rng["end"]),
+                      G.esc(base_rng.get("label", ""))), base, "base", "", with_diff=False))
     verdicts, week_rows = [], []
     for i, (a, b, full) in enumerate(weeks, 1):
         r = agg(days, _span(_d(a), _d(b)), pids)
@@ -245,10 +254,12 @@ def build(days, events=None, names=None):
            % (G.esc(last or "–"), C.kst_now().strftime("%m-%d %H:%M"))]
     out.append(
         '<div class="note"><b>판정 기준(숫자를 보기 전에 정해 둔 것)</b><br>'
-        '· 주문÷세션이 기준 주보다 <b>%.1f%%p 이상</b> 달라야 좋아짐/나빠짐입니다. 그 안쪽은 같음입니다.<br>'
+        '· 주문÷세션이 기준 기간보다 <b>%.1f%%p 이상</b> 달라야 좋아짐/나빠짐입니다. 그 안쪽은 같음입니다.<br>'
         '· 한 주 세션이 %s 미만이면 표본 부족으로 두고 판정하지 않습니다.<br>'
         '· 같은 판정이 <b>%d주 연속</b> 나와야 확정입니다. 행사가 겹친 주는 「행사 중」 표시를 붙입니다.<br>'
-        '· 주는 바꾼 날부터 7일씩 끊습니다. 숫자 옆 작은 글씨는 기준 주와의 차이(%%p)입니다.</div>'
+        '· 주는 바꾼 날부터 7일씩 끊습니다. 숫자 옆 작은 글씨는 기준 기간과의 차이(%%p)입니다.<br>'
+        '· 기준은 바꾸기 직전의 평소 기간입니다. 「참고」 줄(긴 평균)은 판정에 쓰지 않습니다 — '
+        '주문÷세션이 주마다 1.0~4.7%%로 크게 달라, 긴 평균과 견주면 개편 전에 이미 오른 것까지 개편 효과로 잡힙니다.</div>'
         % (rule["cvr_pp"], f"{rule['min_sessions']:,}", rule["confirm_weeks"]))
 
     if not changes:
@@ -260,7 +271,8 @@ def build(days, events=None, names=None):
         for k, gid in enumerate(ch.get("groups") or ["all"]):
             grp = groups.get(gid) or {"label": gid, "products": None}
             html, _base, verdicts, wrows = group_table(
-                days, grp, ch["baseline"], weeks, promos, rule, judged=True)
+                days, grp, ch["baseline"], weeks, promos, rule, judged=True,
+                ref_rng=ch.get("reference"))
             body.append(html)
             by_group[gid] = wrows
             if k == 0:
@@ -335,6 +347,10 @@ def report(days):
                                 "–" if r["rps"] is None else f"{round(r['rps']):,}",
                                 f(r["s00r"]), f(r["saw"]), f(r["opt"]), f(r["buy"])))
             lines.append("- %s" % grp["label"])
+            rf = ch.get("reference")
+            if rf:
+                lines.append("  참고(판정 안 함) %s~%s: %s" % (_md(rf["start"]), _md(rf["end"]), row(
+                    agg(days, _span(_d(rf["start"]), _d(rf["end"])), pids))))
             lines.append("  기준 %s~%s: %s" % (_md(br["start"]), _md(br["end"]), row(base)))
             verdicts = []
             for i, (a, b, full) in enumerate(weeks, 1):
