@@ -311,7 +311,56 @@ def build(days, events=None, names=None):
     return len(changes)
 
 
+def report(days):
+    """주간 점검용 글자 요약. 화면과 같은 계산을 쓴다(숫자가 따로 놀지 않게)."""
+    cfg = C.load_json(CFG, {}) or {}
+    rule = dict({"cvr_pp": 1.0, "min_sessions": 2000, "confirm_weeks": 2},
+                **(cfg.get("rule") or {}))
+    groups, promos = cfg.get("groups") or {}, cfg.get("promos") or []
+    last = last_full_day(days)
+    f = lambda v: "–" if v is None else "%.1f%%" % (v * 100)
+    lines = ["끝난 날 기준: %s" % last]
+    for ch in sorted(cfg.get("changes") or [], key=lambda c: c.get("date", ""), reverse=True):
+        weeks = weeks_after(ch["date"], last) if last and ch["date"] <= last else []
+        lines.append("\n## [%s] %s (id=%s)" % (ch["date"], ch["title"], ch["id"]))
+        first = None
+        for k, gid in enumerate(ch.get("groups") or ["all"]):
+            grp = groups.get(gid) or {"label": gid, "products": None}
+            pids = set(grp["products"]) if grp.get("products") else None
+            br = ch["baseline"]
+            base = agg(days, _span(_d(br["start"]), _d(br["end"])), pids)
+            row = lambda r: ("세션 %s · 주문÷세션 %s · 세션당 %s원 · 상세 미도달 %s · 버튼 본 %s · "
+                             "옵션 만짐 %s · 바로구매 누름 %s"
+                             % (f"{r['sessions']:,}", f(r["cvr"]),
+                                "–" if r["rps"] is None else f"{round(r['rps']):,}",
+                                f(r["s00r"]), f(r["saw"]), f(r["opt"]), f(r["buy"])))
+            lines.append("- %s" % grp["label"])
+            lines.append("  기준 %s~%s: %s" % (_md(br["start"]), _md(br["end"]), row(base)))
+            verdicts = []
+            for i, (a, b, full) in enumerate(weeks, 1):
+                r = agg(days, _span(_d(a), _d(b)), pids)
+                v = judge(r, base, rule)[0] if full else "진행 중 %d/7일" % r["days"]
+                if full:
+                    verdicts.append(v)
+                promo = " [행사 중]" if promo_hits(promos, a, b) else ""
+                lines.append("  %d주차 %s~%s%s: %s → %s" % (i, _md(a), _md(b), promo, row(r), v))
+            if k == 0:
+                first = verdicts
+        lines.append("  상태: %s" % status_of(first or [], rule)[0])
+        fc = ch.get("focus")
+        if fc:
+            lines.append("  확인 기준: %s 버튼 본 비율 기준선 %.0f%% (%s)"
+                         % (groups[fc["group"]]["label"], fc["line"] * 100,
+                            "이하면 적중" if fc.get("hit_when") == "below" else "이상이면 적중"))
+    return "\n".join(lines)
+
+
 if __name__ == "__main__":
+    import sys
+    if "--report" in sys.argv:
+        sys.stdout.reconfigure(encoding="utf-8")
+        print(report((C.load_json(SRC, {}) or {}).get("days") or {}))
+        raise SystemExit(0)
     data = C.load_json(SRC, {}) or {}
     ev = (C.load_json(EVENTS, {}) or {}).get("events") or {}
     nm = {pid: p.get("name", "") for pid, p in ((data.get("period") or {}).get("products") or {}).items()}
