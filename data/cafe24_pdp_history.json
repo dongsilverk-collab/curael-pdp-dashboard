@@ -9756,15 +9756,67 @@
    }
   },
   "2026-12-31": {
-   "products": {},
+   "products": {
+    "26": {
+     "name": "내몸에 베지셀 메이킹 7.4",
+     "orders": 8,
+     "units": 9,
+     "gross": 741039,
+     "net": 741039,
+     "canceled_units": 2
+    },
+    "28": {
+     "name": "자연하 그린진 원스틱",
+     "orders": 2,
+     "units": 2,
+     "gross": 37266,
+     "net": 37266,
+     "canceled_units": 0
+    },
+    "44": {
+     "name": "자연하 크리노진",
+     "orders": 1,
+     "units": 1,
+     "gross": 69000,
+     "net": 69000,
+     "canceled_units": 0
+    }
+   },
    "_meta": {
-    "orders_scanned": 0,
+    "orders_scanned": 10,
     "truncated": false,
-    "item_sum": 0,
-    "order_sum": 0,
+    "item_sum": 847305,
+    "order_sum": 850305,
+    "reconcile_diff_pct": -0.35
+   }
+  },
+  "2027-01-01": {
+   "products": {
+    "26": {
+     "name": "내몸에 베지셀 메이킹 7.4",
+     "orders": 1,
+     "units": 1,
+     "gross": 161800,
+     "net": 161800,
+     "canceled_units": 0
+    },
+    "28": {
+     "name": "자연하 그린진 원스틱",
+     "orders": 1,
+     "units": 1,
+     "gross": 47000,
+     "net": 47000,
+     "canceled_units": 0
+    }
+   },
+   "_meta": {
+    "orders_scanned": 2,
+    "truncated": false,
+    "item_sum": 208800,
+    "order_sum": 208800,
     "reconcile_diff_pct": 0.0
    }
   }
  },
- "updated_at": "2026-12-31 07:00:06 KST"
+ "updated_at": "2027-01-01 07:00:09 KST"
 }
