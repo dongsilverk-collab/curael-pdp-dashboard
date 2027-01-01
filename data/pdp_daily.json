@@ -1419580,7 +1419580,7 @@
   "2027-01-01": {
    "sources": {
     "ga4": "ok",
-    "clarity": "missing",
+    "clarity": "ok",
     "cafe24": "ok"
    },
    "products": {
@@ -1420042,13 +1420042,21 @@
       "sessions": 21,
       "engaged": 20
      },
-     "clarity": null,
+     "clarity": {
+      "sessions": 125,
+      "avg_scroll_depth": 42.2,
+      "dead_click_sessions": 5,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 12,
+      "active_ratio": 0.533,
+      "truncated": false
+     },
      "sales": {
       "name": "내몸에 베지셀 메이킹 7.4",
-      "orders": 1,
-      "units": 1,
-      "gross": 161800,
-      "net": 161800,
+      "orders": 3,
+      "units": 3,
+      "gross": 269200,
+      "net": 269200,
       "canceled_units": 0
      },
      "sample": "ok",
@@ -1420154,9 +1420162,9 @@
       }
      },
      "derived": {
-      "cvr": 0.0323,
-      "revenue_per_session": 5219,
-      "aov": 161800
+      "cvr": 0.0968,
+      "revenue_per_session": 8684,
+      "aov": 89733
      }
     },
     "28": {
@@ -1420745,13 +1420753,21 @@
       "sessions": 5,
       "engaged": 5
      },
-     "clarity": null,
+     "clarity": {
+      "sessions": 38,
+      "avg_scroll_depth": 43.3,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 5,
+      "active_ratio": 0.675,
+      "truncated": false
+     },
      "sales": {
       "name": "자연하 그린진 원스틱",
-      "orders": 1,
-      "units": 1,
-      "gross": 47000,
-      "net": 47000,
+      "orders": 3,
+      "units": 4,
+      "gross": 101000,
+      "net": 101000,
       "canceled_units": 0
      },
      "sample": "low",
@@ -1420825,9 +1420841,9 @@
       }
      },
      "derived": {
-      "cvr": 0.0556,
-      "revenue_per_session": 2611,
-      "aov": 47000
+      "cvr": 0.1667,
+      "revenue_per_session": 5611,
+      "aov": 33667
      }
     },
     "47": {
@@ -1421122,8 +1421138,23 @@
       "sessions": 2,
       "engaged": 2
      },
-     "clarity": null,
-     "sales": null,
+     "clarity": {
+      "sessions": 9,
+      "avg_scroll_depth": 70.1,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 0,
+      "active_ratio": 0.892,
+      "truncated": false
+     },
+     "sales": {
+      "name": "[도서] 기적의 항암 식단",
+      "orders": 1,
+      "units": 1,
+      "gross": 0,
+      "net": 0,
+      "canceled_units": 0
+     },
      "sample": "low",
      "by_source": {
       "_비광고": {
@@ -1421140,6 +1421171,11 @@
        },
        "exits": 1
       }
+     },
+     "derived": {
+      "cvr": 1.0,
+      "revenue_per_session": 0,
+      "aov": 0
      }
     },
     "76": {
@@ -1421642,7 +1421678,15 @@
       "sessions": 2,
       "engaged": 1
      },
-     "clarity": null,
+     "clarity": {
+      "sessions": 25,
+      "avg_scroll_depth": 39.1,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 4,
+      "active_ratio": 0.965,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {
@@ -1422306,8 +1422350,23 @@
       "sessions": 2,
       "engaged": 2
      },
-     "clarity": null,
-     "sales": null,
+     "clarity": {
+      "sessions": 10,
+      "avg_scroll_depth": 36.0,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 1,
+      "active_ratio": 0.996,
+      "truncated": false
+     },
+     "sales": {
+      "name": "자연하 커큐진",
+      "orders": 1,
+      "units": 1,
+      "gross": 116400,
+      "net": 116400,
+      "canceled_units": 0
+     },
      "sample": "low",
      "by_source": {
       "YT3-bxl24KZMshwKIipRgxCGnHlgd9-LeG3cwSQS9srai_lskKQVbU3qMmNLMUamn-2gKaSyfCWzSZwg3Cn86VL7pCI8jkKDf8T4": {
@@ -1422355,6 +1422414,11 @@
        },
        "exits": 1
       }
+     },
+     "derived": {
+      "cvr": 0.125,
+      "revenue_per_session": 14550,
+      "aov": 116400
      }
     },
     "32": {
@@ -1422810,7 +1422874,15 @@
       "Organic Search": 1
      },
      "entry": {},
-     "clarity": null,
+     "clarity": {
+      "sessions": 3,
+      "avg_scroll_depth": 71.3,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 1,
+      "active_ratio": 1.0,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {
@@ -1423753,7 +1423825,15 @@
       "sessions": 2,
       "engaged": 2
      },
-     "clarity": null,
+     "clarity": {
+      "sessions": 8,
+      "avg_scroll_depth": 30.5,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 0,
+      "active_ratio": 0.926,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {
@@ -1423986,7 +1424066,15 @@
       "sessions": 1,
       "engaged": 1
      },
-     "clarity": null,
+     "clarity": {
+      "sessions": 2,
+      "avg_scroll_depth": 71.0,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 0,
+      "active_ratio": 1.0,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {},
@@ -1424239,7 +1424327,15 @@
       "Referral": 1
      },
      "entry": {},
-     "clarity": null,
+     "clarity": {
+      "sessions": 2,
+      "avg_scroll_depth": 56.5,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 0,
+      "active_ratio": 0.86,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {
@@ -1424664,7 +1424760,15 @@
       "Direct": 1
      },
      "entry": {},
-     "clarity": null,
+     "clarity": {
+      "sessions": 4,
+      "avg_scroll_depth": 49.8,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 1,
+      "active_ratio": 0.799,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {
@@ -1424833,8 +1424937,23 @@
       "sessions": 1,
       "engaged": 1
      },
-     "clarity": null,
-     "sales": null,
+     "clarity": {
+      "sessions": 2,
+      "avg_scroll_depth": 70.5,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 0,
+      "active_ratio": 1.0,
+      "truncated": false
+     },
+     "sales": {
+      "name": "[도서] 열방약국 말기암 통합요법 상담소",
+      "orders": 1,
+      "units": 1,
+      "gross": 0,
+      "net": 0,
+      "canceled_units": 0
+     },
      "sample": "low",
      "by_source": {
       "YT3-99Rv-s5ULmljB3Klse-mM30y3zVF7EWzTnZkZmjmvX_STc51ye7WEnNWyqhLYCZgSjm1ZxwcP4TcKBDdnXUAyGtctZPZpHE": {
@@ -1424851,6 +1424970,11 @@
        },
        "exits": 1
       }
+     },
+     "derived": {
+      "cvr": 1.0,
+      "revenue_per_session": 0,
+      "aov": 0
      }
     },
     "87": {
@@ -1425085,7 +1425209,15 @@
       "Unassigned": 1
      },
      "entry": {},
-     "clarity": null,
+     "clarity": {
+      "sessions": 6,
+      "avg_scroll_depth": 50.1,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 1,
+      "active_ratio": 0.997,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {
@@ -1425353,7 +1425485,15 @@
       "sessions": 2,
       "engaged": 2
      },
-     "clarity": null,
+     "clarity": {
+      "sessions": 16,
+      "avg_scroll_depth": 37.7,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 1,
+      "active_ratio": 0.692,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {},
@@ -1425433,7 +1425573,15 @@
       "sessions": 1,
       "engaged": 1
      },
-     "clarity": null,
+     "clarity": {
+      "sessions": 6,
+      "avg_scroll_depth": 33.3,
+      "dead_click_sessions": 0,
+      "rage_click_sessions": 0,
+      "quickback_sessions": 0,
+      "active_ratio": 0.648,
+      "truncated": false
+     },
      "sales": null,
      "sample": "low",
      "by_source": {},
@@ -1425442,11 +1425590,11 @@
    },
    "unattributed": {
     "ga4_unknown_exit_events": 0,
-    "clarity_unmatched_sessions": 0
+    "clarity_unmatched_sessions": 145
    }
   }
  },
- "built_at": "2027-01-01 11:48:01 KST",
+ "built_at": "2027-01-02 07:00:08 KST",
  "period": {
   "range": "2026-12-26 ~ 2027-01-01",
   "dates": [
@@ -1427432,26 +1427580,26 @@
      "engaged": 764
     },
     "clarity": {
-     "sessions": 962,
-     "avg_scroll_depth": 36.4,
-     "active_ratio": 0.629,
-     "dead_click_sessions": 40,
+     "sessions": 1087,
+     "avg_scroll_depth": 37.0,
+     "active_ratio": 0.618,
+     "dead_click_sessions": 45,
      "rage_click_sessions": 0,
-     "quickback_sessions": 103,
+     "quickback_sessions": 115,
      "truncated": false
     },
     "sales": {
-     "orders": 51,
-     "units": 53,
-     "gross": 5628443,
-     "net": 5312913,
+     "orders": 53,
+     "units": 55,
+     "gross": 5735843,
+     "net": 5420313,
      "canceled_units": 6
     },
     "sample": "ok",
     "derived": {
-     "cvr": 0.048,
-     "revenue_per_session": 5003,
-     "aov": 104175
+     "cvr": 0.0499,
+     "revenue_per_session": 5104,
+     "aov": 102270
     }
    },
    "28": {
@@ -1429248,26 +1429396,26 @@
      "engaged": 192
     },
     "clarity": {
-     "sessions": 329,
-     "avg_scroll_depth": 40.8,
-     "active_ratio": 0.832,
+     "sessions": 367,
+     "avg_scroll_depth": 41.1,
+     "active_ratio": 0.816,
      "dead_click_sessions": 33,
      "rage_click_sessions": 0,
-     "quickback_sessions": 67,
+     "quickback_sessions": 72,
      "truncated": false
     },
     "sales": {
-     "orders": 21,
-     "units": 24,
-     "gross": 820720,
-     "net": 820720,
+     "orders": 23,
+     "units": 27,
+     "gross": 874720,
+     "net": 874720,
      "canceled_units": 0
     },
     "sample": "ok",
     "derived": {
-     "cvr": 0.0414,
-     "revenue_per_session": 1619,
-     "aov": 39082
+     "cvr": 0.0454,
+     "revenue_per_session": 1725,
+     "aov": 38031
     }
    },
    "87": {
@@ -1430469,12 +1430617,12 @@
      "engaged": 70
     },
     "clarity": {
-     "sessions": 98,
-     "avg_scroll_depth": 53.3,
-     "active_ratio": 0.766,
+     "sessions": 104,
+     "avg_scroll_depth": 53.1,
+     "active_ratio": 0.779,
      "dead_click_sessions": 6,
      "rage_click_sessions": 0,
-     "quickback_sessions": 7,
+     "quickback_sessions": 8,
      "truncated": false
     },
     "sales": {
@@ -1431535,12 +1431683,12 @@
      "engaged": 39
     },
     "clarity": {
-     "sessions": 186,
-     "avg_scroll_depth": 38.0,
-     "active_ratio": 0.829,
+     "sessions": 211,
+     "avg_scroll_depth": 38.1,
+     "active_ratio": 0.845,
      "dead_click_sessions": 2,
      "rage_click_sessions": 0,
-     "quickback_sessions": 21,
+     "quickback_sessions": 25,
      "truncated": false
     },
     "sales": {
@@ -1432589,26 +1432737,26 @@
      "engaged": 32
     },
     "clarity": {
-     "sessions": 85,
-     "avg_scroll_depth": 46.7,
-     "active_ratio": 0.956,
+     "sessions": 95,
+     "avg_scroll_depth": 45.5,
+     "active_ratio": 0.96,
      "dead_click_sessions": 8,
      "rage_click_sessions": 0,
-     "quickback_sessions": 8,
+     "quickback_sessions": 9,
      "truncated": false
     },
     "sales": {
-     "orders": 5,
-     "units": 5,
-     "gross": 689477,
-     "net": 689477,
+     "orders": 6,
+     "units": 6,
+     "gross": 805877,
+     "net": 805877,
      "canceled_units": 0
     },
     "sample": "ok",
     "derived": {
-     "cvr": 0.0357,
-     "revenue_per_session": 4925,
-     "aov": 137895
+     "cvr": 0.0429,
+     "revenue_per_session": 5756,
+     "aov": 134313
     }
    },
    "32": {
@@ -1433490,12 +1433638,12 @@
      "engaged": 18
     },
     "clarity": {
-     "sessions": 43,
-     "avg_scroll_depth": 49.9,
-     "active_ratio": 0.966,
+     "sessions": 46,
+     "avg_scroll_depth": 51.3,
+     "active_ratio": 0.968,
      "dead_click_sessions": 1,
      "rage_click_sessions": 0,
-     "quickback_sessions": 7,
+     "quickback_sessions": 8,
      "truncated": false
     },
     "sales": {
@@ -1434766,26 +1434914,26 @@
      "engaged": 64
     },
     "clarity": {
-     "sessions": 66,
-     "avg_scroll_depth": 44.9,
-     "active_ratio": 0.885,
+     "sessions": 75,
+     "avg_scroll_depth": 48.0,
+     "active_ratio": 0.886,
      "dead_click_sessions": 1,
      "rage_click_sessions": 0,
      "quickback_sessions": 1,
      "truncated": false
     },
     "sales": {
-     "orders": 1,
-     "units": 1,
+     "orders": 2,
+     "units": 2,
      "gross": 18000,
      "net": 18000,
      "canceled_units": 0
     },
     "sample": "ok",
     "derived": {
-     "cvr": 0.0179,
+     "cvr": 0.0357,
      "revenue_per_session": 321,
-     "aov": 18000
+     "aov": 9000
     }
    },
    "44": {
@@ -1436576,12 +1436724,12 @@
      "engaged": 32
     },
     "clarity": {
-     "sessions": 53,
-     "avg_scroll_depth": 42.3,
-     "active_ratio": 0.772,
+     "sessions": 69,
+     "avg_scroll_depth": 41.3,
+     "active_ratio": 0.754,
      "dead_click_sessions": 2,
      "rage_click_sessions": 0,
-     "quickback_sessions": 12,
+     "quickback_sessions": 13,
      "truncated": false
     },
     "sales": {
@@ -1437101,16 +1437249,27 @@
      "engaged": 22
     },
     "clarity": {
-     "sessions": 26,
-     "avg_scroll_depth": 33.1,
-     "active_ratio": 0.983,
+     "sessions": 28,
+     "avg_scroll_depth": 35.8,
+     "active_ratio": 0.984,
      "dead_click_sessions": 0,
      "rage_click_sessions": 0,
      "quickback_sessions": 1,
      "truncated": false
     },
-    "sales": null,
-    "sample": "ok"
+    "sales": {
+     "orders": 1,
+     "units": 1,
+     "gross": 0,
+     "net": 0,
+     "canceled_units": 0
+    },
+    "sample": "ok",
+    "derived": {
+     "cvr": 0.0256,
+     "revenue_per_session": 0,
+     "aov": 0
+    }
    },
    "55": {
     "name": "베지셀 메이킹 7.4 + 청귤 시너지 세트",
@@ -1438199,9 +1438358,9 @@
      "engaged": 23
     },
     "clarity": {
-     "sessions": 41,
-     "avg_scroll_depth": 31.6,
-     "active_ratio": 0.857,
+     "sessions": 49,
+     "avg_scroll_depth": 31.4,
+     "active_ratio": 0.868,
      "dead_click_sessions": 1,
      "rage_click_sessions": 0,
      "quickback_sessions": 4,
@@ -1440369,9 +1440528,9 @@
      "engaged": 7
     },
     "clarity": {
-     "sessions": 9,
-     "avg_scroll_depth": 40.0,
-     "active_ratio": 0.699,
+     "sessions": 11,
+     "avg_scroll_depth": 45.6,
+     "active_ratio": 0.754,
      "dead_click_sessions": 0,
      "rage_click_sessions": 0,
      "quickback_sessions": 1,
@@ -1440799,9 +1440958,9 @@
      "engaged": 29
     },
     "clarity": {
-     "sessions": 32,
-     "avg_scroll_depth": 42.0,
-     "active_ratio": 0.413,
+     "sessions": 38,
+     "avg_scroll_depth": 40.6,
+     "active_ratio": 0.45,
      "dead_click_sessions": 0,
      "rage_click_sessions": 0,
      "quickback_sessions": 1,
@@ -1442332,9 +1442491,9 @@
      "engaged": 20
     },
     "clarity": {
-     "sessions": 20,
-     "avg_scroll_depth": 32.8,
-     "active_ratio": 0.877,
+     "sessions": 22,
+     "avg_scroll_depth": 35.0,
+     "active_ratio": 0.875,
      "dead_click_sessions": 0,
      "rage_click_sessions": 0,
      "quickback_sessions": 0,
@@ -1443301,12 +1443460,12 @@
      "engaged": 3
     },
     "clarity": {
-     "sessions": 12,
-     "avg_scroll_depth": 48.5,
-     "active_ratio": 0.934,
+     "sessions": 16,
+     "avg_scroll_depth": 48.8,
+     "active_ratio": 0.901,
      "dead_click_sessions": 0,
      "rage_click_sessions": 0,
-     "quickback_sessions": 0,
+     "quickback_sessions": 1,
      "truncated": false
     },
     "sales": {
@@ -1443721,11 +1443880,11 @@
    "ga4": {
     "last": "2027-01-01",
     "stale_days": 0,
-    "raw_gap": 0,
+    "raw_gap": 1,
     "normal_lag": 1
    },
    "clarity": {
-    "last": "2026-12-31",
+    "last": "2027-01-01",
     "stale_days": 0,
     "raw_gap": 1,
     "normal_lag": 1
@@ -1443733,13 +1443892,13 @@
    "cafe24": {
     "last": "2027-01-01",
     "stale_days": 0,
-    "raw_gap": 0,
+    "raw_gap": 1,
     "normal_lag": 1
    }
   },
   "unattributed": {
    "ga4_unknown_exit_events": 0,
-   "clarity_unmatched_sessions": 1671
+   "clarity_unmatched_sessions": 1816
   }
  }
 }
